@@ -1,0 +1,873 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite readiness partition and analytic model-difference bound.\n\nScope: existing instantaneous-window, fixed-duration at-most-two-attempt model;\nnonnegative finite binary64 incoming detector holdoffs; arbitrary two-data-qubit\nstate entangled with any reference, with declared electron |++> preparation.\nThe readiness partition is proved from monotone predicates, not a sampled grid.\nFloating Choi trace norms are numerical diagnostics; the rational Duhamel bound\nis an independent analytic upper bound on the ideal exact-channel models.\n",
+  "timing": {
+    "pre_wait": 0.3,
+    "post_wait": 0.2,
+    "final_wait": 0.1,
+    "reset_duration": 0.7,
+    "attempts": 2
+  },
+  "partition": {
+    "predicates": [
+      {
+        "name": "first_window",
+        "last_ready": 0.0,
+        "last_ready_hex": "0x0.0p+0"
+      },
+      {
+        "name": "second_window",
+        "last_ready": 0.5,
+        "last_ready_hex": "0x1.0000000000000p-1"
+      },
+      {
+        "name": "retry_first_after_early_reject",
+        "last_ready": 0.7999999999999999,
+        "last_ready_hex": "0x1.9999999999999p-1"
+      },
+      {
+        "name": "retry_second_after_early_reject",
+        "last_ready": 1.3,
+        "last_ready_hex": "0x1.4cccccccccccdp+0"
+      },
+      {
+        "name": "retry_first_after_late_reject",
+        "last_ready": 1.2999999999999998,
+        "last_ready_hex": "0x1.4ccccccccccccp+0"
+      },
+      {
+        "name": "retry_second_after_late_reject",
+        "last_ready": 1.7999999999999998,
+        "last_ready_hex": "0x1.cccccccccccccp+0"
+      }
+    ],
+    "cells": [
+      {
+        "lower_exclusive_bits": -1,
+        "upper_inclusive_bits": 0,
+        "representative": 0.0,
+        "representative_hex": "0x0.0p+0",
+        "readiness": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "lower_exclusive_bits": 0,
+        "upper_inclusive_bits": 4602678819172646912,
+        "representative": 0.5,
+        "representative_hex": "0x1.0000000000000p-1",
+        "readiness": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "lower_exclusive_bits": 4602678819172646912,
+        "upper_inclusive_bits": 4605380978949069209,
+        "representative": 0.7999999999999999,
+        "representative_hex": "0x1.9999999999999p-1",
+        "readiness": [
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "lower_exclusive_bits": 4605380978949069209,
+        "upper_inclusive_bits": 4608533498688228556,
+        "representative": 1.2999999999999998,
+        "representative_hex": "0x1.4ccccccccccccp+0",
+        "readiness": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "lower_exclusive_bits": 4608533498688228556,
+        "upper_inclusive_bits": 4608533498688228557,
+        "representative": 1.3,
+        "representative_hex": "0x1.4cccccccccccdp+0",
+        "readiness": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "lower_exclusive_bits": 4608533498688228557,
+        "upper_inclusive_bits": 4610785298501913804,
+        "representative": 1.7999999999999998,
+        "representative_hex": "0x1.cccccccccccccp+0",
+        "readiness": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      {
+        "lower_exclusive_bits": 4610785298501913804,
+        "upper_inclusive_bits": 9218868437227405311,
+        "representative": 1.7976931348623157e+308,
+        "representative_hex": "0x1.fffffffffffffp+1023",
+        "readiness": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    ],
+    "nominal_float_event_times": [
+      0.0,
+      0.5,
+      0.7999999999999999,
+      1.2999999999999998,
+      1.7999999999999998
+    ]
+  },
+  "paired_classes": 49,
+  "cases": [
+    {
+      "cells": [
+        0,
+        0
+      ],
+      "incoming": [
+        0.0,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.005850401184896329,
+      "success_probability": 0.13058098614829822,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        0,
+        1
+      ],
+      "incoming": [
+        0.0,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0038405181042854724,
+      "success_probability": 0.09649694959366953,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.1102230246251565e-16
+    },
+    {
+      "cells": [
+        0,
+        2
+      ],
+      "incoming": [
+        0.0,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0037073720110465417,
+      "success_probability": 0.06158019782312303,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        0,
+        3
+      ],
+      "incoming": [
+        0.0,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.003505267091973376,
+      "success_probability": 0.038645454677722575,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        0,
+        4
+      ],
+      "incoming": [
+        0.0,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0034529333699836696,
+      "success_probability": 0.031104268265030433,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        0,
+        5
+      ],
+      "incoming": [
+        0.0,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0034523518225280446,
+      "success_probability": 0.007696667127736321,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        0,
+        6
+      ],
+      "incoming": [
+        0.0,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0034522310979166753,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        1,
+        0
+      ],
+      "incoming": [
+        0.5,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0035282154012767357,
+      "success_probability": 0.09637484169232159,
+      "trace_preservation_error": 1.3877787807814457e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        1,
+        1
+      ],
+      "incoming": [
+        0.5,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0033335222466440344,
+      "success_probability": 0.06119540077550541,
+      "trace_preservation_error": 2.220446049250313e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        1,
+        2
+      ],
+      "incoming": [
+        0.5,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0033335222466440344,
+      "success_probability": 0.06119540077550541,
+      "trace_preservation_error": 2.220446049250313e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        1,
+        3
+      ],
+      "incoming": [
+        0.5,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030236481301623317,
+      "success_probability": 0.030909906586767122,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        1,
+        4
+      ],
+      "incoming": [
+        0.5,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030236481301623317,
+      "success_probability": 0.030909906586767122,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        1,
+        5
+      ],
+      "incoming": [
+        0.5,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030341087702321344,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        1,
+        6
+      ],
+      "incoming": [
+        0.5,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030341087702321344,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        2,
+        0
+      ],
+      "incoming": [
+        0.7999999999999999,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0034350878014436817,
+      "success_probability": 0.06144592898851561,
+      "trace_preservation_error": 1.3877787807814457e-16,
+      "approximation_trace_preservation_error": 1.3877787807814457e-16
+    },
+    {
+      "cells": [
+        2,
+        1
+      ],
+      "incoming": [
+        0.7999999999999999,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0033335222466440344,
+      "success_probability": 0.06119540077550541,
+      "trace_preservation_error": 2.220446049250313e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        2,
+        2
+      ],
+      "incoming": [
+        0.7999999999999999,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0033335222466440344,
+      "success_probability": 0.06119540077550541,
+      "trace_preservation_error": 2.220446049250313e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        2,
+        3
+      ],
+      "incoming": [
+        0.7999999999999999,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030236481301623317,
+      "success_probability": 0.030909906586767122,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        2,
+        4
+      ],
+      "incoming": [
+        0.7999999999999999,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030236481301623317,
+      "success_probability": 0.030909906586767122,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        2,
+        5
+      ],
+      "incoming": [
+        0.7999999999999999,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030341087702321344,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        2,
+        6
+      ],
+      "incoming": [
+        0.7999999999999999,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030341087702321344,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        3,
+        0
+      ],
+      "incoming": [
+        1.2999999999999998,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0031277586465703515,
+      "success_probability": 0.03778367900358352,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.6653345369377348e-16
+    },
+    {
+      "cells": [
+        3,
+        1
+      ],
+      "incoming": [
+        1.2999999999999998,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0029986100682212156,
+      "success_probability": 0.030920048309879555,
+      "trace_preservation_error": 1.6653345369377348e-16,
+      "approximation_trace_preservation_error": 1.6653345369377348e-16
+    },
+    {
+      "cells": [
+        3,
+        2
+      ],
+      "incoming": [
+        1.2999999999999998,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0029986100682212156,
+      "success_probability": 0.030920048309879555,
+      "trace_preservation_error": 1.6653345369377348e-16,
+      "approximation_trace_preservation_error": 1.6653345369377348e-16
+    },
+    {
+      "cells": [
+        3,
+        3
+      ],
+      "incoming": [
+        1.2999999999999998,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        3,
+        4
+      ],
+      "incoming": [
+        1.2999999999999998,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        3,
+        5
+      ],
+      "incoming": [
+        1.2999999999999998,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.002722791645896922,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        3,
+        6
+      ],
+      "incoming": [
+        1.2999999999999998,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.002722791645896922,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        4,
+        0
+      ],
+      "incoming": [
+        1.3,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030562635045129,
+      "success_probability": 0.031046632078448697,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        4,
+        1
+      ],
+      "incoming": [
+        1.3,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0029986100682212156,
+      "success_probability": 0.030920048309879555,
+      "trace_preservation_error": 1.6653345369377348e-16,
+      "approximation_trace_preservation_error": 1.6653345369377348e-16
+    },
+    {
+      "cells": [
+        4,
+        2
+      ],
+      "incoming": [
+        1.3,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0029986100682212156,
+      "success_probability": 0.030920048309879555,
+      "trace_preservation_error": 1.6653345369377348e-16,
+      "approximation_trace_preservation_error": 1.6653345369377348e-16
+    },
+    {
+      "cells": [
+        4,
+        3
+      ],
+      "incoming": [
+        1.3,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        4,
+        4
+      ],
+      "incoming": [
+        1.3,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        4,
+        5
+      ],
+      "incoming": [
+        1.3,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        4,
+        6
+      ],
+      "incoming": [
+        1.3,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.002722791645896922,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        5,
+        0
+      ],
+      "incoming": [
+        1.7999999999999998,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.003056645702235943,
+      "success_probability": 0.006880508381450081,
+      "trace_preservation_error": 2.220446049250313e-16,
+      "approximation_trace_preservation_error": 1.6653345369377348e-16
+    },
+    {
+      "cells": [
+        5,
+        1
+      ],
+      "incoming": [
+        1.7999999999999998,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.003008732704749876,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        5,
+        2
+      ],
+      "incoming": [
+        1.7999999999999998,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.003008732704749876,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        5,
+        3
+      ],
+      "incoming": [
+        1.7999999999999998,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.002722791645896922,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        5,
+        4
+      ],
+      "incoming": [
+        1.7999999999999998,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        5,
+        5
+      ],
+      "incoming": [
+        1.7999999999999998,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.002722791645896922,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        5,
+        6
+      ],
+      "incoming": [
+        1.7999999999999998,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        6,
+        0
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        0.0
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030565833697762364,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        6,
+        1
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        0.5
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030087327047498766,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        6,
+        2
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        0.7999999999999999
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0030087327047498766,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 1.942890293094024e-16
+    },
+    {
+      "cells": [
+        6,
+        3
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        1.2999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        6,
+        4
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        1.3
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        6,
+        5
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        1.7999999999999998
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.0027227916458969223,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    },
+    {
+      "cells": [
+        6,
+        6
+      ],
+      "incoming": [
+        1.7976931348623157e+308,
+        1.7976931348623157e+308
+      ],
+      "numerical_Choi_half_diamond_upper_bound": 0.002722791645896922,
+      "success_probability": 0.0,
+      "trace_preservation_error": 1.942890293094024e-16,
+      "approximation_trace_preservation_error": 2.220446049250313e-16
+    }
+  ],
+  "maximum_numerical_Choi_bound": 0.005850401184896329,
+  "analytic_uniform_bound": {
+    "exact_bound_numerator": "1641596574794371101586402927403115",
+    "exact_bound_denominator": "41538374868278621028243970633760768",
+    "outward_float_upper_bound": 0.039520000000000007,
+    "total_wait_exact": "34227357168015769/18014398509481984",
+    "hamiltonian_row_sum_bounds": [
+      "14987979559889011/1152921504606846976",
+      "17985575471866813/2305843009213693952"
+    ],
+    "proof": "Duhamel: half diamond distance between equal-dissipator evolutions with H and zero H is <= t*||H||op. Real-symmetric row sums upper-bound ||H||op. Telescope all controlled pre/post/final/reset stages, padding terminated branches by mathematical identity, and take worst active history at each stage. Sum times is cap*(pre+post+final)+(cap-1)*reset. No success conditioning or history probability averaging.",
+    "scope": "Uniform over arbitrary incoming classical detector residual and arbitrary entangled data/reference, for the declared fixed controller and initial electron preparation, when only these wait Hamiltonians differ. It bounds ideal mathematical channels, not the numerical expm implementation or laboratory calibration."
+  },
+  "naive_partition_negative_control": [
+    {
+      "residual": 1.3,
+      "success_probability": 0.10937499999999986
+    },
+    {
+      "residual": 1.7999999999999998,
+      "success_probability": 0.031249999999999944
+    }
+  ],
+  "quantum_input": "Arbitrary two-nuclear-data-qubit state, including entanglement with arbitrary external reference, and arbitrary classical correlations with detector residual labels. Electrons begin in declared prepared |++>; no arbitrary inherited electron/data correlations are covered.",
+  "assumptions": [
+    "Fixed instantaneous acquisition windows, one/two attempts and branch durations; no random photon timestamp, continuous detector recovery or afterpulsing.",
+    "Before its first observed click each detector depends on incoming r only through six monotone readiness predicates. After a click its expiry is overwritten and independent of original r.",
+    "Full detector/reset histories remain distinct. At the same incoming r both compared models have identical time/residual-label functions; continuous outgoing residuals are retained, not identified across different r.",
+    "The binary64 partition covers every nonnegative finite Python float with the current arithmetic. Exact-real acquisition times motivate a separate mathematical partition; floating endpoint checks do not stand in for its proof.",
+    "Finite Choi evaluations use ordinary floating-point matrix exponentials and trace norms; they are not interval-certified numerical bounds. The rational analytic bound is independent of those evaluations.",
+    "All supplied optical, Hamiltonian, detector and reset values are hypothetical controls. No physical error threshold or calibrated whole-circuit guarantee."
+  ]
+}

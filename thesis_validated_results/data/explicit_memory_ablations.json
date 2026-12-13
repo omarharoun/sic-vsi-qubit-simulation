@@ -1,0 +1,47 @@
+{
+  "scope": "Controlled removal of explicit mean-memory channel families.\nPhysical operations and primitive/optical noise remain unchanged.\n",
+  "rows": [
+    {
+      "basis": "Z",
+      "followup": 0,
+      "channel_instruction_counts": {
+        "nuclear": 741,
+        "buffer": 189
+      },
+      "baseline_exact": true,
+      "full_circuit_sha256": "dfe453e3b98423b68008ea09da8712d123404a70929aa351cb6d0dc551f98863"
+    },
+    {
+      "basis": "Z",
+      "followup": 1,
+      "channel_instruction_counts": {
+        "nuclear": 929,
+        "buffer": 189
+      },
+      "baseline_exact": true,
+      "full_circuit_sha256": "2c061f1607ad5a4780511c6dc678ffe6ce9f3c2f791597eec4e81aaec55bdc18"
+    },
+    {
+      "basis": "X",
+      "followup": 0,
+      "channel_instruction_counts": {
+        "nuclear": 742,
+        "buffer": 189
+      },
+      "baseline_exact": true,
+      "full_circuit_sha256": "ee64dcbcbd59f4c743c273c75c5386807f4cc967a8a5608090216d67489475de"
+    },
+    {
+      "basis": "X",
+      "followup": 1,
+      "channel_instruction_counts": {
+        "nuclear": 930,
+        "buffer": 189
+      },
+      "baseline_exact": true,
+      "full_circuit_sha256": "4ab906642db197fa9822efe26f7ecd5b3b20bcc6e8d274600a5b5a3ce9ef9253"
+    }
+  ],
+  "provenance": "Compiler inserts nuclear dephasing on all50nuclei; marginal buffer phase on remote control. Physical expanders preserve these Z_ERROR instructions; primitive/optical channels contain no Z_ERROR. Shape classification asserted and removing both exactly recovers complete noisy baseline modulo TICK.",
+  "limitations": "Controlled simulator ablations, not realizable hardware changes or calibrated causal physical attribution. Mean waits/marginal buffer phases; joint noise interactions can be non-additive."
+}

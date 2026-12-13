@@ -1,0 +1,52 @@
+[
+  {
+    "unique_events_including_identity": 1564,
+    "enumerated_pairs": 1223830,
+    "pair_array_bytes": 15909790,
+    "candidate_fingerprint_buckets": 7678,
+    "nonconflicting_collision_buckets": 0,
+    "logical_conflicts": [
+      {
+        "left": [
+          1072,
+          1118
+        ],
+        "right": [
+          1077,
+          1135
+        ],
+        "logical_labels": [
+          0,
+          2
+        ]
+      }
+    ],
+    "all_buckets_checked": false,
+    "basis": "Z"
+  },
+  {
+    "unique_events_including_identity": 1568,
+    "enumerated_pairs": 1230096,
+    "pair_array_bytes": 15991248,
+    "candidate_fingerprint_buckets": 7541,
+    "nonconflicting_collision_buckets": 0,
+    "logical_conflicts": [
+      {
+        "left": [
+          1210,
+          1216
+        ],
+        "right": [
+          1211,
+          1237
+        ],
+        "logical_labels": [
+          0,
+          1
+        ]
+      }
+    ],
+    "all_buckets_checked": false,
+    "basis": "X"
+  }
+]

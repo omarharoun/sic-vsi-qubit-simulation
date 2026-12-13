@@ -1,0 +1,126 @@
+{
+  "date": "2026-10-09",
+  "scope": "Calibration fields and detector-integration review for noisy_optical_model.py. This maps measurements to an effective model; it supplies no experimental parameter values.",
+  "detector_integration_review": {
+    "method": "Read model and detector source; independently compare terminal metadata with absolute dead-time expiry for five histories; check two-photon PNR versus threshold reports.",
+    "verified": [
+      "First-window readiness uses the initial remaining dead time.",
+      "A first report resets only the clicked detector's expiry; second-window readiness is conditioned on that observed report.",
+      "A blind detector reports zero signal and background; unobserved arrivals do not extend nonparalyzable dead time.",
+      "First-round rejection elapses final_wait only; a completed second round elapses pre_wait + post_wait + final_wait. All exclude external preparation.",
+      "Final carryover subtracts elapsed time from the latest expiry, including initial unexpired dead time and second-window clicks.",
+      "PNR category 2 means at least two and fails the one-count rule. Threshold category 1 includes bunched multiple photons at one output and is accepted as one occupied detector.",
+      "Background means are observed Poisson counts before report-category saturation; detector efficiency is not applied to those means again."
+    ],
+    "resolved_issue": "The owner cast both readiness-mask predicates to Python bool. Independently re-ran protocol with numpy.float64 initial carryover, pre/post waits and dead times for fully live and initially blind cases. Both calls passed, each conserved total probability within 1e-12; accepted probabilities were approximately 0.5 and 0, respectively. No unresolved detector-integration bug remains from this review.",
+    "limits": "Metadata correctness is under instantaneous effective windows and deterministic dead time. It is not a continuous arrival-time simulation, and the elapsed field alone is not physical attempt duration or a renewal-rate denominator."
+  },
+  "shared_measurement_provenance": [
+    "wafer, process run, device, emitter and detector IDs; temperature, field, drive, filters, collection route and pulse-sequence revision",
+    "signed logical basis and operational definitions of metastable M and unavailable L",
+    "named optical reference planes, time unit, effective event origin and both acquisition-window durations",
+    "raw counts/time tags, prepared states, report/reject outcomes, charge checks, repetitions and all selection denominators",
+    "joint estimate/covariance or samples, uncertainty method, fit residuals, session timestamps and held-out validation"
+  ],
+  "node_fields": [
+    {
+      "field": "excitation",
+      "meaning": "Bright-state excitation probability per declared pulse, before decay branching.",
+      "required_measurement": "Calibrated pulse-area/excitation response, initial-bright preparation and coherent missed-excitation phase/contrast; separately test dark-state excitation.",
+      "model_limit": "One coherent missed-excitation amplitude with fixed convention is modeled. Off-resonant dark excitation, arbitrary coherent pulse phase and re-excitation are not represented by this scalar."
+    },
+    {
+      "field": "radiative",
+      "meaning": "Total spin-preserving radiative-return probability conditional on bright excitation, before spectral selection or collection.",
+      "required_measurement": "Total radiative branching and terminal spin assignment with independent emission/detection calibration across the radiative spectrum.",
+      "model_limit": "The selected useful-transition or ZPL fraction belongs in collection, not in radiative again. Hidden preserve_return excludes radiation already assigned here."
+    },
+    {
+      "field": "flip_return",
+      "meaning": "Conditional hidden, unobserved return from excited bright to logical dark.",
+      "required_measurement": "Post-pulse dark population with SPAM correction and independently characterized radiative and missed-excitation branches."
+    },
+    {
+      "field": "preserve_return",
+      "meaning": "Conditional hidden, incoherent return to bright that is separate from modeled radiative emission.",
+      "required_measurement": "Spin population and coherence response plus independent radiative/collection information.",
+      "model_limit": "Its vacuum bright-projector map is observationally degenerate with uncollected radiative return in this instrument; detector/spin output alone does not identify both parameters uniquely."
+    },
+    {
+      "field": "shelving",
+      "meaning": "Conditional injection into the effective metastable state M at the stated pulse/event origin.",
+      "required_measurement": "Transient shelving population versus pulse settings and delay, with charge loss separated from eventual metastable recovery."
+    },
+    {
+      "field": "leakage",
+      "meaning": "Conditional transfer to absorbing unavailable state L.",
+      "required_measurement": "State- and charge-resolved unavailable population, including detection limits and missing population balance.",
+      "model_limit": "A physical recovery or repump from L is not implemented. Do not call L renewable or silently reset it between attempts."
+    },
+    {
+      "field": "collection",
+      "meaning": "Probability conditional on total radiative return that a photon enters the modeled beamsplitter input: desired spectral/ZPL fraction times useful-mode capture and arm transmission.",
+      "required_measurement": "Desired spectral/ZPL fraction, polarization/window selection, useful-mode capture and transmission through explicitly named pre-beamsplitter reference planes; replace overlapping factors by their calibrated aggregate.",
+      "model_limit": "Excludes detector quantum efficiency. Missing photons are separate environment histories; collection loss is not coherent missed excitation."
+    }
+  ],
+  "branching_constraints": "radiative + flip_return + preserve_return + shelving + leakage = 1 conditional on excitation. Acquire or bound missing channels rather than renormalizing selected observed events. Excitation, branching and collection are not separately identifiable from a count rate alone. The same Node parameters apply to both rounds; round-dependent data require a revised model or demonstrated equivalence.",
+  "recovery_fields": [
+    {
+      "field": "recovery_rate",
+      "units": "inverse of the chosen common time unit",
+      "required_measurement": "M survival versus controlled delay under the actual illumination/control condition, full fit uncertainty and residuals; test single-exponential survival and stationarity.",
+      "model_limit": "One memoryless lifetime; drive-dependent or multi-component deshelving cannot be replaced by one literature lifetime without checking fit adequacy."
+    },
+    {
+      "field": "return_dark, return_bright, return_leak",
+      "meaning": "Destination probabilities conditional on leaving M; sum equals one.",
+      "required_measurement": "Destination-state and charge measurements jointly with survival across delays, correcting state discrimination and rejected reports. Test whether destination fractions depend on delay or drive."
+    },
+    {
+      "field": "pre_wait, post_wait, final_wait",
+      "meaning": "Effective recovery intervals before the logical flip, after it, and after the last measured window in each terminal branch.",
+      "required_measurement": "Controller timestamps, pulse/window widths, actual flip and decision latencies, and the approximation mapping these to instantaneous events.",
+      "model_limit": "The order of recovery and flip matters. Include omitted finite-window time consistently; distinguish early rejection from two-round completion."
+    }
+  ],
+  "detector_fields": [
+    {
+      "field": "detector_efficiency[0:2]",
+      "meaning": "Incident-photon detection probability for each detector after the beamsplitter.",
+      "required_measurement": "Traceable detector-input calibration at the relevant wavelength, polarization and gate settings, with channel asymmetry and uncertainty.",
+      "model_limit": "Binomial independent detection. Do not include this efficiency inside collection as well."
+    },
+    {
+      "field": "background_mean[0:2]",
+      "meaning": "Observed pre-saturation Poisson-event mean per live acquisition window and detector.",
+      "required_measurement": "Source-blocked and drive-present backgrounds, full histograms, cross-port/inter-round correlations and gate-duration dependence. Estimate underlying event mean, not the saturated click fraction.",
+      "model_limit": "Independent Poisson backgrounds and the same per-port means in both rounds. Blind windows have zero observed events. Afterpulsing or signal-correlated background requires additional dynamics."
+    },
+    {
+      "field": "resolving",
+      "meaning": "True: reports 0, 1, 2+; false: reports 0 or any click per output detector.",
+      "required_measurement": "Response/confusion matrix to zero-, one- and multi-photon input over the chosen window, including saturation and software discrimination.",
+      "model_limit": "Ideal category discrimination after thinning. This is not a general measured detector confusion matrix."
+    },
+    {
+      "field": "dead_time[0:2]",
+      "meaning": "Deterministic nonparalyzable holdoff after an observed report, measured from its effective timestamp.",
+      "required_measurement": "Two-pulse recovery response versus delay and evidence for an abrupt cutoff; compare observed and unobserved illumination during holdoff.",
+      "model_limit": "No partial efficiency recovery, within-window recovery, jitter or paralyzable extension."
+    },
+    {
+      "field": "initial_dead_remaining[0:2]",
+      "meaning": "Remaining holdoff at the first effective window, per detector.",
+      "required_measurement": "Timestamped previous detector reports and intervening elapsed control/preparation time.",
+      "model_limit": "Retain branch-conditioned detector state across retries. Use zero only after verified recovery, not automatically at each attempt."
+    }
+  ],
+  "terminal_record_and_retry_contract": {
+    "fields": ["first observed report", "second observed report or not attempted", "elapsed_time", "dead_remaining", "subnormalized terminal quantum state", "external preparation/qualification/recovery record"],
+    "rule": "Store accepted and rejected histories. Any subsequent preparation or repump is an explicit channel and duration acting on that terminal state; subtract intervening time from detector holdoff. A rate calculation additionally needs the actual renewal or nonrenewal policy, including its failures.",
+    "not_supplied": "This electron-only optical instrument does not calibrate nuclear spectator memory, fabrication yield or fault tolerance."
+  },
+  "acceptance_gate": "Use measured values only when the two endpoints, both rounds, detectors and sequence provenance match. Otherwise retain conditional ranges or reject the effective model when its assumptions fail. No numerical pass threshold is invented here.",
+  "files_reviewed": ["sic_takeover/noisy_optical_model.py", "sic_takeover/optical_detector.py", "sic_takeover/noisy_optical_validation.py", "sic_takeover/outputs/noisy_optical_physical_contract_20261009.json"]
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "Additional uniform two-photon path-loss sensitivity of the revised schedule.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "local_s": 0.20096999999999968,
+      "base_wait_s": 0.7485908674658676,
+      "extra_equal_arm_loss_erasing_schedule_time_gain_dB": 0.44922862421684484,
+      "scenarios": [
+        {
+          "extra_loss_dB_per_arm": 0,
+          "assigned_rate_Hz": 300.0,
+          "duration_s": 0.9495608674658691
+        },
+        {
+          "extra_loss_dB_per_arm": 1,
+          "assigned_rate_Hz": 189.28720334405799,
+          "duration_s": 1.3874065697852123
+        },
+        {
+          "extra_loss_dB_per_arm": 3,
+          "assigned_rate_Hz": 75.3565929452874,
+          "duration_s": 3.1811639214902487
+        }
+      ]
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "local_s": 0.20096999999999968,
+      "base_wait_s": 0.7485908674658676,
+      "extra_equal_arm_loss_erasing_schedule_time_gain_dB": 0.4466089397372436,
+      "scenarios": [
+        {
+          "extra_loss_dB_per_arm": 0,
+          "assigned_rate_Hz": 300.0,
+          "duration_s": 0.9495608674658691
+        },
+        {
+          "extra_loss_dB_per_arm": 1,
+          "assigned_rate_Hz": 189.28720334405799,
+          "duration_s": 1.3874065697852123
+        },
+        {
+          "extra_loss_dB_per_arm": 3,
+          "assigned_rate_Hz": 75.3565929452874,
+          "duration_s": 3.1811639214902487
+        }
+      ]
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "local_s": 0.4761999999999984,
+      "base_wait_s": 2.2330317460317533,
+      "extra_equal_arm_loss_erasing_schedule_time_gain_dB": 0.7713533993783437,
+      "scenarios": [
+        {
+          "extra_loss_dB_per_arm": 0,
+          "assigned_rate_Hz": 300.0,
+          "duration_s": 2.7092317460317554
+        },
+        {
+          "extra_loss_dB_per_arm": 1,
+          "assigned_rate_Hz": 189.28720334405799,
+          "duration_s": 4.015316812835275
+        },
+        {
+          "extra_loss_dB_per_arm": 3,
+          "assigned_rate_Hz": 75.3565929452874,
+          "duration_s": 9.366059501688346
+        }
+      ]
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "local_s": 0.4761999999999984,
+      "base_wait_s": 2.2330317460317533,
+      "extra_equal_arm_loss_erasing_schedule_time_gain_dB": 0.770596588447376,
+      "scenarios": [
+        {
+          "extra_loss_dB_per_arm": 0,
+          "assigned_rate_Hz": 300.0,
+          "duration_s": 2.7092317460317554
+        },
+        {
+          "extra_loss_dB_per_arm": 1,
+          "assigned_rate_Hz": 189.28720334405799,
+          "duration_s": 4.015316812835275
+        },
+        {
+          "extra_loss_dB_per_arm": 3,
+          "assigned_rate_Hz": 75.3565929452874,
+          "duration_s": 9.366059501688346
+        }
+      ]
+    }
+  ],
+  "model": "For the existing illustrative two-photon success model, added endpoint transmissions multiply: rate_new=300*10^(-(L_a+L_b)/10). Equal arm loss L gives rate_new=300*10^(-L/5). Only EXTRA loss beyond the assigned baseline is counted.",
+  "limits": "Conditional sensitivity, not measured routing performance. Fixed mean-barrier schedule and unchanged attempt frequency/local service. No switch delay, dark counts, visibility, correlated failures or extra control noise. Equality with old wall time is not a QEC threshold or engineering acceptance target."
+}

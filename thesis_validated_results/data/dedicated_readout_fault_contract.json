@@ -1,0 +1,44 @@
+{
+  "scope": "Selected ideal ancilla readout faults and their remote-CNOT data effects.",
+  "rows": [
+    {
+      "ancilla": 4,
+      "pauli_before_ideal_readout": "X",
+      "effective_data_pauli": "X1",
+      "choi_samples": 512
+    },
+    {
+      "ancilla": 4,
+      "pauli_before_ideal_readout": "Y",
+      "effective_data_pauli": "X1",
+      "choi_samples": 512
+    },
+    {
+      "ancilla": 4,
+      "pauli_before_ideal_readout": "Z",
+      "effective_data_pauli": "I",
+      "choi_samples": 512
+    },
+    {
+      "ancilla": 5,
+      "pauli_before_ideal_readout": "X",
+      "effective_data_pauli": "Z0",
+      "choi_samples": 512
+    },
+    {
+      "ancilla": 5,
+      "pauli_before_ideal_readout": "Y",
+      "effective_data_pauli": "Z0",
+      "choi_samples": 512
+    },
+    {
+      "ancilla": 5,
+      "pauli_before_ideal_readout": "Z",
+      "effective_data_pauli": "I",
+      "choi_samples": 512
+    }
+  ],
+  "preparation_wait": "Prepared |0> ancilla is insensitive to pure Z phase errors; population/charge survival is required. This does not protect occupied data nuclei.",
+  "operating_contract": "Ancilla X/Y report faults map to target X at control endpoint and control Z at target endpoint. Ancilla Z immediately before ideal Z readout is harmless. Joint report/data errors from optical cycles remain unknown.",
+  "limits": "Selected Pauli locations and ideal controls only. No claim that actual optical faults are independent, purely Pauli, or only on the ancilla. Fidelity of reported initial state is distinct from residual data-channel fidelity."
+}

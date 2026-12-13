@@ -1,0 +1,24 @@
+{
+  "source": "https://arxiv.org/pdf/2204.05768",
+  "version": "2022 preprint v1, Sections II-III",
+  "platform": "Fabricated packaged TriPleX silicon-nitride 12-mode thermo-optic processor, characterized at940nm.",
+  "reported": {
+    "input_modes": 12,
+    "output_modes": 12,
+    "mean_total_insertion_loss_dB": 3.4,
+    "optical_path_cm": 10.7,
+    "phase_actuators": 132,
+    "mean_power_for_2pi_mW": 310,
+    "amplitude_matrix_fidelity": 0.986
+  },
+  "metric_scope": "Loss includes both fiber-chip interfaces and propagation. Matrix fidelity comes from normalized classical intensity-derived amplitudes; do not equate it to phase-sensitive quantum-process or heralded Bell fidelity.",
+  "architecture_assessment": "Relevant near-wavelength fabrication evidence, not a verified917nm SiC interconnect. A single12-spatial-mode device does not directly supply the32 simultaneous endpoint routes in the current16-link model without changed multiplexing/topology. No measured switching-time or cryogenic integration qualification inferred here.",
+  "loss_accounting": "Do not add total3.4dB blindly to a baseline already containing coupling losses. Reconcile common measurement planes first; only additional loss enters the routing sensitivity.",
+  "next_evidence": [
+    "917nm full complex transfer matrices, route-dependent loss and polarization",
+    "Settling time, crosstalk and heat under actual reconfiguration",
+    "SiC interface coupling with a shared loss reference plane",
+    "Herald rate and conditional fidelity under concurrent route allocation"
+  ],
+  "decision": "Retain external/hybrid SiN routing as an evidence-backed fabrication branch, not a qualified component choice. No parameter substitution into frozen simulations."
+}

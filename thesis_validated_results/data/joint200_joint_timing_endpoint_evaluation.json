@@ -1,0 +1,1044 @@
+{
+  "scope": "Offline paired evaluation of the selected fixed-size random-timing sample.",
+  "classifier_regression_records": 600,
+  "shots": 200,
+  "rows": [
+    {
+      "sample": 1,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 2,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 3,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 4,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 5,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 6,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 7,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 8,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 9,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 10,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 11,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 12,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 13,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 14,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 15,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 16,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 17,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 18,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 19,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 20,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 21,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 22,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 23,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 24,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 25,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 26,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 27,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 28,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 29,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 30,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 31,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 32,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 33,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 34,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 35,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 36,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 37,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 38,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 39,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 40,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 41,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 42,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 43,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 44,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 45,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 46,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 47,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 48,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 49,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 50,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 51,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 52,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 53,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 54,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 55,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 56,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 57,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 58,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 59,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 60,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 61,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 62,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 63,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 64,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 65,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 66,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 67,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 68,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 69,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 70,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 71,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 72,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 73,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 74,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 75,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 76,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 77,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 78,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 79,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 80,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 81,
+      "average": true,
+      "conditioned": false
+    },
+    {
+      "sample": 82,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 83,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 84,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 85,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 86,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 87,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 88,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 89,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 90,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 91,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 92,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 93,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 94,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 95,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 96,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 97,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 98,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 99,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 100,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 101,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 102,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 103,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 104,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 105,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 106,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 107,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 108,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 109,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 110,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 111,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 112,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 113,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 114,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 115,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 116,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 117,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 118,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 119,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 120,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 121,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 122,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 123,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 124,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 125,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 126,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 127,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 128,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 129,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 130,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 131,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 132,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 133,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 134,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 135,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 136,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 137,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 138,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 139,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 140,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 141,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 142,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 143,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 144,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 145,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 146,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 147,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 148,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 149,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 150,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 151,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 152,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 153,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 154,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 155,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 156,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 157,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 158,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 159,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 160,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 161,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 162,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 163,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 164,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 165,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 166,
+      "average": true,
+      "conditioned": false
+    },
+    {
+      "sample": 167,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 168,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 169,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 170,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 171,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 172,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 173,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 174,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 175,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 176,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 177,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 178,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 179,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 180,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 181,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 182,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 183,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 184,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 185,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 186,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 187,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 188,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 189,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 190,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 191,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 192,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 193,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 194,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 195,
+      "average": true,
+      "conditioned": true
+    },
+    {
+      "sample": 196,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 197,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 198,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 199,
+      "average": false,
+      "conditioned": false
+    },
+    {
+      "sample": 200,
+      "average": false,
+      "conditioned": false
+    }
+  ],
+  "failures": {
+    "average": 18,
+    "conditioned": 16
+  },
+  "unknown": {
+    "average": 0,
+    "conditioned": 0
+  },
+  "improved": 2,
+  "worsened": 0,
+  "optimal": {
+    "average": 200,
+    "conditioned": 200
+  },
+  "known_failure_intervals": {
+    "average": [
+      0.04668398209151194,
+      0.15269012607451926
+    ],
+    "conditioned": [
+      0.0395045926168446,
+      0.14039908499797535
+    ]
+  },
+  "unknown_mass_intervals": {
+    "average": [
+      0.0,
+      0.025056607921207532
+    ],
+    "conditioned": [
+      0.0,
+      0.025056607921207532
+    ]
+  },
+  "interval_scope": "Four Bonferroni exact binomial intervals jointly at least95%; two known-failure and two unknown masses.",
+  "paired_exact_two_sided_p": 0.5,
+  "limitations": "Fixed-size study with limited precision. Ideal preparation and final correction; stipulated Pauli channels and link law. No noisy boundaries, leakage, drift, decoder latency or hardware qualification. Final evaluator labels are never decoder observations; minimum fault weight is not coset ML."
+}

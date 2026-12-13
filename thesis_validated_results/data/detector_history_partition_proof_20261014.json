@@ -1,0 +1,252 @@
+{
+  "status": "PROOF_AND_IMPLEMENTATION_REVIEW_COMPLETE",
+  "date": "2026-10-14",
+  "scope": "Finite incoming-detector-memory partition and independent analytic model-difference bound for the existing fixed one/two-attempt effective link_gate. This is not physical detector qualification, a logical simulation, or a fault-tolerance result.",
+  "reviewed_code": {
+    "joint_optical_attempt.py": [
+      "optical_attempt",
+      "apply_subsystem"
+    ],
+    "noisy_optical_model.py": [
+      "terminal_metadata",
+      "detect"
+    ],
+    "optical_to_gate_bridge.py": [
+      "link_gate",
+      "flagged_distance_bound"
+    ],
+    "nuclear_spectator_channel.py": [
+      "spectator_recovery"
+    ]
+  },
+  "definitions": {
+    "g": "pre_wait + post_wait in exact real arithmetic",
+    "f": "final_wait",
+    "R": "reset_duration",
+    "incoming_state": "Two finite nonnegative residual detector holdoffs r_A,r_B, plus the fixed declared electron preparation and arbitrary nuclear input/reference.",
+    "recorded_output": "The existing detector/reset history, terminal flag, effective elapsed time, remaining detector holdoff, and nuclear output. Local readout bits and final electrons are coarse-grained.",
+    "J": "Normalized input Choi block for nuclear input dimension d=4; every success and failure block remains subnormalized.",
+    "B": "B(r)=min(1,2 sum_h ||J_h(r)-J'_h(r)||_1), aligning the complete retained output label at the SAME incoming r."
+  },
+  "exact_real_partition": {
+    "event_times_one_attempt": [
+      "0",
+      "g"
+    ],
+    "event_times_two_attempts": [
+      "0",
+      "g",
+      "f+R",
+      "f+R+g",
+      "f+R+2g"
+    ],
+    "event_time_derivation": [
+      "Attempt 1 acquires at 0 and, only after a first-round single click, at g.",
+      "An early first-round rejection terminates after f. Successful reset permits attempt 2 acquisitions at f+R and f+R+g.",
+      "A rejection after the second acquisition terminates after g+f. Successful reset permits attempt 2 acquisitions at g+f+R and 2g+f+R.",
+      "Other outcomes terminate. Reset failure, readout unavailability and gate success do not create additional acquisitions."
+    ],
+    "cells": "Sort distinct positive acquisition times t1<...<tm. One-port cells are {0}, (0,t1], (t1,t2], ..., (tm,infinity); when m=0 they are {0} and (0,infinity). Use each finite right endpoint and any finite tail point. Cartesian products cover both ports.",
+    "maximum_cell_counts": {
+      "one_attempt_per_port": 3,
+      "one_attempt_joint": 9,
+      "two_attempts_per_port": 6,
+      "two_attempts_joint": 36
+    },
+    "proof": [
+      "Before a detector's first reported click, its absolute expiry is the incoming residual r. At every acquisition t it is ready exactly when r<=t. The listed finite inequalities are constant on each cell, with equality assigned to the ready side.",
+      "After its first reported click at t_click, nonparalyzable holdoff overwrites expiry with t_click+D. Subsequent readiness depends only on recorded clicks and the fixed schedule, not the incoming r.",
+      "Induction over the finite observed-history tree therefore fixes every detector response map throughout a cell. All optical maps, Hamiltonians, waits, resets, preparation, gates and readout channels are fixed once the history is fixed; each Choi block J_h is constant on the cell. Branches with zero weight are included as zero blocks.",
+      "A terminal residual can vary continuously within a cell if its detector never clicked. This does not invalidate the norm claim: at any fixed r the two compared models have the same deterministic label function h -> (h,time,dead(r,h)). The retained full history makes distinct h orthogonal, and common classical relabeling preserves the sum of block trace norms.",
+      "Consequently B(r) is constant on each Cartesian cell. Its supremum over all finite nonnegative incoming residuals equals the maximum of B on one representative per cell. This is a structural finite reduction, not a grid argument.",
+      "The factor 2 is d/2 for normalized d=4 Choi matrices: half diamond distance <= (d/2)||J_delta||_1; orthogonal classical labels turn that trace norm into the sum over retained histories. The cap at one uses complete trace-preserving flagged channels."
+    ],
+    "essential_restrictions": [
+      "Common fixed branch timings and finite at-most-two-attempt controller; early and late termination are exactly those in the reviewed code.",
+      "The incoming residual only enters abrupt readiness tests. Continuous efficiency recovery, jitter, afterpulsing, arrival-time trajectories, time-dependent Hamiltonians or residual-dependent pulse durations invalidate this partition unless separately modeled.",
+      "The two models use the same timing, holdoff update and record conventions; comparisons align their outputs at the same incoming residual.",
+      "All non-detector parameters and initial electron preparation are fixed across incoming histories. No theorem is claimed for an additional unmodeled quantum environment, variable calibration, arbitrary electron-nuclear initial correlations, or a different controller.",
+      "All failure blocks and classical records must remain present. Conditioning on success or renormalizing a branch does not preserve this channel-distance argument.",
+      "This establishes uniformity only over the declared residual pair; translating it to a physical multigate schedule still requires valid invocation boundaries and the same complete failure-handling controller."
+    ]
+  },
+  "binary64_implementation_partition": {
+    "warning": "Exact-real global event-time endpoints do not by themselves partition the existing floating-point implementation. Sequential subtractions can split nominally identical thresholds.",
+    "assumed_domain": "Finite nonnegative Python binary64 residuals and fixed finite binary64 timing values, with the existing arithmetic and standard monotone IEEE-754 rounding. Reject NaN/infinity. Treat signed zero as zero.",
+    "predicates": [
+      "r==0",
+      "r<=g_float, where g_float=fl(pre_wait+post_wait)",
+      "c_early(r)==0",
+      "c_early(r)<=g_float",
+      "c_late(r)==0",
+      "c_late(r)<=g_float"
+    ],
+    "carry_functions": {
+      "c_early": "max(0, fl(max(0, fl(r-final_wait))-reset_duration))",
+      "c_late": "max(0, fl(max(0, fl(r-fl(final_wait+g_float)))-reset_duration))"
+    },
+    "proof_route": [
+      "Each readiness predicate is monotone true-to-false as nonnegative r increases: correctly rounded subtraction by a fixed nonnegative constant and max(0,.) are monotone.",
+      "Nonnegative finite binary64 values have the same order as their unsigned bit patterns. Binary-search each predicate for its largest accepted value over that entire finite domain, maintaining an accepted lower bound and rejected upper bound. Verify adjacency by bits/nextafter; handle a predicate accepting the maximum finite float without manufacturing an infinite representative.",
+      "Deduplicate these exact implementation cutoffs. Their right-endpoint intervals, plus any nonempty finite tail, exhaust all admitted binary64 residuals. The readiness vector is constant on each cell by monotonicity and the exhaustive discrete cutoff search.",
+      "The two nominal f+R+g paths use different sequential arithmetic and may have different cutoffs. At most six distinct cutoff values, including zero, give at most seven cells per port and 49 paired representatives.",
+      "After readiness vectors are fixed, the same history induction and common-label argument apply. Sampling a few nextafter values can witness a problem but does not replace the exhaustive monotone-cutoff proof.",
+      "A numerical Choi/SVD evaluation at all representatives is still floating-point numerical evidence. It does not by itself certify matrix-exponential or trace-norm rounding error."
+    ],
+    "current_timing_example": {
+      "pre_wait": 0.3,
+      "post_wait": 0.2,
+      "final_wait": 0.1,
+      "reset_duration": 0.7,
+      "cutoffs": [
+        {
+          "predicate": "r==0",
+          "last_ready": 0,
+          "first_unready": 5e-324
+        },
+        {
+          "predicate": "r<=g_float",
+          "last_ready": 0.5,
+          "first_unready": 0.5000000000000001
+        },
+        {
+          "predicate": "c_early(r)==0",
+          "last_ready": 0.7999999999999999,
+          "first_unready": 0.8
+        },
+        {
+          "predicate": "c_early(r)<=g_float",
+          "last_ready": 1.3,
+          "first_unready": 1.3000000000000003
+        },
+        {
+          "predicate": "c_late(r)==0",
+          "last_ready": 1.2999999999999998,
+          "first_unready": 1.3
+        },
+        {
+          "predicate": "c_late(r)<=g_float",
+          "last_ready": 1.7999999999999998,
+          "first_unready": 1.8
+        }
+      ],
+      "nonempty_cells_per_port": 7,
+      "paired_cells": 49,
+      "verification": "Each cutoff was found by binary search across ordered finite binary64 bit patterns and checked against its immediate successor."
+    }
+  },
+  "negative_control": {
+    "purpose": "Reject the tempting claim that nominal float event times with upper-endpoint representatives already prove implementation coverage.",
+    "settings": "Ideal Node() optics; zero nuclear Hamiltonians; ideal reset with identity nuclear kicks; attempts=2; pre=.3, post=.2, final=.1, reset=.7; dead_time=(.8,.8); incoming r_B=0.",
+    "same_naive_nominal_interval": "(1.2999999999999998, 1.7999999999999998]",
+    "retained_history": [
+      "first attempt: ((0,0),None)",
+      "reset: (success,success)",
+      "second attempt: ((0,1),(1,0))",
+      "gate_success"
+    ],
+    "executed_cases": [
+      {
+        "incoming_r_A": 1.3,
+        "history_probability": 0.07812499999999992,
+        "total_gate_success_probability": 0.10937499999999986
+      },
+      {
+        "incoming_r_A": 1.7999999999999998,
+        "history_probability": 0,
+        "total_gate_success_probability": 0.031249999999999944
+      }
+    ],
+    "result": "PASS: the two inputs share the naive nominal cell but produce different maps. The extra binary64 cutoff is necessary. These two tests are a counterexample, not a substitute for the structural proof."
+  },
+  "analytic_alternative": {
+    "scope": "Exact mathematical channels differ only in their joint wait Hamiltonians. All dissipators, optics, detector rules, resets, preparation, local gates, readout, timing and feedback policies are identical.",
+    "single_wait_proof": [
+      "For Hermitian H, the generator difference is DeltaL(X)=-i[H,X]. Its diamond norm is at most 2||H||op, including arbitrary ancillas.",
+      "Duhamel gives E_H(t)-E_0(t)=integral_0^t E_H(t-s) DeltaL E_0(s) ds. Both surrounding channels are CPTP and have diamond norm one, even though the common dissipator need not commute with H.",
+      "Therefore half diamond distance is at most t||H||op. For two local nodes, the joint Hamiltonian norm is bounded by max_e||H_A,e||op + max_e||H_B,e||op."
+    ],
+    "adaptive_composition_proof": [
+      "Stage the finite hybrid classical/quantum controller as pre1, post1, final1, reset, pre2, post2, final2, interspersed with identical optical, preparation, gate and readout maps.",
+      "An inactive or terminated branch gets the identity at a conceptual stage. This is bookkeeping, not extra physical wait, and its stored elapsed-time label remains unchanged.",
+      "For each stage, bound the controlled-channel difference uniformly over its classical input histories by the maximum active wait bound. Orthogonal classical histories do not contribute a multiplicative branch count.",
+      "Telescope these fixed stages using contraction of the identical intervening CPTP instruments. The total wait bound is W=2(pre_wait+post_wait+final_wait)+reset_duration.",
+      "Thus uniformly over every incoming detector residual, delta <= min(1,W*(max_e||H_A,e||op+max_e||H_B,e||op)). All successful, capped, reset-failed and readout-unavailable branches are included."
+    ],
+    "exact_arithmetic_row_sum_certificate": {
+      "reason": "For Hermitian matrices, the operator norm is bounded by the maximum absolute row sum. For the proposed real matrices, convert every actual binary64 element to Fraction before absolute row sums, and every executed duration to Fraction before sums/products.",
+      "H_A": [
+        ".004 Z",
+        "-.006 Z + .001 X",
+        ".01 Z + .003 X",
+        "0"
+      ],
+      "H_B": "Actual binary64 array produced by -0.6*H_A; use those entries rather than assuming exact scaling by 0.6.",
+      "W_exact": "34227357168015769/18014398509481984",
+      "A_row_sum_exact": "14987979559889011/1152921504606846976",
+      "B_row_sum_exact": "17985575471866813/2305843009213693952",
+      "bound_exact": "1641596574794371101586402927403115/41538374868278621028243970633760768",
+      "approximate_decimal": 0.03952,
+      "outward_binary64_upper_bound": 0.039520000000000007,
+      "rounding_warning": "Nearest binary64 0.03952 is below the exact rational bound. Keep the rational authoritative or round outward.",
+      "interpretation": "This is an analytic model-omission upper bound, independent of numerical expm/SVD accuracy. It is not an experimentally measured gate error and does not certify the numerical channel implementation or omitted physical dynamics."
+    }
+  },
+  "checks_run": {
+    "command_runtime": "python",
+    "OPENBLAS_NUM_THREADS": 1,
+    "results": [
+      "Exhaustive-domain monotone binary64 cutoff searches with immediate-successor checks passed.",
+      "Two complete link_gate runs reproduced the endpoint negative control.",
+      "Exact Fraction arithmetic reproduced the analytic certificate and detected downward rounding of 0.03952.",
+      "Independent zero-time, one-attempt and two-attempt partition checks passed.",
+      "Two additional interior-point actual/approximate channel pairs matched saved endpoint bounds within 4.4e-19 and success probabilities within 1e-14; zero-H trace-preservation checks passed.",
+      "Reviewed all 49 saved cases and the wrapper construction; no new substantive flaw found."
+    ],
+    "no_paid_or_hardware_work": true,
+    "existing_modules_edited": false
+  },
+  "remaining_work": [
+    "Keep the exact rational analytic bound distinct from the numerical representative-based Choi maximum, whose matrix exponentials and trace norms are not interval-certified.",
+    "Actual pulse/readout/reset backaction, variable physical durations, hidden detector memory, calibrated parameters and compilation into a logical schedule remain outside these results."
+  ],
+  "wrapper_review": {
+    "source": "detector_history_audit.py",
+    "saved_run": "outputs/detector_history_audit_20261014.json",
+    "result": "No substantive correctness or scope issue found in readiness classes, retained-label matching, analytic stage duration, or arbitrary data/reference treatment.",
+    "saved_paired_cases": 49,
+    "saved_maximum_numerical_Choi_bound": 0.005850401184896329,
+    "analytic_outward_bound": 0.039520000000000007,
+    "independent_checks": [
+      {
+        "check": "Zero-duration one- and two-attempt partitions",
+        "result": "Both have two one-port readiness cells."
+      },
+      {
+        "check": "Configured one- and two-attempt partitions",
+        "result": "Have three and seven one-port cells respectively."
+      },
+      {
+        "check": "Interior input (.75,.1), saved cells (2,1)",
+        "numerical_bound": 0.0033335222466440344,
+        "difference_from_saved_endpoint_bound": 0.0
+      },
+      {
+        "check": "Interior input (1.4,1.4), saved cells (5,5)",
+        "numerical_bound": 0.002722791645896922,
+        "difference_from_saved_endpoint_bound": 4.336808689942018e-19
+      },
+      {
+        "check": "Exact rational analytic result",
+        "result": "Matches the independent rational proof value exactly; outward binary64 value is above it."
+      }
+    ],
+    "notes": [
+      "Interior tests are regressions of common-label behavior; the exhaustive monotone-cutoff argument establishes coverage.",
+      "Full retained histories are completely positive by composition of the validated instruments. Per-flag numerical PSD checks are diagnostics, not a replacement for that construction argument.",
+      "Uniformity extends to arbitrary classical correlations between detector residual and nuclear data/reference because each residual-conditioned input is covered by the same bound. It does not cover arbitrary inherited electron/data correlations; declared prepared electrons are essential to the invocation interface.",
+      "The misleading real_arithmetic_times field was renamed nominal_float_event_times. The final saved run checks both models for TP/PSD; all 49 zero-H approximation TP residuals also passed independent inspection."
+    ],
+    "reported_numerical_precision": "Approximately 0.0058504; final binary64 digits may change with summation order."
+  }
+}

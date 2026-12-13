@@ -1,0 +1,85 @@
+{
+  "artifact": "rt_vsi_echo_model",
+  "disclaimers": [
+    "DRAFT / ILLUSTRATIVE / UNFITTED SCENARIO -- NOT HARDWARE CALIBRATION.",
+    "No fit, no digitized data, no confidence intervals, no calibrated modulation.",
+    "Ensemble V_Si anchor (Carter 2015): RT echo T2 < 10 us at low field, ~80 us at 68 mT.",
+    "Single V2 (Widmann 2015): T1 = 500 us; T2 inconclusive; ~160 us lower bound;",
+    "~1 ms is an upper-limit estimate from T1 and is NOT a measured T2.",
+    "Widmann is NOT used as a V_Si fit point. Do not extrapolate beyond measured fields."
+  ],
+  "field_scenario": {
+    "field_ref_mt": 68.0,
+    "shape": "straight interpolation between endpoints; clamped; NOT a fit",
+    "t2_at_low_field_note": "scenario choice BELOW the Carter '<10 us at low field' bound; not a measurement",
+    "t2_at_low_field_us": 8.0,
+    "t2_at_ref_us": 80.0
+  },
+  "fields_mT": [
+    0.0,
+    17.0,
+    34.0,
+    51.0,
+    68.0
+  ],
+  "generator": "export_scenarios.py",
+  "numpy_version": "2.4.6",
+  "provenance": {
+    "carter_2015": {
+      "arxiv": "https://arxiv.org/abs/1506.05641",
+      "citation": "S. G. Carter et al., Phys. Rev. B 92, 161202(R) (2015)",
+      "doi": "10.1103/PhysRevB.92.161202",
+      "measured": "spin-echo T2 below 10 us at low field, rising to ~80 us at 68 mT over a field sweep; the echo envelope is modulated and the modulation is attributed to nuclear spins and described by a model",
+      "system": "room-temperature ENSEMBLE Si-vacancy (V_Si / VSi) in 4H-SiC",
+      "used_here_for": "shape anchor only (field-dependent T2 endpoints + modulation)"
+    },
+    "widmann_2015": {
+      "arxiv": "https://arxiv.org/abs/1407.0180",
+      "citation": "M. Widmann et al., Nature Materials 14, 164-168 (2015)",
+      "doi": "10.1038/nmat4145",
+      "measured": "T1 = 500 us; the Hahn-echo trace is too modulated for a conclusive T2; a revival near 160 us is only a LOWER BOUND; ~1 ms is only an UPPER-LIMIT estimate derived from T1",
+      "system": "room-temperature SINGLE V2 (divacancy) in 4H-SiC",
+      "used_here_for": "exposed as a SEPARATE bounds-only reference; NOT a V_Si fit point and NOT a measured T2"
+    }
+  },
+  "scenarios": [
+    {
+      "description": "pure exponential envelope; modulation disabled (A = 0)",
+      "modulation_amplitude": 0.0,
+      "modulation_damping_us": null,
+      "modulation_frequency_mhz": 0.5,
+      "name": "modulation_off"
+    },
+    {
+      "description": "illustrative undamped nuclear-spin modulation (A = 0.3, f = 0.5 MHz)",
+      "modulation_amplitude": 0.3,
+      "modulation_damping_us": null,
+      "modulation_frequency_mhz": 0.5,
+      "name": "modulation_on"
+    },
+    {
+      "description": "illustrative damped modulation (A = 0.3, f = 0.5 MHz, tau_mod = 100 us)",
+      "modulation_amplitude": 0.3,
+      "modulation_damping_us": 100.0,
+      "modulation_frequency_mhz": 0.5,
+      "name": "modulation_on_damped"
+    }
+  ],
+  "status": "DRAFT / ILLUSTRATIVE / UNFITTED SCENARIOS -- NOT HARDWARE CALIBRATION",
+  "stretch": 1.0,
+  "tau_grid_us": {
+    "points": 2001,
+    "start": 0.0,
+    "stop": 200.0
+  },
+  "widmann_reference": {
+    "coherence_revival_lower_bound_us": 160.0,
+    "conclusive_t2": null,
+    "not_for_vsi_fit": true,
+    "note": "echo trace too modulated for a conclusive T2; ~1 ms is an upper-limit estimate from T1, NOT a measured T2",
+    "system": "single V2 at room temperature (Widmann 2015)",
+    "t1_derived_upper_limit_estimate_us": 1000.0,
+    "t1_us": 500.0,
+    "t2_measured": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "purpose": "Experiment specification for qualifying dedicated-ancilla electron readout while retaining nuclear data; no measurements claimed.",
+  "source_scope": {
+    "url": "https://arxiv.org/html/2512.20281v1",
+    "assessment": "Sections IV-V report spectroscopy and localization; full register initialization/readout/entangling operations remain future work. The inspected text does not supply the joint spectator channel needed here. This is a source-specific finding, not an exhaustive literature absence claim."
+  },
+  "device": "Same V2 electron, on-axis readout nucleus and separately addressable data nucleus; fixed device/settings identifiers.",
+  "input_design": {
+    "electron_states": [
+      "0",
+      "1",
+      "+",
+      "+i"
+    ],
+    "data_states": [
+      "0",
+      "1",
+      "+",
+      "+i"
+    ],
+    "electron_measurement_bases": [
+      "Z",
+      "X"
+    ],
+    "data_output_tomography_axes": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "settings_per_sequence_length": 96,
+    "rationale": "Four linearly independent single-qubit states span operators; 16 product inputs and three output axes characterize the destructive electron-to-data instrument for each measurement basis. Entangled reference preparation is not required for linear reconstruction."
+  },
+  "sequences": [
+    "Matched-duration idle reference with the same data preparation/tomography.",
+    "Ancilla preparation only, including electron resets.",
+    "Complete electron mapping, repetitive ancilla readout and resets.",
+    "Complete operation following recorded optical link attempts; retain number and duration of attempts."
+  ],
+  "records": [
+    "device/run/shot/settings identifiers",
+    "prepared states and chosen output axis",
+    "raw photons/time trace, report and confidence threshold",
+    "accept/reject/no-click/charge-loss outcome, including failed attempts",
+    "data survival flag and tomography outcome when available",
+    "full duration, link attempts, ancilla preparation retries, drift block"
+  ],
+  "analysis": [
+    "Randomize interleaved settings; retain unconditional frequencies and conditional data states for every reported outcome.",
+    "Fit subnormalized completely positive maps from electron+data inputs to surviving data, with explicit loss outcome; check trace preservation across all outcomes.",
+    "Propagate preparation/tomography calibration uncertainty and check model on held-out settings; assumed SPAM calibration must not be mistaken for independent channel identification.",
+    "Compare conditional data disturbance with matched-duration control without subtracting independent error probabilities as if additive.",
+    "Use measured joint instrument in remote-CNOT model; report error alone cannot determine the data channel."
+  ],
+  "limitations": "No sample count, confidence target or pass threshold invented. Choose these from an architecture error budget and pilot variance before acquiring qualification data. Leakage dimensions and unobservable loss outputs must be represented explicitly; a qubit-only fit cannot establish absence of leakage.",
+  "next_decision": "Obtain this instrument or equivalent existing raw data before treating the dedicated-ancilla branch as a calibrated operating point."
+}

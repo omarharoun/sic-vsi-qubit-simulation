@@ -1,0 +1,178 @@
+{
+  "scope": "Capacity-only sensitivity for the actual 40-cell preparation/readout map.\nAssigned iid qualification probabilities; excludes routing and gate compatibility.\n",
+  "required_cells": 40,
+  "nuclear_roles": 50,
+  "electron_roles": 40,
+  "required_double_capacity": 10,
+  "single_capacity_roles": 30,
+  "occupancy": {
+    "0": [
+      0
+    ],
+    "1": [
+      1
+    ],
+    "2": [
+      2
+    ],
+    "3": [
+      3
+    ],
+    "4": [
+      4
+    ],
+    "5": [
+      5
+    ],
+    "6": [
+      6
+    ],
+    "7": [
+      7
+    ],
+    "8": [
+      8
+    ],
+    "9": [
+      9
+    ],
+    "10": [
+      10
+    ],
+    "11": [
+      11
+    ],
+    "12": [
+      12
+    ],
+    "13": [
+      13
+    ],
+    "14": [
+      14
+    ],
+    "15": [
+      15
+    ],
+    "16": [
+      16
+    ],
+    "17": [
+      17
+    ],
+    "18": [
+      18,
+      19
+    ],
+    "19": [
+      20
+    ],
+    "34": [
+      21
+    ],
+    "20": [
+      22,
+      23
+    ],
+    "21": [
+      24,
+      25
+    ],
+    "22": [
+      26,
+      27
+    ],
+    "23": [
+      28
+    ],
+    "38": [
+      29
+    ],
+    "24": [
+      30
+    ],
+    "35": [
+      31
+    ],
+    "25": [
+      32,
+      33
+    ],
+    "26": [
+      34,
+      35
+    ],
+    "27": [
+      36
+    ],
+    "36": [
+      37
+    ],
+    "28": [
+      38,
+      39
+    ],
+    "29": [
+      40,
+      41
+    ],
+    "30": [
+      42,
+      43
+    ],
+    "31": [
+      44
+    ],
+    "39": [
+      45
+    ],
+    "32": [
+      46
+    ],
+    "37": [
+      47
+    ],
+    "33": [
+      48,
+      49
+    ]
+  },
+  "results": [
+    {
+      "assigned_p1": 0.1,
+      "assigned_p2": 0.01,
+      "minimum_candidates_for_95pct_capacity": 1568,
+      "probability": 0.9502034409891921,
+      "probability_one_fewer": 0.9499605028956324
+    },
+    {
+      "assigned_p1": 0.3,
+      "assigned_p2": 0.05,
+      "minimum_candidates_for_95pct_capacity": 311,
+      "probability": 0.9503499511974002,
+      "probability_one_fewer": 0.9491022922409804
+    },
+    {
+      "assigned_p1": 0.5,
+      "assigned_p2": 0.1,
+      "minimum_candidates_for_95pct_capacity": 154,
+      "probability": 0.9509388852943628,
+      "probability_one_fewer": 0.9483729379817543
+    },
+    {
+      "assigned_p1": 0.8,
+      "assigned_p2": 0.3,
+      "minimum_candidates_for_95pct_capacity": 57,
+      "probability": 0.9644630050223788,
+      "probability_one_fewer": 0.9459823701214363
+    },
+    {
+      "assigned_p1": 1.0,
+      "assigned_p2": 1.0,
+      "minimum_candidates_for_95pct_capacity": 40,
+      "probability": 1.0,
+      "probability_one_fewer": 0.0
+    }
+  ],
+  "limitations": "Optimistic iid inventory bound only. Probabilities are hypothetical complete operating qualifications, not optical yield. No spatial correlation, compatible optical graph, role-specific control, spare capacity, extra readout nuclei, fabrication process or fault-tolerance qualification."
+}

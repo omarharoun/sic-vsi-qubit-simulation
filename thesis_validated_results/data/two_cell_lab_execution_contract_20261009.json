@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-09",
+  "status": "Laboratory execution design for partner adaptation; no apparatus, settings, measurements or laboratory completion are claimed.",
+  "scope": "Qualify a two-cell V2 optical connection together with separately identified nuclear data memories; use the measured instruments to update the logical model. Electron Bell entanglement, a nuclear memory link and fault tolerance are distinct milestones.",
+  "reused_artifacts": [
+    "thesis_validated_results/documents/SiC_two_cell_collaboration_package.docx",
+    "thesis_validated_results/notebooks/23_two_cell_lab_planning.ipynb",
+    "sic_takeover/outputs/noisy_optical_calibration_contract_20261009.json",
+    "sic_takeover/outputs/noisy_optical_physical_contract_20261009.json",
+    "sic_takeover/outputs/fabrication_link_requirements_20261008.json"
+  ],
+  "reconciliation": [
+    "The package's previously unspecified spin-photon analyzer is replaced for this candidate by the current explicitly modeled two-round double-heralding sequence. Its physical V2 implementation still needs laboratory qualification.",
+    "Current detector-parity corrections target psi+ = (01+10)/sqrt(2), not notebook 23's singlet. Use the psi+ witness signs and never apply the notebook's singlet default unchanged.",
+    "Notebook 23's complete binary/no-leakage/iid witness and renewal waiting calculation remain restricted references. This contract retains unavailable states, all verification failures and detector/history carryover.",
+    "Existing local optical and nuclear studies supply synthetic validation and identifiability checks. They do not populate calibrated hardware fields."
+  ],
+  "cell_roles": {
+    "E": "Signed V2 electron working pair with documented dark/bright optical selection, spin controls and measured leakage outside that pair.",
+    "D": "A separately identified nuclear data spin prepared and measured on complementary axes; it remains occupied during optical attempts.",
+    "Q": "An additional qualified nuclear readout spin only when the chosen electron readout uses nuclear assistance. Prepare and calibrate Q explicitly; it must not silently reuse occupied D.",
+    "readout_gate": "Demonstrate the full electron-report instrument and its action on D, including any Q preparation, mapping, optical cycling and reset. If this allocation is unavailable, a direct electron instrument needs its own measured D-preservation channel before the cell qualifies.",
+    "milestones": "First electron-electron entanglement plus separate driven-memory characterization. Only after local transfer calibration, transfer the Bell pair to D_A,D_B and repeat verification after storage. A successful electron witness alone does not prove nuclear entanglement."
+  },
+  "minimum_capabilities": [
+    {
+      "capability": "Tracked V2 samples and fabrication characterization",
+      "requirements": "Known orientation/isotope/process history; optical and structural mapping; specimen tracking before and after processing; cryogenic access and two independently addressable qualified cells. Existing devices can support initial optical/local tests before any new fabrication run."
+    },
+    {
+      "capability": "Optical preparation and coherent control",
+      "requirements": "Resonant excitation of the approved signed transition, programmable two-pulse emission sequence and inter-round spin flip, charge/resonance checks and repump; independently calibrated powers at the sample and pulse envelopes. Frequency, polarization and mode matching between endpoints must be measurable and stable over the intended block."
+    },
+    {
+      "capability": "Spin control and analysis",
+      "requirements": "Phase-referenced electron microwave and nuclear control; preparation and analysis along X,Y,Z; all required directions of electron-nuclear mapping; outcomes distinguishing or bounding computational, metastable and unavailable populations. Hidden metastable histories are inferred through a calibrated instrument, not logged as if directly observed."
+    },
+    {
+      "capability": "Optical interference and detection",
+      "requirements": "Two-input interference with measured beamsplitter transfer, stable mode/polarization handling, independently characterized detectors and common-clock time tagging. Record whether each detector is threshold or number resolving, its loss/background model and recovery response. A balanced splitter and abrupt dead-time cutoff require verification before using the current model unchanged."
+    },
+    {
+      "capability": "Synchronized controller and immutable records",
+      "requirements": "Record all pulse, qualification, detection, analysis, reset and recovery timestamps; choose verification bases after heralding; retain failed attempts and raw time tags. Archive configuration and calibration versions alongside device identifiers."
+    }
+  ],
+  "settings_freeze": "Use laboratory-calibrated transition frequencies, pulse areas/durations, optical powers, temperature and field. Select them on calibration data, then freeze them with the detector windows, spin-frame convention, retry policy and acquisition program before confirmation. No voltage, laser power, implantation recipe or universal placement tolerance is invented here.",
+  "fabrication_cohorts": {
+    "primary_reference": "One selected a-plane V2 material/creation recipe, held fixed within a comparison. Compare an unpatterned baseline, protected process-chemistry witness, waveguide without reflector and waveguide plus reflector; track matched sites where possible.",
+    "electrodes": "If tuning electrodes are needed, include electrode-processing controls and interleaved zero/bias/zero measurements on the same emitter. Record local field estimates and current/temperature, not voltage alone. Surface treatments are separate process splits.",
+    "alternative": "A c-plane bonded/thinned microdisk is a separate cohort with bulk, bonded/thinned-unpatterned and patterned witnesses; do not infer a geometry effect by comparing unmatched a-plane and c-plane samples.",
+    "yield_denominators": "Starting addresses, located emitters, optical survivors, D/Q/control-qualified cells and operating two-cell pairs remain separate. Record all exclusions and missing tests; use the joint pass distribution and wafer/run grouping. Two selected good devices are not a manufacturing-yield measurement.",
+    "sample_sizing": "Use pilot survival/register rates and uncertainty to select a batch and screening budget before production. No sample count or isotope fraction is recommended from hypothetical occupancy alone."
+  },
+  "experiment_sequences": [
+    {
+      "id": "S0",
+      "name": "Detector and timing calibration",
+      "sequence": "Acquire excitation-off backgrounds and source-blocked backgrounds under the actual drive; test known incident photon levels at each detector input; measure two-pulse response versus separation; verify clocks, pulse envelopes and both gate windows.",
+      "controls": "Blocked A, blocked B, both blocked, drive off and drive present; check cross-port and inter-round correlations, afterpulsing and count saturation.",
+      "outputs": "Detector efficiency, observed pre-saturation Poisson means or evidence against that model, response categories, dead-time law, detector state at the next attempt and effective-versus-physical time mapping."
+    },
+    {
+      "id": "S1",
+      "name": "Single-cell optical branching and recovery",
+      "sequence": "Prepare calibrated bright/dark states, apply the declared optical pulse and analyze ground/metastable/unavailable populations with delayed probes. Add a superposition input and complementary phase analysis for coherent under-excitation. Measure useful-photon probability and a separate total-radiative reference; collect population and photon data at held-out delays and after a second pulse.",
+      "controls": "No pulse, detuned/blocked pulse, matched idle and independently characterized analysis/reset. Interleave reference states and account for charge-resonance selection.",
+      "outputs": "Fit the Node branching probabilities, collection, metastable survival and return fractions with joint uncertainty. Without the independent radiative reference, retain the radiative/collection/preserve_return degeneracy instead of reporting unique fitted values. For valid probabilities, radiative->radiative+epsilon, collection->radiative*collection/(radiative+epsilon), preserve_return->preserve_return-epsilon leaves the whole collected-photon/spin emission instrument unchanged. More shots of that same instrument cannot resolve it; unknown SPAM contrast or incident reference brightness add further ambiguities."
+    },
+    {
+      "id": "S2",
+      "name": "Local nuclear memory under actual operation",
+      "sequence": "Prepare D in +X,-X,+Y,-Y,+Z,-Z. Apply matched quiet idle, optical attempts, repump, electron reset, electron readout and the complete intended cycle in separate randomized/interleaved groups. Vary both elapsed delay and attempt count to distinguish time-driven decay from cycle-driven disturbance. Measure each output along X,Y,Z and record population, phase, charge/leakage and every reported electron outcome.",
+      "controls": "Conditioned electron-0/electron-1 Ramsey/rotation references; pulse-off matched-duration references; Q mapping/readout on and off when Q is used; recovery delays before versus after the ground-state flip; separate data from accepted and rejected optical histories without discarding either.",
+      "outputs": "Conditional nuclear instruments or compatible Hamiltonian/channel sets, not a single passive T2. For the current joint model supply H_0,H_1,H_M,H_L as explicit Hermitian 2x2 matrices in radians per time unit, metastable return law and accessible-ground reset success plus conditional nuclear action. Population recovery alone does not determine H_M; identity terms relative between electron sectors require phase calibration."
+    },
+    {
+      "id": "S3",
+      "name": "Two-source optics before spin entanglement",
+      "sequence": "At the same qualified settings, measure each arm's useful emission and nonoverlapping loss factors, then scan relative delay, polarization and detuning across the two-source interference condition. Repeat under the selected repump history and drive duty cycle.",
+      "controls": "Distinguishable-photon condition, one arm blocked, both arms blocked and signal/background timing windows fixed on calibration data.",
+      "outputs": "Mode overlap and phase stability compatible with the chosen optical model, detector/background-aware interference, and joint two-device charge/frequency eligibility. Fluorescence counts in a different spectral branch do not identify useful ZPL probability."
+    },
+    {
+      "id": "S4",
+      "name": "Two-round electron link and Bell verification",
+      "sequence": "Qualify both cells; prepare E_A,E_B in the declared superposition and retain any separately prepared D state. Execute first emission and detection. Continue only for observed report (1,0) or (0,1); otherwise record rejection and execute the declared recovery policy. Apply the qualified inter-round flips with measured before/after waits, then the second emission. Accept only a single occupied output under the configured report convention in both rounds. Record the detector-parity correction, then randomly select XX,YY or ZZ verification after heralding and apply the calibrated analysis rotations/readout.",
+      "controls": "Known product inputs, deliberately scrambled inter-round phase, blocked-arm and off-excitation runs. These diagnose false heralds and correction signs; none replaces the Bell witness.",
+      "outputs": "All accepted and rejected states/reports with physical elapsed time and readout availability, the leakage-aware psi+ witness, and accepted heralds per total wall time. Threshold double-photon events and PNR 2+ events follow the declared detector response, never an implicit photon-qubit approximation."
+    },
+    {
+      "id": "S5",
+      "name": "Optional nuclear transfer and logical-model input",
+      "sequence": "Only after transfer-gate qualification, transfer the electron Bell state to the allocated D spins, store for predeclared delays and verify the nuclear pair using calibrated nuclear analysis. Propagate joint calibrated channel uncertainty into the existing complete logical-operation model, preserving herald-conditioned timing and readout/reset effects.",
+      "outputs": "A nuclear link requires its own witness and survival record. Logical simulations require complete operation instruments and must test distance suppression independently; neither the electron nor nuclear witness implies fault tolerance."
+    }
+  ],
+  "raw_data_schema": {
+    "run_record": ["run_id", "protocol_and_code_version", "calibration_ids_and_validity_block", "wafer_die_device_emitter_ids_A_B", "signed_E_D_Q_basis_and_assignment", "fabrication_history_reference", "settings_with_units", "pulse_sequence_and_reference_clock", "detector_input_reference_planes", "observed_herald_rule_and_Pauli_frame", "preregistered_analysis_hash"],
+    "attempt_record": ["run_id_cycle_id_attempt_index", "absolute_start_end_timestamps", "E_D_Q_preparation_choices_and_reported_checks", "charge_resonance_checks_A_B_with_raw_counts", "all_pulse_edges_and_waits", "first_and_second_window_raw_detector_time_tags", "reported_counts_and_saturation_flags", "initial_final_detector_dead_remaining", "herald_accept_reject_reason_or_second_round_not_attempted", "applied_or_tracked_correction", "repump_reset_and_recovery_events", "D_memory_age", "analysis_basis_draw_and_timestamp", "raw_E_D_Q_readout_counts_and_classified_outcomes", "leakage_charge_loss_missing_data_flags", "calibration_and_controller_versions"],
+    "analysis_record": ["setting", "total_heralded_trials_assigned", "joint_plus_minus_leakage_unresolved_tallies", "signed_correlation_score_sum", "computational_survival_score_sum", "calibration_confidence_set_reference", "fixed_sample_plan_and_completion_status"],
+    "rules": "Separate physical photon times from derived threshold/PNR reports. Keep unknown hidden spin histories unknown. Every heralded verification trial remains in its assigned setting denominator, including missing readout. Preserve original raw data and record derived transformations; never overwrite raw records with corrected aggregates."
+  },
+  "SPAM_and_selection_contract": {
+    "calibration": "Characterize preparation, axis rotations, readout outcomes and rejection/leakage jointly at the actual settings. A second imperfect readout is not ground truth. Use independently justified calibration states or a self-consistent model with explicit gauge/identifiability limits; propagate its confidence set instead of subtracting one scalar readout error.",
+    "axes": "For each endpoint, state how the calibrated pre-readout rotation realizes X,Y,Z and its frame sign. Corrections must precede analysis or be propagated through basis/outcome labels. Verify the convention on known phase and product-state controls.",
+    "selection": "Heralding uses only preregistered optical/control records, never later verification outcomes. Basis selection is generated after the accepted herald. Charge/resonance eligibility and its failures remain in the wall-time denominator. Do not postselect a physically good computational subspace using verification results.",
+    "drift": "Randomize/interleave settings and references, preserve session/block identities and test predicted stability on held-out blocks. If independence/stationarity fails, the iid statistical route below is not a valid claim; preregister a justified correlated-data analysis for a new confirmation run rather than deleting inconvenient blocks."
+  },
+  "Bell_witness": {
+    "target": "psi+ = (01+10)/sqrt(2) after the fixed observed-detector correction.",
+    "identity": "F = Tr[rho |psi+><psi+|] = (Pcomp + Cxx + Cyy - Czz)/4, where Pcomp projects onto both computational subspaces and Pauli operators are zero outside them. This is an overlap on the full normalized heralded state; no division by Pcomp.",
+    "derivation_check": "Verified the 16x16 zero-extended projector identity numerically to 1e-15, plus ideal psi+, computational product-state and unavailable-state controls. Any separable state has F <= 1/2, including extra local leakage dimensions.",
+    "scores": "Use four target observables T=(Pcomp,XX,YY,-ZZ). Correlation report scores are the appropriate signed product of local +/- outcomes, zero for a calibrated leakage outcome, and -1 for unresolved/missing analysis. The computational-survival score is one only for a classified joint computational outcome, zero otherwise. Reuse ZZ records for Pcomp if its effective measurement is calibrated. Every assigned heralded trial is counted.",
+    "calibration_bias": "For each score observable M_j and ideal T_j, obtain a simultaneous calibration confidence set ensuring T_j-M_j+beta_j*I is positive semidefinite for every allowed measurement model, with beta_j >= 0. This provides a conservative lower bound despite SPAM, misclassified leakage and the assigned unresolved scores. Do not set beta to zero by assumption. If this operator/instrument bound cannot be supported, report statistics without claiming calibrated entanglement.",
+    "statistical_rule": "For one preregistered primary witness, default total risk alpha=0.05, split alpha_stat=0.025 and alpha_cal=0.025. For fixed sample counts with independent draws from the declared common heralded-state ensemble, use one-sided Hoeffding plus a four-term union bound: e_P=sqrt(log(4/alpha_stat)/(2*n_P)); e_i=sqrt(2*log(4/alpha_stat)/n_i) for each correlation. F_lower=max(0,(sum_j sample_mean_score_j - sum_j(e_j+beta_j))/4). Coverage is at least 1-alpha_stat-alpha_cal. Sharing ZZ observations with Pcomp does not require independence between those estimators for the union bound. Multiple pairs, storage times or confirmatory variants require a preregistered allocation of the total claim-family risk; do not select the most favorable nominal 95% result.",
+    "decision": "Claim this calibrated two-cell entanglement milestone only if F_lower > 1/2 and all calibration/selection prerequisites pass. Otherwise report inconclusive or failed performance under the tested settings; neither outcome proves a universal limitation of SiC. This is not a loophole-free Bell test or a fault-tolerance threshold.",
+    "sample_plan": "No shot count is prescribed. Use separate pilot data to estimate anticipated witness margin, calibration uncertainty and herald throughput; choose and freeze per-setting counts and wall-time cap by an explicit precision/power calculation before confirmation. Complete the plan without stopping when significance appears. If the cap prevents completion, report the planned fixed-count test incomplete unless an alternative valid rule was preregistered."
+  },
+  "staged_decision_gates": [
+    {
+      "gate": "G1 optical instrument fit",
+      "pass": "All required observations and independent calibrations support an identifiable parameter set or explicitly retained compatible set; held-out delay/second-pulse predictions fit within the declared simultaneous uncertainty and model-check rule.",
+      "failure_action": "Revise the effective model or obtain the missing calibration; do not choose a single parameter vector from a degeneracy."
+    },
+    {
+      "gate": "G2 single-cell operating memory",
+      "pass": "The allocated D and optional Q roles are physically available; outcome-resolved driven-memory/control instruments predict held-out sequences with uncertainty. Their required quality/time limits must come from the declared subsequent task, not an assumed 1% proxy.",
+      "failure_action": "Change the optical/readout/reset sequence or cell allocation before declaring a preserved-memory link. An electron-only link experiment can still be reported with that narrower scope."
+    },
+    {
+      "gate": "G3 two-cell Bell witness",
+      "pass": "The preregistered leakage-aware calibrated bound exceeds 1/2 and acceptance/timing/failure records are complete; report memory characterization separately.",
+      "failure_action": "Attribute the dominant loss, false-herald, phase or readout issue using calibration controls; use a fresh confirmation set after any change."
+    },
+    {
+      "gate": "G4 logical-model update",
+      "pass": "Replace assumed optical/local instruments with the compatible measured joint channel set, retain nonrenewal and herald-conditioned histories, and propagate parameter uncertainty. A subsequent predeclared logical-operation study must establish the relevant error suppression and resource accounting.",
+      "failure_action": "Keep the architecture conditional or revise it. A Bell witness, fitted channel, single distance or ideal transfer does not establish fault tolerance or scalable manufacturing."
+    }
+  ],
+  "work_boundary": {
+    "can_do_now": "Validate measurement operators and Bell signs, simulated calibration identifiability, held-out synthetic fits, electron-nuclear instrument composition, uncertainty propagation and raw-data analysis using labeled synthetic data; compare conditional process requirements and prepare the acquisition checklist.",
+    "requires_lab": "Choose attainable apparatus-specific settings; fabricate/process or obtain cells; measure actual branching, collection, detector response, control, operating nuclear channels and joint yield; run the confirmation experiment. A collaborator must release the pulse/process program for its apparatus before execution.",
+    "not_a_block_to_theory": "Missing hardware data limits empirical claims but does not prevent completing the current simulated workflow or preparing these laboratory records."
+  },
+  "review_limits": "This contract extends the existing collaboration package and notebook rather than replacing their history. It does not supply hardware performance, an experimental sample-size recommendation, new process parameters or a fault-tolerant operating point."
+}

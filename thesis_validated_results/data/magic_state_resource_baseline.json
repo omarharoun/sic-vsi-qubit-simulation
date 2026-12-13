@@ -1,0 +1,105 @@
+{
+  "scope": "ideal Clifford, iid diagonal input errors; no SiC hardware qualification",
+  "source": "https://arxiv.org/html/quant-ph/0403025",
+  "accepted_weight_counts": {
+    "0": 1,
+    "3": 35,
+    "4": 105,
+    "5": 168,
+    "6": 280,
+    "7": 435,
+    "8": 435,
+    "9": 280,
+    "10": 168,
+    "11": 105,
+    "12": 35,
+    "15": 1
+  },
+  "rows": [
+    {
+      "raw_input_error": 0.001,
+      "level": 1,
+      "acceptance": 0.9851045810483217,
+      "output_error": 3.510537795740123e-08,
+      "expected_raw_states": 15.226809709926844
+    },
+    {
+      "raw_input_error": 0.001,
+      "level": 2,
+      "acceptance": 0.9999994734194604,
+      "output_error": 1.514220249287148e-21,
+      "expected_raw_states": 228.4022659210911
+    },
+    {
+      "raw_input_error": 0.001,
+      "level": 3,
+      "acceptance": 1.0,
+      "output_error": 1.2151648347814406e-61,
+      "expected_raw_states": 3426.0339888163667
+    },
+    {
+      "raw_input_error": 0.01,
+      "level": 1,
+      "acceptance": 0.8600903336704239,
+      "output_error": 3.60876839653233e-05,
+      "expected_raw_states": 17.44002857930946
+    },
+    {
+      "raw_input_error": 0.01,
+      "level": 2,
+      "acceptance": 0.9994588214644805,
+      "output_error": 1.6450992273590812e-12,
+      "expected_raw_states": 261.742077884035
+    },
+    {
+      "raw_input_error": 0.01,
+      "level": 3,
+      "acceptance": 0.9999999999753231,
+      "output_error": 1.5582758480647308e-34,
+      "expected_raw_states": 3926.1311683574095
+    },
+    {
+      "raw_input_error": 0.05,
+      "level": 1,
+      "acceptance": 0.46606300937499967,
+      "output_error": 0.005140367045552379,
+      "expected_raw_states": 32.1844894322665
+    },
+    {
+      "raw_input_error": 0.05,
+      "level": 2,
+      "acceptance": 0.925612628773823,
+      "output_error": 4.82857000299692e-06,
+      "expected_raw_states": 521.565206087917
+    },
+    {
+      "raw_input_error": 0.05,
+      "level": 3,
+      "acceptance": 0.9999275738979927,
+      "output_error": 3.940305833263393e-15,
+      "expected_raw_states": 7824.04475638239
+    },
+    {
+      "raw_input_error": 0.1,
+      "level": 1,
+      "acceptance": 0.21978640000000008,
+      "output_error": 0.04772674001768992,
+      "expected_raw_states": 68.24808086396608
+    },
+    {
+      "raw_input_error": 0.1,
+      "level": 2,
+      "acceptance": 0.48266370435877737,
+      "output_error": 0.004436970013358244,
+      "expected_raw_states": 2120.982381137428
+    },
+    {
+      "raw_input_error": 0.1,
+      "level": 3,
+      "acceptance": 0.9354762709620964,
+      "output_error": 3.098569809058701e-06,
+      "expected_raw_states": 34009.13171676857
+    }
+  ],
+  "validation": "32768 masks enumerated; closed-form checks; endpoints and cubic coefficient checked"
+}

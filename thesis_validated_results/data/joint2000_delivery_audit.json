@@ -1,0 +1,24 @@
+{
+  "shots": 2000,
+  "accepted": 2000,
+  "proposals": 4001,
+  "branches": {
+    "1": 1605,
+    "0": 395
+  },
+  "counts": {
+    "conditioned": 128,
+    "mean_model": 130,
+    "improved": 3,
+    "worsened": 1
+  },
+  "source_sha256": {
+    "complete.json": "cfaf3e6f729e0b064311691f5d0e8deab422ba7b235396bcd1daf1f4ae9fa33e",
+    "decoder_check.json": "0d3b44b84d9a9f87d4138e01dd316cbcf201c9210e154270112812553bf9aaba",
+    "evaluation.json": "460d161c1f5f7cd9bfba043823138bbf10ba6e0dcd8d946fb465a3eef29bcd3c",
+    "analysis_plan.json": "e139e69254a8d5ea8298d28248ccc20b0fe6f56f869596c574d15be0d7a1b1fe"
+  },
+  "timing_layers_checked": 1443960,
+  "conclusion": "No demonstrated timing-aware decoder advantage in this selected-input assigned-noise study.",
+  "scope": "40-cell complete CNOT, X/++ input, 300Hz links, nuclearT2=10s, bufferT2=1s, assigned primitive/opticalp1e-4. No universal, distance-scaling or hardware qualification."
+}

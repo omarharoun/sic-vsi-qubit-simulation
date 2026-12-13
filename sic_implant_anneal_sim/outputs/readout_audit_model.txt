@@ -1,0 +1,18 @@
+main text (out of bright 0.9 Hz, out of dark 0.18 Hz):
+   P(flip in 7 ms): bright 6.28e-03, dark 1.26e-03
+   no-rejection initial-state F (model) = 0.99890 at threshold n >= 12
+   macro  criterion <= 1e-4 (model-dependent): acceptance 0.0653 (bright 0.0809, dark 0.0497; dark n <= 0, bright n >= 66)
+   pooled criterion <= 1e-4 (model-dependent): acceptance 0.1188 (bright 0.1878, dark 0.0497; dark n <= 0, bright n >= 62)
+   predicted steady-state bright occupancy: 0.167
+supplement equations (bright->dark 0.18 Hz, dark->bright 0.85 Hz):
+   P(flip in 7 ms): bright 1.26e-03, dark 5.93e-03
+   no-rejection initial-state F (model) = 0.99821 at threshold n >= 31
+   macro  criterion <= 1e-4 (model-dependent): acceptance 0.0355 (bright 0.0215, dark 0.0495; dark n <= 0, bright n >= 71)
+   pooled criterion <= 1e-4 (model-dependent): acceptance 0.4875 (bright 0.0639, dark 0.9110; dark n <= 5, bright n >= 67)
+   predicted steady-state bright occupancy: 0.825
+no flips during readout:
+   P(flip in 7 ms): bright 0.00e+00, dark 0.00e+00
+   no-rejection initial-state F (model) = 1.00000 at threshold n >= 18
+   macro  criterion <= 1e-4 (model-dependent): acceptance 1.0000 (bright 1.0000, dark 1.0000; dark n <= 17, bright n >= 19)
+   pooled criterion <= 1e-4 (model-dependent): acceptance 1.0000 (bright 1.0000, dark 1.0000; dark n <= 17, bright n >= 19)
+K25 Fig. S2 digitized bright occupancy (M-fig via pixel classification): 0.164, bounds 0.031-0.298

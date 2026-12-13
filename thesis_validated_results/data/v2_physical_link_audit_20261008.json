@@ -1,0 +1,125 @@
+{
+  "title": "Physical audit of a candidate V2 Barrett-Kok link",
+  "date": "2026-10-08",
+  "scope": "Bounded primary-source audit and physical protocol specification. No new simulation or experimental validation.",
+  "decision": {
+    "status": "PROPOSED_CONDITIONAL_BASELINE",
+    "baseline": "Retain two-round Barrett-Kok double heralding as the first mathematical validation target. It already underlies LINK_PROTOCOL_REVIEW.md; it is not a new protocol introduced by Coda.",
+    "physical_claim": "V2 has useful spin-selective optical structure, but the complete coherent two-node optical instrument has not been qualified by the inspected sources.",
+    "alternative": "Time-bin spin-photon encoding followed by a photonic Bell measurement remains a separate candidate. A published V2 time-bin proposal supplies physical motivation, not a measured two-node implementation. Do not transfer branch rules, efficiencies, or fidelity formulas between protocols.",
+    "reason": "BK exposes a small set of necessary physical operations and permits reuse of existing calculations. It does not remove the need to characterize spin-changing optical events."
+  },
+  "local_material_reviewed": [
+    "sic_takeover/LINK_PROTOCOL_REVIEW.md",
+    "sic_takeover/v2_branching.py",
+    "sic_takeover/outputs/v2_branching.json",
+    "sic_takeover/outputs/v2_reflector_fabrication_evidence.json",
+    "sic_implant_anneal_sim/LINK_PROTOCOL_HANDOFF.md",
+    "sic_implant_anneal_sim/V2_GATE_IMPLEMENTATION_AUDIT.md"
+  ],
+  "source_evidence": [
+    {
+      "id": "Liu2024_dynamics",
+      "url": "https://www.nature.com/articles/s41534-024-00861-6",
+      "pdf": "https://www.nature.com/articles/s41534-024-00861-6.pdf",
+      "inspected_pdf_mirror": "https://inspirehep.net/files/ead5a7624e9636ae150a1ad9368a8210",
+      "locations": "Electronic fine structure; spin-dependent lifetimes; Table 1; Discussion; Fig. 5a-b, visually checked on printed PDF page 6.",
+      "evidence": "V2 is the negatively charged cubic-site vacancy in 4H-SiC. Ground and excited optical manifolds are orbital-singlet 4A2 spin quartets. O1 connects |ms|=1/2; O2 connects |ms|=3/2. Figure 5 selects the negative-sign pair and proposes coherent MW rotations, O2 pulses and a field example of 5 mT. The paper independently supports approximately 1 GHz optical-line separation for V2. Bulk excited lifetimes are 6.1/11.3 ns for O1/O2; Table 1 gives radiative lifetime 17.84 ns and O2 ISC lifetimes 130.59/41.02 ns. A metastable component reaches about 3 microseconds at low drive. ISC causes spin changes; pulse selectivity and branching compete as Purcell enhancement changes.",
+      "status": "MEASURED_DYNAMICS_AND_PROPOSED_MULTIPHOTON_PROTOCOL",
+      "text_inconsistency": "Discussion opening calls O2 |ms|=1/2, contradicting its lifetime discussion, Fig. 5a and subsequent emission sequence. Use explicit signed states; the diagram supports O2 bright=-3/2. No author correction was located in this bounded review."
+    },
+    {
+      "id": "BarrettKok2005",
+      "url": "https://doi.org/10.1103/PhysRevA.71.060310",
+      "full_text": "https://arxiv.org/pdf/quant-ph/0408040",
+      "locations": "Fig. 1; protocol steps i-v and Eqs. 2-3, PDF page 2; imperfections discussion, page 3.",
+      "evidence": "Requires bright-state selective excitation and radiative return, a dark logical state, coherent local flips, a balanced optical mixer, and detection. Two rounds separated by flips filter the double-bright contamination when undetected decay preserves the required spin behavior. Ideal successful detector pairs ++,+-,-+,-- each have probability 1/8; their sum is 1/2. Equal/different detector labels yield Psi+/Psi- in the paper convention. Vacuum-discriminating detectors suffice in the ideal model; missed second photons in round one are explicitly considered. Dark counts, memory decoherence and mode mismatch can reduce fidelity. Reported ideal loss robustness is not a guarantee for spin-changing decay or additional excitation.",
+      "status": "THEORETICAL_PROTOCOL_NOT_V2_DEMONSTRATION"
+    },
+    {
+      "id": "MetzBarrett2008",
+      "url": "https://doi.org/10.1103/PhysRevA.77.042323",
+      "full_text": "https://arxiv.org/pdf/0709.3285",
+      "locations": "Section III.A, Eqs. 20-21; Conclusion, printed PDF page 13.",
+      "evidence": "For the analyzed model, the accepted state contains a relative factor (-1)^m exp[i Delta(t1-t2)]. Accurate detection times and known detuning permit a local phase correction. The conclusion explicitly excludes correction of unknown detuning fluctuations. Finite detector response can reduce the recovered fidelity.",
+      "status": "THEORETICAL_PHASE_AND_TIMING_REQUIREMENT"
+    },
+    {
+      "id": "L24_readout_preprint",
+      "url": "https://arxiv.org/html/2401.04470v1",
+      "published_doi": "https://doi.org/10.1103/PhysRevLett.132.180803",
+      "locations": "Results paragraphs surrounding Figs. 1-2; explicit A1/A2 definition and initialization sequence.",
+      "evidence": "The inspected preprint explicitly assigns A1 to +/-1/2 and A2 to +/-3/2 in V2. It uses 942 G near the c-axis at 4 K, reports signed-state preparation using optical pumping plus MW, and reports a 96.7+/-0.4% MW3A pi-pulse metric. These population/pulse results do not calibrate the complete coherent link channel. Preprint readout values differ from the published version and are not imported here.",
+      "status": "SOURCE_SPECIFIC_CONTROL_EVIDENCE_NOT_SHARED_DEVICE_CALIBRATION"
+    },
+    {
+      "id": "H24_nuclear",
+      "url": "https://arxiv.org/html/2401.04465v2",
+      "locations": "Section II, Fig. 1; Appendix A.",
+      "evidence": "Uses V2 at approximately 0.14 T below 10 K. A2 readout resets into the +/-1/2 manifold; this alone does not prepare one signed electron state. Readout-associated nuclear population flips are observed. The retained nuclear phase under repeated herald attempts is a separate observable, not established by population lifetime.",
+      "status": "MEASURED_READOUT_CONTEXT_WITH_SPECTATOR_GAP"
+    },
+    {
+      "id": "K25_register",
+      "url": "https://arxiv.org/html/2512.20281v1",
+      "locations": "Sections II-III, Fig. 2, Supplement III Eq. 4; final Discussion.",
+      "evidence": "Uses an approximately 0.2 T c-axis field. The -3/2,-1/2 pair is controlled with selective MW and DDRF; an on-axis readout nucleus and many nearby nuclei are characterized. The nuclear Hamiltonian depends on electron spin, including longitudinal and transverse hyperfine terms. Full register initialization/readout/entangling operations remain future work in the discussion. This is bulk-register evidence, not a joint photonic-link demonstration; its Hahn coherence does not supply optical-attempt memory survival.",
+      "status": "PREPRINT_REGISTER_EVIDENCE"
+    },
+    {
+      "id": "V2_reflector2026",
+      "url": "https://www.nature.com/articles/s44310-026-00118-4",
+      "locations": "Integration of colour centres; PLE measurements; Figs. 3-4; Methods.",
+      "evidence": "Fabricated a-plane SiC waveguides with V2 and a reflector interface; c-axis dipoles are transverse to propagation. Cryogenic characterization is around 10 K. Collected resonant PLE signals are phonon-sideband photons. Strong drive/repumping can cause spectral jumps over 2 GHz, while lower drive improves stability. The high predicted single-shot readout fidelity is a projection. Neither PSB count rate nor optical linewidth alone establishes useful pulsed ZPL detection probability, a two-emitter interference channel, or a qualified nuclear register.",
+      "status": "MEASURED_PHOTONIC_DEVICE_WITH_LINK_GAPS"
+    }
+  ],
+  "candidate_protocol": {
+    "status": "PROPOSED_FOR_VALIDATION",
+    "encoding": {
+      "logical_0_dark": "ground ms=-1/2",
+      "logical_1_bright": "ground ms=-3/2",
+      "excited_bright": "excited ms=-3/2 in the 4A2 quartet",
+      "optical_transition": "O2 in Liu2024; A2 in the cited readout convention. Always retain ms labels alongside the line name.",
+      "dark_state_qualification": "Dark means off-resonant for the selected pulse, not absolutely forbidden from all optical excitation. Pulse leakage onto O1 and opposite-sign population must be measured.",
+      "basis_compatibility": "K25 labels -3/2 as |0> and -1/2 as |1>; this audit intentionally uses the opposite logical numbering to make bright=1. Circuit imports must explicitly apply the basis permutation."
+    },
+    "operating_conditions": "Cryogenic operation and an axial c-axis field are proposed. Do not merge the 5 mT theoretical example, 0.0942 T readout experiment and 0.2 T register experiment into one measured operating point. Select the common field only after spectroscopy and pulse calibration of the actual two devices; no numerical error default is assigned.",
+    "sequence": [
+      "Prepare a pure signed electron state at each node, then coherent pi/2 rotations to |+>. Initialize readout ancillas if needed, while recording the effect on any occupied data nucleus.",
+      "Apply synchronized selective excitation, mix only the chosen collected ZPL modes at a calibrated balanced beam splitter, and record detector identity and arrival time. Retain no-click and multiple-click branches.",
+      "Wait through a defined relaxation interval. Model residual excited/metastable population rather than assuming an optical lifetime guarantees ground-state return.",
+      "Apply phase-calibrated X on the selected pair at both nodes. Repeat excitation and detection once.",
+      "Accept only the declared two-round detector pattern and apply the branch-dependent phase frame. Validate the actual detector dead time and threshold response; photon-number resolution is not silently assumed.",
+      "After rejection, reprepare the communication spins and separately account for spectator memory disturbance and charge recovery. No optical reset is treated as a free identity on nuclei.",
+      "Verify the electron Bell state first. Coherent transfer to nuclear storage is a subsequent milestone requiring calibrated gates, not a population-level readout mapping."
+    ],
+    "optical_phase_inference": "For coherent branch amplitudes, each odd-parity history emits once from each node. A static node-path phase can cancel between rounds; the difference of the relative phases at the two rounds remains. Test both common static phase and differential round phase, alongside detuning-dependent detection phases. This is an explicit model requirement, not a claim of measured phase stability.",
+    "branching_accounting": "Reuse v2_branching.json as rate-competition evidence only. It predicts bulk O2 radiative fraction about 0.6363, including useful ZPL fraction about 0.05727 for DW=0.09, and ISC fraction about 0.3637 under its assumptions. These are neither a calibrated device probability nor a direct Bell infidelity. Cavity enhancement, collected-port fraction and detector efficiency require distinct reference planes."
+  },
+  "critical_false_herald_counterexample": {
+    "status": "DERIVED_POSSIBLE_HISTORY_NOT_MEASURED_RATE",
+    "history": [
+      "Input |11>: both nodes bright.",
+      "Round 1: A emits a detected ZPL photon; B takes an undetected ISC path and returns to logical dark |0> before the flip.",
+      "The spin state is |10>; applying X on both produces |01>.",
+      "Round 2: B can emit the second detected photon. Both rounds then pass the click rule despite an incoherent even-parity input history."
+    ],
+    "implication": "Total ISC cannot be modeled automatically as harmless collection loss. Nor should every ISC event be assigned the same Bell error. The spin-return state, unresolved environmental record and return time determine which events enter accepted branches.",
+    "validation_request": "Extend the small instrument check with explicit bright-to-dark and leakage-return Kraus branches. Confirm accepted even-parity probability vanishes in the spin-preserving-loss limit and can become nonzero with the above spin-changing branch. Fit no numerical V2 flip probability without matching measurements."
+  },
+  "hard_gaps": [
+    {"id": "G1", "unknown": "Signed-state, phase-preserving excitation/emission/return instrument in the finished photonic device.", "measurement": "Pulsed excitation with level-resolved return probabilities, photon number/timing, coherent superposition tests and optical-pulse bandwidth characterization."},
+    {"id": "G2", "unknown": "Metastable return and charge recovery distribution between rounds.", "measurement": "Delay-dependent spin-state and charge-resonance checks, including rejected shots; measure dark/bright/leakage outcomes rather than only fluorescence averages."},
+    {"id": "G3", "unknown": "Two-node indistinguishability and phase information at the link operating point.", "measurement": "Time-resolved interference, spectral drift, detector timing response, and reference-phase stability under the actual pulse/repump sequence."},
+    {"id": "G4", "unknown": "Nuclear spectator channel during attempts, reset and recovery.", "measurement": "Matched-idle and optical-attempt Ramsey/tomography, conditioned on detector, rejection and charge outcomes; reuse the existing joint-instrument design."},
+    {"id": "G5", "unknown": "Joint fabrication yield of these properties.", "measurement": "Track defect identity, photonic interface, register, charge stability and full link qualification on the same device population; do not multiply independent best-case literature metrics."}
+  ],
+  "provenance_corrections": [
+    "Old snapshot V1-derived initialization, readout and error defaults are not V2 calibration. Independent V2 evidence does support approximately 1 GHz line separation; incorrect provenance does not imply the numerical separation is absent in V2.",
+    "Published V2 optical-branch and bulk-register results were obtained in different samples and conditions. This audit does not establish their coexistence.",
+    "This source set is sufficient to motivate a conditional baseline, not to prove no other implementation exists or to certify fault tolerance."
+  ],
+  "next_bounded_action": "Validate the exact ideal optical instrument and then the explicit spin-changing false-herald counterexample before selecting physical error parameters. Preserve the older analytical conditional model as a benchmark, not a complete V2 hardware prediction.",
+  "limits": "No new physical simulation, source-author contact, exhaustive literature survey, or laboratory measurement. Temporary PDF downloads/renders remain in /tmp; only this durable audit is added."
+}

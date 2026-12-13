@@ -1,0 +1,10 @@
+{
+  "scope": "Conditional isotope occupancy bound for this demonstrated readout site; not a measured fabrication yield.",
+  "source": "https://arxiv.org/html/2512.20281v1",
+  "event_definition": "A: required site carries29Si; D: suitable separate data nucleus; O: fabrication, optical, control and operating qualification.",
+  "exact_relation": "P(qualified)=P(A)*P(D and O given A).",
+  "assumption": "If29Si occupancy at the specified site is random with fraction f, then P(A)=f and qualified yield<=f. No numerical fraction is assigned without sample-specific evidence.",
+  "multiple_sites": "If m independently occupied sites are each separately shown acceptable, P(A)=1-(1-f)^m. Do not infer m from25localized spins.",
+  "manufacturing_requirement": "Record isotope fraction, site identity, every screened center and stage-specific failures, conditional data-register qualification and post-photonics survival. Addressability and joint operating channels must be qualified on the same center.",
+  "warning": "Optical/data/ancilla yields need not be independent. Isotope enrichment may alter coherence, crowding and controls; it cannot be assumed to raise usable yield at unchanged channel quality."
+}

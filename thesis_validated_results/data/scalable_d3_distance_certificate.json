@@ -1,0 +1,22 @@
+{
+  "rows": [
+    {
+      "basis": "Z",
+      "mechanisms": 1563,
+      "exact_signature_groups": 1564,
+      "no_undetected_weight_one_or_two": true,
+      "selected_model_minimum_undetected_weight": 3,
+      "dem_sha256": "77ec2939c0a48b738c44b771568982df49165b9b0563b56754478f104c33ac35"
+    },
+    {
+      "basis": "X",
+      "mechanisms": 1567,
+      "exact_signature_groups": 1568,
+      "no_undetected_weight_one_or_two": true,
+      "selected_model_minimum_undetected_weight": 3,
+      "dem_sha256": "a4faadc19d2dcdbf8e48400d2095d2c1ba514b800d075ffd24617c260ff69129"
+    }
+  ],
+  "argument": "Two binary detector signatures cancel iff identical. All mechanisms with identical signature have identical logical labels, so their XOR cannot be logical; empty syndrome has no logical label. Thus no weight1/2 undetected logical combination, including all hyperedges. Previously replayed compatible weight3 witnesses attain the bound.",
+  "limitations": "Selected independent Pauli/report model and chosen basis-observable circuit only. Not arbitrary-state fault tolerance, decoder suppression, loss/leakage or hardware evidence."
+}

@@ -1,0 +1,50 @@
+{
+  "scope": "Test removal of a compiler record-order constraint, keeping homogeneous layers.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "legacy_layers": 374,
+      "revised_layers": 219,
+      "legacy_duration_s": 1.1216108674658711,
+      "revised_duration_s": 0.9495608674658691,
+      "fractional_reduction": 0.15339544666567462,
+      "untimed_dem_preserved": true,
+      "source_sha256": "b513daf1d956b400a5c2465c49e308559c47fa73548052e2c6ab5a8a255724d4"
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "legacy_layers": 375,
+      "revised_layers": 221,
+      "legacy_duration_s": 1.1205008674658712,
+      "revised_duration_s": 0.9495608674658691,
+      "fractional_reduction": 0.15255677613762197,
+      "untimed_dem_preserved": true,
+      "source_sha256": "36752bd9d2c58470b7ffb924f64a6431a3ae1ed29a67e1c5401c4c9c90b9556c"
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "legacy_layers": 1372,
+      "revised_layers": 514,
+      "legacy_duration_s": 3.6616117460318276,
+      "revised_duration_s": 2.7092317460317554,
+      "fractional_reduction": 0.2600985757247988,
+      "untimed_dem_preserved": true,
+      "source_sha256": "6d38df4a48dbafe142c91d8adba5f70483954bc3245411afee4b154d9a4a765d"
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "legacy_layers": 1374,
+      "revised_layers": 517,
+      "legacy_duration_s": 3.6605017460318274,
+      "revised_duration_s": 2.7092317460317554,
+      "fractional_reduction": 0.25987421014927736,
+      "untimed_dem_preserved": true,
+      "source_sha256": "022445ff380120428d8731ee36a14b4367293cc4a3f3b66011e21e7ba645f866"
+    }
+  ],
+  "limitations": "Greedy homogeneous layers remain. One nucleus per independent cell, 16-link cap, assigned timings. Untimed DEM equality does not imply unchanged timed noise or hardware feasibility. No finite-noise performance study performed."
+}

@@ -1,0 +1,281 @@
+{
+  "status": "conditional_requirements_validated_not_hardware_qualified",
+  "assumptions": [
+    "Ideal bright/dark cycling and spin flips; independent identical endpoint loss.",
+    "Loss table excludes time gates, detector backgrounds, rejection and drift.",
+    "Fixed full-attempt duration includes both optical rounds and all local services; no early-abort savings.",
+    "Stored spectator has exponential idle dephasing and independent extra optical phase flips per attempt.",
+    "Attempts are stationary and independent; spectator backaction is independent of herald outcomes.",
+    "Spectator phase budget .01 at 95% attempt quantile is an illustrative design budget, not fault tolerance.",
+    "The budget covers waits through N95, not the unbounded waiting tail; a timeout policy would require separate accounting.",
+    "Minimum T2/t assumes zero optical backaction; maximum b assumes zero idle dephasing. These are separate intercepts, not simultaneous budgets.",
+    "No amplitude damping, charge loss, leakage, correlated backaction or gate error in memory calculation.",
+    "Phase sigma describes residual phase difference BETWEEN rounds, not absolute optical phase.",
+    "The phase-budget table assumes zero residual mean phase, or a calibrated mean removed.",
+    "Fidelity gates refer to clean photonic component only; no detector or spin error included.",
+    "Background bounds reuse herald_counts and leave contaminated-branch state unspecified."
+  ],
+  "formulas": {
+    "success": "p=etaA*etaB/2",
+    "wait": "N=ceil(log(1-q)/log(1-p))",
+    "memory": "epsilonZ=[1-exp(-N*t/T2)*(1-2*b)^N]/2",
+    "gaussian_phase": "F=[1+exp(-sigma_delta_phi^2/2)]/2"
+  },
+  "loss_and_memory": [
+    {
+      "eta_each": 0.01,
+      "ideal_success_per_attempt": 5e-05,
+      "wait95_in_attempts": 59914,
+      "attempts": 59914,
+      "feasible": true,
+      "min_T_over_t_without_backaction": 2965642.1319356333,
+      "max_extra_phase_flip_per_attempt": 1.685975223770142e-07
+    },
+    {
+      "eta_each": 0.03,
+      "ideal_success_per_attempt": 0.00045,
+      "wait95_in_attempts": 6656,
+      "attempts": 6656,
+      "feasible": true,
+      "min_T_over_t_without_backaction": 329460.79430790094,
+      "max_extra_phase_flip_per_attempt": 1.517628955625776e-06
+    },
+    {
+      "eta_each": 0.1,
+      "ideal_success_per_attempt": 0.005000000000000001,
+      "wait95_in_attempts": 598,
+      "attempts": 598,
+      "feasible": true,
+      "min_T_over_t_without_backaction": 29599.993238600473,
+      "max_extra_phase_flip_per_attempt": 1.6891610417505498e-05
+    },
+    {
+      "eta_each": 0.3,
+      "ideal_success_per_attempt": 0.045,
+      "wait95_in_attempts": 66,
+      "attempts": 66,
+      "feasible": true,
+      "min_T_over_t_without_backaction": 3266.888885865604,
+      "max_extra_phase_flip_per_attempt": 0.00015302739085006235
+    },
+    {
+      "eta_each": 1.0,
+      "ideal_success_per_attempt": 0.5,
+      "wait95_in_attempts": 5,
+      "attempts": 5,
+      "feasible": true,
+      "min_T_over_t_without_backaction": 247.49158226254576,
+      "max_extra_phase_flip_per_attempt": 0.002016194729522342
+    }
+  ],
+  "phase_budget": [
+    {
+      "chosen_fidelity": 0.9,
+      "max_gaussian_phase_std_rad": 0.6680472308365775
+    },
+    {
+      "chosen_fidelity": 0.95,
+      "max_gaussian_phase_std_rad": 0.459043605026421
+    },
+    {
+      "chosen_fidelity": 0.99,
+      "max_gaussian_phase_std_rad": 0.2010109813792245
+    }
+  ],
+  "time_gate": [
+    {
+      "window_in_lifetimes": 0.1,
+      "C": 0.9991673607144649,
+      "F": 0.9995836803572324,
+      "acceptance": 0.009055917006062713
+    },
+    {
+      "window_in_lifetimes": 0.25,
+      "C": 0.9948186967942374,
+      "F": 0.9974093483971187,
+      "acceptance": 0.04892909356982368
+    },
+    {
+      "window_in_lifetimes": 0.5,
+      "C": 0.9795945633463733,
+      "F": 0.9897972816731866,
+      "acceptance": 0.15481812174617549
+    },
+    {
+      "window_in_lifetimes": 1.0,
+      "C": 0.9232315283054142,
+      "F": 0.9616157641527071,
+      "acceptance": 0.39957640089372803
+    },
+    {
+      "window_in_lifetimes": 2.0,
+      "C": 0.7563444076606275,
+      "F": 0.8781722038303137,
+      "acceptance": 0.7476450724155088
+    },
+    {
+      "window_in_lifetimes": 5.0,
+      "C": 0.5048923529449979,
+      "F": 0.752446176472499,
+      "acceptance": 0.9865695059315915
+    },
+    {
+      "window_in_lifetimes": 10.0,
+      "C": 0.5000835012999824,
+      "F": 0.7500417506499912,
+      "acceptance": 0.9999092022016288
+    }
+  ],
+  "background_bounds": [
+    {
+      "eta_each": 0.01,
+      "mean_background_per_round": 0.0,
+      "p_herald": 5e-05,
+      "p_clean": 5e-05,
+      "p_other": 0.0,
+      "branch_probabilities": {
+        "00": 0.0,
+        "01": 2.5e-05,
+        "10": 2.5e-05,
+        "11": 0.0
+      },
+      "clean_fraction": 1.0,
+      "fidelity_lower": 1.0,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.01,
+      "mean_background_per_round": 0.0001,
+      "p_herald": 5.1989551670667874e-05,
+      "p_clean": 4.999000099993334e-05,
+      "p_other": 1.9995506707345354e-06,
+      "branch_probabilities": {
+        "00": 4.998876989289476e-07,
+        "01": 2.549488813640499e-05,
+        "10": 2.549488813640499e-05,
+        "11": 4.998876989289476e-07
+      },
+      "clean_fraction": 0.9615393746150985,
+      "fidelity_lower": 0.9615393746150985,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.01,
+      "mean_background_per_round": 0.001,
+      "p_herald": 7.075385917198375e-05,
+      "p_clean": 4.9900099933366656e-05,
+      "p_other": 2.0853759238617097e-05,
+      "branch_probabilities": {
+        "00": 5.213442929970354e-06,
+        "01": 3.0163486656021524e-05,
+        "10": 3.0163486656021524e-05,
+        "11": 5.213442929970354e-06
+      },
+      "clean_fraction": 0.7052632961273932,
+      "fidelity_lower": 0.7052632961273932,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.03,
+      "mean_background_per_round": 0.0,
+      "p_herald": 0.00045,
+      "p_clean": 0.00045,
+      "p_other": 0.0,
+      "branch_probabilities": {
+        "00": 0.0,
+        "01": 0.000225,
+        "10": 0.000225,
+        "11": 0.0
+      },
+      "clean_fraction": 1.0,
+      "fidelity_lower": 1.0,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.03,
+      "mean_background_per_round": 0.0001,
+      "p_herald": 0.000455828676760112,
+      "p_clean": 0.0004499100089994,
+      "p_other": 5.918667760712007e-06,
+      "branch_probabilities": {
+        "00": 1.4796672213858263e-06,
+        "01": 0.0002264346711586702,
+        "10": 0.0002264346711586702,
+        "11": 1.4796672213858263e-06
+      },
+      "clean_fraction": 0.9870155870780661,
+      "fidelity_lower": 0.9870155870780661,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.03,
+      "mean_background_per_round": 0.001,
+      "p_herald": 0.0005090664485639759,
+      "p_clean": 0.00044910089940029986,
+      "p_other": 5.9965549163676e-05,
+      "branch_probabilities": {
+        "00": 1.4991415373763703e-05,
+        "01": 0.00023954180890822422,
+        "10": 0.00023954180890822422,
+        "11": 1.4991415373763703e-05
+      },
+      "clean_fraction": 0.8822048686712066,
+      "fidelity_lower": 0.8822048686712066,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.1,
+      "mean_background_per_round": 0.0,
+      "p_herald": 0.005000000000000001,
+      "p_clean": 0.005000000000000001,
+      "p_other": 0.0,
+      "branch_probabilities": {
+        "00": 0.0,
+        "01": 0.0025000000000000005,
+        "10": 0.0025000000000000005,
+        "11": 0.0
+      },
+      "clean_fraction": 1.0,
+      "fidelity_lower": 1.0,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.1,
+      "mean_background_per_round": 0.0001,
+      "p_herald": 0.0050180058114307115,
+      "p_clean": 0.004999000099993335,
+      "p_other": 1.9005711437376782e-05,
+      "branch_probabilities": {
+        "00": 4.751430983875762e-06,
+        "01": 0.0025042514747314797,
+        "10": 0.0025042514747314797,
+        "11": 4.751430983875762e-06
+      },
+      "clean_fraction": 0.9962124971250366,
+      "fidelity_lower": 0.9962124971250366,
+      "fidelity_upper": 1.0
+    },
+    {
+      "eta_each": 0.1,
+      "mean_background_per_round": 0.001,
+      "p_herald": 0.005180580181490243,
+      "p_clean": 0.0049900099933366665,
+      "p_other": 0.0001905701881535762,
+      "branch_probabilities": {
+        "00": 4.764285907000223e-05,
+        "01": 0.002542647231675119,
+        "10": 0.002542647231675119,
+        "11": 4.764285907000223e-05
+      },
+      "clean_fraction": 0.9632145085149987,
+      "fidelity_lower": 0.9632145085149987,
+      "fidelity_upper": 1.0
+    }
+  ],
+  "sources": [
+    "gated_protocol.py",
+    "herald_counts.py",
+    "LINK_PROTOCOL_REVIEW.md"
+  ],
+  "checks": "geometric minimal integer; inverse memory error; infeasible idle budget; analytic detuning/lifetime limits; 40/80 quadrature; phase inverse; ideal detector count cross-check"
+}

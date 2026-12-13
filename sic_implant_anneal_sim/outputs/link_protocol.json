@@ -1,0 +1,858 @@
+{
+ "status_legend": "M measured, P model prediction, A assumption, S speculative requirement",
+ "photonic": {
+  "Lukin 2023 pair | all Markovian (worst)": {
+   "F_photonic": 0.7148934642237785,
+   "F_photonic_matched_lifetimes": 0.7151501558648321,
+   "acceptance": 0.5346719524126423,
+   "rho": 1.0
+  },
+  "Lukin 2023 pair | all slow, frozen over attempt": {
+   "F_photonic": 0.9796764664467269,
+   "F_photonic_matched_lifetimes": 0.9816043193921238,
+   "acceptance": 0.5346719524126423,
+   "rho": 1.0
+  },
+  "Lukin 2023 pair | all slow, tau_c = 1 us": {
+   "F_photonic": 0.9795318345553058,
+   "F_photonic_matched_lifetimes": 0.9814579751960184,
+   "acceptance": 0.5346719524126423,
+   "rho": 0.9959632098314416
+  },
+  "Lukin 2023 pair | all slow, tau_c = 0.1 us": {
+   "F_photonic": 0.9680464165621818,
+   "F_photonic_matched_lifetimes": 0.9698385336741309,
+   "acceptance": 0.5346719524126423,
+   "rho": 0.6673130518967711
+  },
+  "base-design pair | all Markovian (worst)": {
+   "F_photonic": 0.6639256404378158,
+   "F_photonic_matched_lifetimes": 0.6639520657154678,
+   "acceptance": 0.6429356061898621,
+   "rho": 1.0
+  },
+  "base-design pair | all slow, frozen over attempt": {
+   "F_photonic": 0.9567597836738289,
+   "F_photonic_matched_lifetimes": 0.9597125866004277,
+   "acceptance": 0.6429356061898621,
+   "rho": 1.0
+  },
+  "base-design pair | all slow, tau_c = 1 us": {
+   "F_photonic": 0.9564391485197574,
+   "F_photonic_matched_lifetimes": 0.9593851692819944,
+   "acceptance": 0.6429356061898621,
+   "rho": 0.9950869428097013
+  },
+  "base-design pair | all slow, tau_c = 0.1 us": {
+   "F_photonic": 0.9328995020906834,
+   "F_photonic_matched_lifetimes": 0.935365591465456,
+   "acceptance": 0.6429356061898621,
+   "rho": 0.6110866010538114
+  }
+ },
+ "link_table": [
+  {
+   "errors": "optimistic",
+   "linewidth": "all Markovian (worst)",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.6427567993984713,
+   "p": 0.00020051314349232648,
+   "rate_hz": 2.500464468054745,
+   "t95_s": 1.1979637738912605,
+   "T_mem_req_s": 119.1963921756804,
+   "eps_per_attempt": 6.727582738805443e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all Markovian (worst)",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.6427567993984713,
+   "p": 0.00020051314349232648,
+   "rate_hz": 19.676749607294823,
+   "t95_s": 0.1522337738912603,
+   "T_mem_req_s": 15.14713300234871,
+   "eps_per_attempt": 6.727582738805443e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all Markovian (worst)",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.6427638800951438,
+   "p": 0.000802038114668745,
+   "rate_hz": 10.001677560012729,
+   "t95_s": 0.2994308007035254,
+   "T_mem_req_s": 29.79311388874694,
+   "eps_per_attempt": 2.6915736083292584e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all Markovian (worst)",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.6427638800951438,
+   "p": 0.000802038114668745,
+   "rate_hz": 78.70557950954301,
+   "t95_s": 0.0380508007035254,
+   "T_mem_req_s": 3.786022801443877,
+   "eps_per_attempt": 2.6915736083292584e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.9204051745085247,
+   "p": 0.00020051314349232648,
+   "rate_hz": 2.500464468054745,
+   "t95_s": 1.1979637738912605,
+   "T_mem_req_s": 119.1963921756804,
+   "eps_per_attempt": 6.727582738805443e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.9204051745085247,
+   "p": 0.00020051314349232648,
+   "rate_hz": 19.676749607294823,
+   "t95_s": 0.1522337738912603,
+   "T_mem_req_s": 15.14713300234871,
+   "eps_per_attempt": 6.727582738805443e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.9204172607046024,
+   "p": 0.000802038114668745,
+   "rate_hz": 10.001677560012729,
+   "t95_s": 0.2994308007035254,
+   "T_mem_req_s": 29.79311388874694,
+   "eps_per_attempt": 2.6915736083292584e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.9204172607046024,
+   "p": 0.000802038114668745,
+   "rate_hz": 78.70557950954301,
+   "t95_s": 0.0380508007035254,
+   "T_mem_req_s": 3.786022801443877,
+   "eps_per_attempt": 2.6915736083292584e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.8977822373809732,
+   "p": 0.00020051314349232648,
+   "rate_hz": 2.500464468054745,
+   "t95_s": 1.1979637738912605,
+   "T_mem_req_s": 119.1963921756804,
+   "eps_per_attempt": 6.727582738805443e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.8977822373809732,
+   "p": 0.00020051314349232648,
+   "rate_hz": 19.676749607294823,
+   "t95_s": 0.1522337738912603,
+   "T_mem_req_s": 15.14713300234871,
+   "eps_per_attempt": 6.727582738805443e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.8977939157262999,
+   "p": 0.000802038114668745,
+   "rate_hz": 10.001677560012729,
+   "t95_s": 0.2994308007035254,
+   "T_mem_req_s": 29.79311388874694,
+   "eps_per_attempt": 2.6915736083292584e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "optimistic",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.8977939157262999,
+   "p": 0.000802038114668745,
+   "rate_hz": 78.70557950954301,
+   "t95_s": 0.0380508007035254,
+   "T_mem_req_s": 3.786022801443877,
+   "eps_per_attempt": 2.6915736083292584e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all Markovian (worst)",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.5809413411978855,
+   "p": 0.00021085293098678566,
+   "rate_hz": 2.629404999267959,
+   "t95_s": 1.1392644310645383,
+   "T_mem_req_s": 113.35585672668127,
+   "eps_per_attempt": 7.074214016682939e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all Markovian (worst)",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.5809413411978855,
+   "p": 0.00021085293098678566,
+   "rate_hz": 20.6914133145091,
+   "t95_s": 0.14477443106453813,
+   "T_mem_req_s": 14.404934638487724,
+   "eps_per_attempt": 7.074214016682939e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all Markovian (worst)",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.5809471593457769,
+   "p": 0.0008433968965222663,
+   "rate_hz": 10.517435094234994,
+   "t95_s": 0.28475596499684486,
+   "T_mem_req_s": 28.332980026497157,
+   "eps_per_attempt": 2.8302832592231624e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all Markovian (worst)",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.5809471593457769,
+   "p": 0.0008433968965222663,
+   "rate_hz": 82.76419821363616,
+   "t95_s": 0.03618596499684486,
+   "T_mem_req_s": 3.600473210478631,
+   "eps_per_attempt": 2.8302832592231624e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.8143610894155383,
+   "p": 0.00021085293098678566,
+   "rate_hz": 2.629404999267959,
+   "t95_s": 1.1392644310645383,
+   "T_mem_req_s": 113.35585672668127,
+   "eps_per_attempt": 7.074214016682939e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.8143610894155383,
+   "p": 0.00021085293098678566,
+   "rate_hz": 20.6914133145091,
+   "t95_s": 0.14477443106453813,
+   "T_mem_req_s": 14.404934638487724,
+   "eps_per_attempt": 7.074214016682939e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.8143710112230419,
+   "p": 0.0008433968965222663,
+   "rate_hz": 10.517435094234994,
+   "t95_s": 0.28475596499684486,
+   "T_mem_req_s": 28.332980026497157,
+   "eps_per_attempt": 2.8302832592231624e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.8143710112230419,
+   "p": 0.0008433968965222663,
+   "rate_hz": 82.76419821363616,
+   "t95_s": 0.03618596499684486,
+   "T_mem_req_s": 3.600473210478631,
+   "eps_per_attempt": 2.8302832592231624e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.7953419243072832,
+   "p": 0.00021085293098678566,
+   "rate_hz": 2.629404999267959,
+   "t95_s": 1.1392644310645383,
+   "T_mem_req_s": 113.35585672668127,
+   "eps_per_attempt": 7.074214016682939e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.7953419243072832,
+   "p": 0.00021085293098678566,
+   "rate_hz": 20.6914133145091,
+   "t95_s": 0.14477443106453813,
+   "T_mem_req_s": 14.404934638487724,
+   "eps_per_attempt": 7.074214016682939e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.7953515117464213,
+   "p": 0.0008433968965222663,
+   "rate_hz": 10.517435094234994,
+   "t95_s": 0.28475596499684486,
+   "T_mem_req_s": 28.332980026497157,
+   "eps_per_attempt": 2.8302832592231624e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "base",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.7953515117464213,
+   "p": 0.0008433968965222663,
+   "rate_hz": 82.76419821363616,
+   "t95_s": 0.03618596499684486,
+   "T_mem_req_s": 3.600473210478631,
+   "eps_per_attempt": 2.8302832592231624e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all Markovian (worst)",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.4899085221060434,
+   "p": 0.00023783961169261767,
+   "rate_hz": 2.9659377324364153,
+   "t95_s": 1.0099975722712649,
+   "T_mem_req_s": 100.49391254118044,
+   "eps_per_attempt": 7.979623543867766e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all Markovian (worst)",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.4899085221060434,
+   "p": 0.00023783961169261767,
+   "rate_hz": 23.33966943244778,
+   "t95_s": 0.1283475722712647,
+   "T_mem_req_s": 12.77047594648785,
+   "eps_per_attempt": 7.979623543867766e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all Markovian (worst)",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.48991249335215026,
+   "p": 0.0009513426990348059,
+   "rate_hz": 11.86355455033234,
+   "t95_s": 0.25243925029852654,
+   "T_mem_req_s": 25.117493980121957,
+   "eps_per_attempt": 3.1926098645176146e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all Markovian (worst)",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.48991249335215026,
+   "p": 0.0009513426990348059,
+   "rate_hz": 93.35713237348101,
+   "t95_s": 0.032079250298526506,
+   "T_mem_req_s": 3.1918585374786623,
+   "eps_per_attempt": 3.1926098645176146e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.6575873644344308,
+   "p": 0.00023783961169261767,
+   "rate_hz": 2.9659377324364153,
+   "t95_s": 1.0099975722712649,
+   "T_mem_req_s": 100.49391254118044,
+   "eps_per_attempt": 7.979623543867766e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.6575873644344308,
+   "p": 0.00023783961169261767,
+   "rate_hz": 23.33966943244778,
+   "t95_s": 0.1283475722712647,
+   "T_mem_req_s": 12.77047594648785,
+   "eps_per_attempt": 7.979623543867766e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.6575941112966096,
+   "p": 0.0009513426990348059,
+   "rate_hz": 11.86355455033234,
+   "t95_s": 0.25243925029852654,
+   "T_mem_req_s": 25.117493980121957,
+   "eps_per_attempt": 3.1926098645176146e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, frozen over attempt",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.6575941112966096,
+   "p": 0.0009513426990348059,
+   "rate_hz": 93.35713237348101,
+   "t95_s": 0.032079250298526506,
+   "T_mem_req_s": 3.1918585374786623,
+   "eps_per_attempt": 3.1926098645176146e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "one of two directions",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.643924803268308,
+   "p": 0.00023783961169261767,
+   "rate_hz": 2.9659377324364153,
+   "t95_s": 1.0099975722712649,
+   "T_mem_req_s": 100.49391254118044,
+   "eps_per_attempt": 7.979623543867766e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "one of two directions",
+   "t_init": "10 us (speculative)",
+   "F": 0.643924803268308,
+   "p": 0.00023783961169261767,
+   "rate_hz": 23.33966943244778,
+   "t95_s": 0.1283475722712647,
+   "T_mem_req_s": 12.77047594648785,
+   "eps_per_attempt": 7.979623543867766e-07,
+   "eta": [
+    0.02785834196421247,
+    0.021947835254657017
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "both directions / unidirectional",
+   "t_init": "80 us (measured, V1)",
+   "F": 0.6439313239718146,
+   "p": 0.0009513426990348059,
+   "rate_hz": 11.86355455033234,
+   "t95_s": 0.25243925029852654,
+   "T_mem_req_s": 25.117493980121957,
+   "eps_per_attempt": 3.1926098645176146e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  },
+  {
+   "errors": "conservative",
+   "linewidth": "all slow, tau_c = 0.1 us",
+   "topology": "both directions / unidirectional",
+   "t_init": "10 us (speculative)",
+   "F": 0.6439313239718146,
+   "p": 0.0009513426990348059,
+   "rate_hz": 93.35713237348101,
+   "t95_s": 0.032079250298526506,
+   "T_mem_req_s": 3.1918585374786623,
+   "eps_per_attempt": 3.1926098645176146e-06,
+   "eta": [
+    0.05571668392842494,
+    0.04389567050931403
+   ]
+  }
+ ],
+ "budget": {
+  "all slow, frozen over attempt": {
+   "F": 0.8143610894155383,
+   "gain": {
+    "eps_init": 0.035448762232392794,
+    "eps_pi": 0.011458816120433868,
+    "eps_sel": 0.00568622193067847,
+    "eps_2ph": 0.023270199022131788,
+    "eps_isc": 0.01145881612016042,
+    "sigma_phi": 0.001824987673850642,
+    "snr": 0.04103059449994262,
+    "excess_linewidth": 0.024769558085675047,
+    "lifetime_mismatch": 0.0023537666350594844
+   }
+  },
+  "all Markovian (worst)": {
+   "F": 0.5809413411978855,
+   "gain": {
+    "eps_init": 0.02078715407035292,
+    "eps_pi": 0.006719449739817418,
+    "eps_sel": 0.0033344005236725094,
+    "eps_2ph": 0.013645644639146526,
+    "eps_isc": 0.006719449739657102,
+    "sigma_phi": 0.00065496631691353,
+    "snr": 0.02406034049586936,
+    "excess_linewidth": 0.2581893063033278,
+    "lifetime_mismatch": 2.1105060611814608e-05
+   }
+  }
+ },
+ "coincidence_gate": [
+  {
+   "tau_gate_ns": null,
+   "F": 0.8143610894155383,
+   "F_photonic": 0.9567597836738289,
+   "acceptance": 0.6429356061898621,
+   "rate_hz": 2.629404999267959
+  },
+  {
+   "tau_gate_ns": 4.0,
+   "F": 0.8439418102672852,
+   "F_photonic": 0.9938792312768095,
+   "acceptance": 0.35050796109294935,
+   "rate_hz": 1.4334854991441903
+  },
+  {
+   "tau_gate_ns": 2.0,
+   "F": 0.8474563689532517,
+   "F_photonic": 0.9982993066402169,
+   "acceptance": 0.20596054978988093,
+   "rate_hz": 0.8423367681874467
+  },
+  {
+   "tau_gate_ns": 1.0,
+   "F": 0.848442422213719,
+   "F_photonic": 0.9995529449637943,
+   "acceptance": 0.11215818877412298,
+   "rate_hz": 0.4587143048785174
+  },
+  {
+   "tau_gate_ns": 0.5,
+   "F": 0.8486882255606143,
+   "F_photonic": 0.9998855886994455,
+   "acceptance": 0.05858330543397645,
+   "rate_hz": 0.23960683068770874
+  }
+ ],
+ "levers": {
+  "reference": {
+   "F": 0.8143610894155383,
+   "rate_hz": 2.629404999267959,
+   "T_mem_req_s": 113.35585672668127,
+   "p": 0.00021085293098678566,
+   "t95_s": 1.1392644310645383,
+   "eps_per_attempt": 7.074214016682939e-07
+  },
+  "single_changes": {
+   "lifetime-limited lines (excess -> 0)": {
+    "dF": 0.024769558085675047,
+    "rate_x": 1.0,
+    "T_mem_div": 1.0
+   },
+   "init fidelity 97% -> 99.5%": {
+    "dF": 0.029465658962204877,
+    "rate_x": 1.0,
+    "T_mem_div": 1.0
+   },
+   "background SNR 28 -> 100": {
+    "dF": 0.029102200649113508,
+    "rate_x": 0.9509620879061569,
+    "T_mem_div": 0.9510007363277327
+   },
+   "init time 80 -> 10 us (S)": {
+    "dF": 0.0,
+    "rate_x": 7.869237839081352,
+    "T_mem_div": 7.869237839081353
+   },
+   "fiber coupling 24% -> 50% (A)": {
+    "dF": 1.0318685246035741e-05,
+    "rate_x": 4.3401984223043675,
+    "T_mem_div": 4.340666055606478
+   },
+   "collect both directions": {
+    "dF": 9.921807503587843e-06,
+    "rate_x": 3.9999296788296617,
+    "T_mem_div": 4.000844832441566
+   }
+  },
+  "markov_minus_slow_dF": -0.23341974821765277
+ },
+ "proxy_attempt_rate_ratio": {
+  "80 us (measured, V1)": 0.04156775668175316,
+  "10 us (speculative)": 0.3271065637657787
+ },
+ "parameters": {
+  "TAU0_s": [
+   1.13e-08,
+   "M"
+  ],
+  "XI": [
+   0.0563,
+   "P"
+  ],
+  "F_MAX": [
+   77.9,
+   "P"
+  ],
+  "Q_INT": [
+   130000.0,
+   "M"
+  ],
+  "ETA_OUT": [
+   0.65,
+   "A"
+  ],
+  "excess_linewidth_hz": [
+   [
+    16405965.93050111,
+    17927159.116601326
+   ],
+   "M (Lukin 2023, on resonance)"
+  ],
+  "residual_lock_offset_hz": [
+   5000000.0,
+   "A"
+  ],
+  "t_start_s": [
+   1e-09,
+   "A"
+  ],
+  "timing": [
+   {
+    "t_exc": 1e-09,
+    "t_pi": 5e-08,
+    "t_latency": 1e-07
+   },
+   "A"
+  ],
+  "t_init": [
+   {
+    "80 us (measured, V1)": 8e-05,
+    "10 us (speculative)": 1e-05
+   },
+   "M(V1, Nagy 2019) / S"
+  ],
+  "chain": [
+   {
+    "fiber": 0.24,
+    "route": 0.8,
+    "filt": 0.9,
+    "det": 0.9
+   },
+   "fiber M, rest A"
+  ],
+  "topology": [
+   {
+    "one of two directions": 0.5,
+    "both directions / unidirectional": 1.0
+   },
+   "A (explicit switch)"
+  ],
+  "error_sets": [
+   {
+    "optimistic": {
+     "eps_init": 0.005,
+     "eps_pi": 0.002,
+     "eps_sel": 0.001,
+     "eps_2ph": 0.005,
+     "eps_isc": 0.003,
+     "sigma_phi": 0.05,
+     "snr": 100.0
+    },
+    "base": {
+     "eps_init": 0.03,
+     "eps_pi": 0.01,
+     "eps_sel": 0.005,
+     "eps_2ph": 0.02,
+     "eps_isc": 0.01,
+     "sigma_phi": 0.1,
+     "snr": 28.0,
+     "dark_hz": 10.0,
+     "n_det": 2
+    },
+    "conservative": {
+     "eps_init": 0.05,
+     "eps_pi": 0.02,
+     "eps_sel": 0.02,
+     "eps_2ph": 0.05,
+     "eps_isc": 0.03,
+     "sigma_phi": 0.2,
+     "snr": 10.0
+    }
+   },
+   "init M(V1); SNR M(V1 bulk, Morioka 2020); rest A"
+  ],
+  "T2_hahn_s": [
+   [
+    0.00049,
+    0.00085
+   ],
+   "M"
+  ],
+  "T2_dd_s": [
+   0.0036,
+   "M"
+  ]
+ }
+}

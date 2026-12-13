@@ -1,0 +1,7 @@
+{
+  "notebooks/01_residual_error_transport.ipynb": "c6c8c363a8c23fc7df55ccc6c865c97aa10ae4782c29a029cd5c0a50a86add5f",
+  "figures/residual_coset_transfer.png": "caaf5d533c14032c8085d625bcb5d611a31887a50bde6603591d13023e2aaa9c",
+  "figures/residual_coset_transfer.pdf": "2928203ba279935e806a7495686bfe1230f3333506e1f23ae98a3725c22897ca",
+  "data/residual_frame_transfer.json": "9cebf57804256e3b9c0b77e8e35d88e8a04097909bcba165f51680ec993e1ae8",
+  "data/repeated_extraction_boundary_check.json": "39568eb2e545a0e81bf4f6f14f02f6b753871f6deab4af7d3dda2c28cc8e60f3"
+}

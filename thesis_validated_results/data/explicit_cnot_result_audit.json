@@ -1,0 +1,81 @@
+{
+  "scope": "Check complete saved CNOT decoder predictions against evaluator-only labels.",
+  "completed_experiments": 4,
+  "planned_experiments": 4,
+  "rows": [
+    {
+      "basis": "Z",
+      "timing": "none",
+      "shots": 2000,
+      "known_failures": 4,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.00029413414417881276,
+        0.006609220493533758
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_zero_cnot_adaptive.json",
+      "records_sha256": "70f448e05742f3c0c466a724ffd17272c0c13f545c48703cf3d9e5faad9ae2a3"
+    },
+    {
+      "basis": "Z",
+      "timing": "mean",
+      "shots": 2000,
+      "known_failures": 31,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.008986768859130256,
+        0.0246974259982923
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_zero_cnot_adaptive_timed_mean.json",
+      "records_sha256": "51052184608bd58101265291d33c2981f36e24aafa6bbb40b7723775aee6e049"
+    },
+    {
+      "basis": "X",
+      "timing": "none",
+      "shots": 2000,
+      "known_failures": 5,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.0004819198111295627,
+        0.007400439139917332
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_plus_cnot_adaptive.json",
+      "records_sha256": "a15044002326923f5f5f8a095d5244c7afa09aaa094935f391ad327daa0a4303"
+    },
+    {
+      "basis": "X",
+      "timing": "mean",
+      "shots": 2000,
+      "known_failures": 161,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.06474962391810415,
+        0.09852413028533727
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_plus_cnot_adaptive_timed_mean.json",
+      "records_sha256": "a5f8fc77c19f502e82a0e414a5758398165d6bbbcd37e199413c087bdbe35ded"
+    }
+  ],
+  "interval_scope": "Eight Bonferroni exact binomial intervals jointly at least95% across four prespecified experiments and their failure/unknown masses.",
+  "limitations": "No paired trajectories across models despite shared seeds. Selected00 and++ inputs, not full process characterization. Assigned noise and mean waiting times; not calibrated hardware, random timing, distance scaling or fault tolerance."
+}

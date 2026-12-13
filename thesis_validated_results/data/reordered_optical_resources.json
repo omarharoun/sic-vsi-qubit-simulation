@@ -1,0 +1,56 @@
+{
+  "scope": "Logical optical-resource demand of the existing revised schedule; not a layout.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "remote_link_uses": 569,
+      "distinct_required_pairs": 73,
+      "max_distinct_partners": 5,
+      "remote_stages": 105,
+      "peak_concurrent_links": 16,
+      "peak_simultaneous_endpoint_connections": 32,
+      "stages_at_capacity": 7
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "remote_link_uses": 569,
+      "distinct_required_pairs": 73,
+      "max_distinct_partners": 5,
+      "remote_stages": 105,
+      "peak_concurrent_links": 16,
+      "peak_simultaneous_endpoint_connections": 32,
+      "stages_at_capacity": 7
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "remote_link_uses": 2841,
+      "distinct_required_pairs": 233,
+      "max_distinct_partners": 5,
+      "remote_stages": 221,
+      "peak_concurrent_links": 16,
+      "peak_simultaneous_endpoint_connections": 32,
+      "stages_at_capacity": 136
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "remote_link_uses": 2841,
+      "distinct_required_pairs": 233,
+      "max_distinct_partners": 5,
+      "remote_stages": 221,
+      "peak_concurrent_links": 16,
+      "peak_simultaneous_endpoint_connections": 32,
+      "stages_at_capacity": 136
+    }
+  ],
+  "requirements": [
+    "Each concurrent pair needs a distinguishable heralding resource allocation and two endpoint routes; multiplexing may share hardware but must preserve effective rate and distinguish outcomes.",
+    "The full required pair set must be realizable with path loss, switching delay, spectral compatibility and route conflicts included.",
+    "A cap of16 does not establish16 independent detectors or measured capacity; detector count depends on the chosen protocol and multiplexing.",
+    "Independent300Hz-per-link exponential waits require concurrent characterization, not a single-link measurement."
+  ],
+  "limits": "Fixed two-patch CNOT schedule only; H orientation changes, universal factories and alternative ancilla preparation add requirements. No geometry, physical switch fabric or fabrication process is inferred."
+}

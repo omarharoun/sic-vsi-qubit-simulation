@@ -1,0 +1,17 @@
+1_CX(E,n)_from_DDRF: max deviation = 2.22e-16 over 10 cases
+2_CX(n,E)_by_H_conjugation: max deviation = 5.63e-16 over 10 cases
+3_CX(n,E)_from_selective_MW: max deviation = 0.00e+00 over 1 cases
+4_bus_equals_CX(A,B)_s=+1: max deviation = 7.77e-16 over 20 cases
+4_E_weight_on_|1>_before_end_rotations_s=+1: max deviation = 2.28e-16 over 20 cases
+4b_bus_isometry_E0_s=+1: max deviation = 6.21e-16 over 1 cases
+6_equatorial_bus_isometry_E0_s=+1: max deviation = 4.45e-16 over 1 cases
+4_bus_equals_CX(A,B)_s=-1: max deviation = 6.66e-16 over 20 cases
+4_E_weight_on_|1>_before_end_rotations_s=-1: max deviation = 2.08e-16 over 20 cases
+4b_bus_isometry_E0_s=-1: max deviation = 6.28e-16 over 1 cases
+6_equatorial_bus_isometry_E0_s=-1: max deviation = 4.46e-16 over 1 cases
+5_H_eq_Ry(pi/2)Z_exact: max deviation = 1.11e-16 over 1 cases
+5_H_Rx(-s*pi)_eq_i*s*Ry(-pi/2)_exact: max deviation = 1.19e-16 over 2 cases
+7_sign_gauge_phi=0.7854_truth_table_diff: max deviation = 0.00e+00 over 1 cases
+7_sign_gauge_phi=0.7854_coherence_ratio_minus_|cos phi|: max deviation = 1.11e-16 over 1 cases
+7_sign_gauge_phi=1.5708_truth_table_diff: max deviation = 0.00e+00 over 1 cases
+7_sign_gauge_phi=1.5708_coherence_ratio_minus_|cos phi|: max deviation = 1.23e-32 over 1 cases

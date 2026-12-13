@@ -1,0 +1,81 @@
+{
+  "scope": "Check complete saved CNOT decoder predictions against evaluator-only labels.",
+  "completed_experiments": 4,
+  "planned_experiments": 4,
+  "rows": [
+    {
+      "basis": "X",
+      "timing": "none",
+      "shots": 2000,
+      "known_failures": 5,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.0004819198111295627,
+        0.007400439139917332
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_plus_cnot_adaptive.json",
+      "records_sha256": "a15044002326923f5f5f8a095d5244c7afa09aaa094935f391ad327daa0a4303"
+    },
+    {
+      "basis": "X",
+      "timing": "nuclear",
+      "shots": 2000,
+      "known_failures": 115,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.044208129270008265,
+        0.07319806152145855
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_plus_cnot_adaptive_timed_nuclear.json",
+      "records_sha256": "147d1da1e0291283b1fdb0e1678d3a955fa9ec53a3cea7dba84223c33c1ca751"
+    },
+    {
+      "basis": "X",
+      "timing": "nuclear_wait",
+      "shots": 2000,
+      "known_failures": 62,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.02140877069909521,
+        0.04316066755898204
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_plus_cnot_adaptive_timed_nuclear_wait.json",
+      "records_sha256": "e570e032153e6c15aff82a29aef52b75e607db9b2287d054d80e2d5a8d9c9536"
+    },
+    {
+      "basis": "X",
+      "timing": "nuclear_service",
+      "shots": 2000,
+      "known_failures": 30,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.00860865844541723,
+        0.024079946374066852
+      ],
+      "unknown_interval": [
+        0,
+        0.002880005302717937
+      ],
+      "source": "logical_plus_cnot_adaptive_timed_nuclear_service.json",
+      "records_sha256": "a35eae8d7442aa55cee2f1b61bca955f10db68b32eb832746143cafc8c698bf6"
+    }
+  ],
+  "interval_scope": "Eight Bonferroni exact binomial intervals jointly at least95% across four prespecified experiments and their failure/unknown masses.",
+  "limitations": "No paired trajectories across models despite shared seeds. Selected00 and++ inputs, not full process characterization. Assigned noise and mean waiting times; not calibrated hardware, random timing, distance scaling or fault tolerance."
+}

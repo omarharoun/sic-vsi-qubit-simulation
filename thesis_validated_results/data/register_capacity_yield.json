@@ -1,0 +1,44 @@
+{
+  "scope": "IID capacity-only yield for the compiled 38-cell candidate.\n\np1 is the probability of a fully qualified cell with at least one usable\nnucleus; p2 is the nested probability of at least two compatible usable nuclei.\nNeither probability is measured here. Links, role-specific controls, routing,\nspatial correlations and extra readout nuclei are excluded.\n",
+  "required_cells": 38,
+  "required_double_capacity": 12,
+  "results": [
+    {
+      "assigned_p1": 0.1,
+      "assigned_p2": 0.01,
+      "minimum_candidates_for_95pct_capacity": 1818,
+      "capacity_probability": 0.9501949652033816,
+      "probability_with_one_fewer": 0.9499681153113441
+    },
+    {
+      "assigned_p1": 0.3,
+      "assigned_p2": 0.05,
+      "minimum_candidates_for_95pct_capacity": 361,
+      "capacity_probability": 0.9505664719470684,
+      "probability_with_one_fewer": 0.9494067739298251
+    },
+    {
+      "assigned_p1": 0.5,
+      "assigned_p2": 0.1,
+      "minimum_candidates_for_95pct_capacity": 179,
+      "capacity_probability": 0.9514246551273007,
+      "probability_with_one_fewer": 0.9490529965961929
+    },
+    {
+      "assigned_p1": 0.8,
+      "assigned_p2": 0.3,
+      "minimum_candidates_for_95pct_capacity": 58,
+      "capacity_probability": 0.9563934247298153,
+      "probability_with_one_fewer": 0.9470452953695423
+    },
+    {
+      "assigned_p1": 1.0,
+      "assigned_p2": 1.0,
+      "minimum_candidates_for_95pct_capacity": 38,
+      "capacity_probability": 1.0,
+      "probability_with_one_fewer": 0.0
+    }
+  ],
+  "interpretation": "Optimistic inventory bound under iid nested qualification and interchangeable roles. Meeting capacity is necessary but not sufficient for the required61-edge optical graph. No fabrication recipe, yield or fault tolerance is established.",
+  "next_measurement": "Measure one- and two-nucleus complete operating qualification jointly per device and wafer, retain rejected candidates and pairwise link compatibility; do not infer these probabilities from optical proxy yield."
+}

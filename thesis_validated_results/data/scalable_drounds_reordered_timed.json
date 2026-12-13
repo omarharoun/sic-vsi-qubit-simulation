@@ -1,0 +1,61 @@
+{
+  "scope": "Complete generic instrument with assigned mean timing and optical noise.\n16 simultaneous links; no calibrated operating point or logical-rate claim.\n",
+  "complete": true,
+  "schedule_mode": "reordered",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "duration_s": 0.9495608674658691,
+      "nuclear_memory_intervals": 287,
+      "optical_locations": 3244,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "duration_s": 0.9495608674658691,
+      "nuclear_memory_intervals": 287,
+      "optical_locations": 3244,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "duration_s": 2.7092317460317554,
+      "nuclear_memory_intervals": 652,
+      "optical_locations": 15788,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "duration_s": 2.7092317460317554,
+      "nuclear_memory_intervals": 652,
+      "optical_locations": 15788,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    }
+  ],
+  "parameters": {
+    "rate_Hz": 300,
+    "nuclear_T2_s": 10,
+    "electron_CX_s": 0.0001,
+    "electron_readout_s": 0.001,
+    "electron_reset_s": 1e-05,
+    "nuclear_H_s": 0,
+    "feedforward_s": 0,
+    "buffer_T2_s": 1,
+    "primitive_p": 0.0001,
+    "cell_local_optical_p": 0.0001,
+    "max_links": 16
+  },
+  "limitations": "d extraction rounds before and after CNOT, one physical preparation round. Ideal Bell resource construction plus assigned Pauli noise. Mean waits, marginal buffer ages and layer-lumped nuclear dephasing; no joint random timing, calibrated driven instruments, leakage, crosstalk or hardware qualification. No finite-noise performance, adaptive live recovery or fault-tolerance claim."
+}

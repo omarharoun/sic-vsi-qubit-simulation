@@ -1,0 +1,11 @@
+{
+  "scope": "Linear identifiability of a destructive two-input-qubit, one-output-qubit instrument.",
+  "settings_per_electron_basis": 48,
+  "total_settings_for_X_and_Z_electron_measurements": 96,
+  "probabilities_per_report_outcome_and_basis": 96,
+  "real_Choi_parameters_per_outcome": 64,
+  "design_rank": 64,
+  "condition_number": 18.020052275415168,
+  "missing_output_Y_rank": 48,
+  "limits": "Full rank assumes known preparations, calibrated output measurements, retained event probabilities and qubit input/output spaces. Conditioning each outcome to unit trace discards necessary information. This is not statistical precision, CP validation, SPAM calibration, leakage exclusion or hardware data."
+}

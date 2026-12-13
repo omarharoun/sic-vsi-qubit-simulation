@@ -1,0 +1,409 @@
+{
+ "warning": "Exploratory scenarios; the linewidth fidelity proxy is not a protocol result (see link_protocol.py). Conservative rare-event estimates may be undersampled. Fallback uses different photon acceptance criteria.",
+ "criteria": {
+  "u_min": 0.3,
+  "v_min": 0.5,
+  "eta_node_min": 0.05,
+  "u_crowd": 0.05
+ },
+ "scenarios": {
+  "conservative": {
+   "design": {
+    "lambda_good": 1.0,
+    "eta_out": 0.5
+   },
+   "p_usable": 0.0,
+   "waterfall": [
+    [
+     "fabricated disk survives",
+     0.6946
+    ],
+    [
+     "cavity registered to network frequency",
+     0.101
+    ],
+    [
+     "V2 with coupling u >= 0.3",
+     0.07575
+    ],
+    [
+     "charge/photo-stable",
+     0.0606
+    ],
+    [
+     "electron T2 retained",
+     0.0484
+    ],
+    [
+     "indistinguishability proxy >= 0.5",
+     0.0004
+    ],
+    [
+     "photon efficiency >= 0.05",
+     0.0004
+    ],
+    [
+     "Stark shift reachable",
+     0.0
+    ],
+    [
+     "no field-induced degradation",
+     0.0
+    ],
+    [
+     "other emitters spectrally clear",
+     0.0
+    ]
+   ],
+   "exactly_one": 0.1238,
+   "sites": {
+    "100": {
+     "sites_chip_bootstrap": Infinity,
+     "sites_independent_binomial": Infinity,
+     "not_estimable": {
+      "usable": 0,
+      "simulated": 20000,
+      "p_upper_95": 0.00015
+     }
+    },
+    "1000": {
+     "sites_chip_bootstrap": Infinity,
+     "sites_independent_binomial": Infinity,
+     "not_estimable": {
+      "usable": 0,
+      "simulated": 20000,
+      "p_upper_95": 0.00015
+     }
+    }
+   }
+  },
+  "base": {
+   "design": {
+    "lambda_good": 3.0,
+    "eta_out": 0.65
+   },
+   "p_usable": 0.16345,
+   "waterfall": [
+    [
+     "fabricated disk survives",
+     0.9025
+    ],
+    [
+     "cavity registered to network frequency",
+     0.48755
+    ],
+    [
+     "V2 with coupling u >= 0.3",
+     0.47985
+    ],
+    [
+     "charge/photo-stable",
+     0.47285
+    ],
+    [
+     "electron T2 retained",
+     0.467
+    ],
+    [
+     "indistinguishability proxy >= 0.5",
+     0.20015
+    ],
+    [
+     "photon efficiency >= 0.05",
+     0.20015
+    ],
+    [
+     "Stark shift reachable",
+     0.1842
+    ],
+    [
+     "no field-induced degradation",
+     0.18015
+    ],
+    [
+     "other emitters spectrally clear",
+     0.16345
+    ]
+   ],
+   "exactly_one": 0.0032,
+   "link": {
+    "rate_hz_median": 1232.0343950470156,
+    "rate_hz_p10": 774.2263900547476,
+    "rate_hz_p90": 1687.982893547112,
+    "fidelity_median": 0.7637449715114069,
+    "fidelity_p10": 0.7395803259318218,
+    "fidelity_p90": 0.7964206451071566,
+    "frac_proxy_above_reference_0867": 0.00015,
+    "eta_total_median": 0.09062870755581082,
+    "memory_required_s": 0.0811665651559865
+   },
+   "node": {
+    "u_median": 0.8566460820711952,
+    "F_median": 17.660624522166163,
+    "field_median": 17.58662715789843,
+    "field_p90": 22.789184939312715
+   },
+   "sites": {
+    "100": {
+     "sites_chip_bootstrap": 900.0,
+     "sites_independent_binomial": 750
+    },
+    "1000": {
+     "sites_chip_bootstrap": 7000.0,
+     "sites_independent_binomial": 6538
+    }
+   },
+   "overhead": {
+    "100": {
+     "cryostat_hours": 774.27,
+     "cryostat_weeks_at_100h": 7.7427,
+     "dc_stark_lines": 100,
+     "optical_io_channels": 100,
+     "operating_duty": 0.85
+    },
+    "1000": {
+     "cryostat_hours": 6022.1,
+     "cryostat_weeks_at_100h": 60.221000000000004,
+     "dc_stark_lines": 1000,
+     "optical_io_channels": 1000,
+     "operating_duty": 0.85
+    }
+   }
+  },
+  "optimistic": {
+   "design": {
+    "lambda_good": 3.0,
+    "eta_out": 0.8
+   },
+   "p_usable": 0.9089,
+   "waterfall": [
+    [
+     "fabricated disk survives",
+     0.97055
+    ],
+    [
+     "cavity registered to network frequency",
+     0.96025
+    ],
+    [
+     "V2 with coupling u >= 0.3",
+     0.9497
+    ],
+    [
+     "charge/photo-stable",
+     0.9474
+    ],
+    [
+     "electron T2 retained",
+     0.9464
+    ],
+    [
+     "indistinguishability proxy >= 0.5",
+     0.9089
+    ],
+    [
+     "photon efficiency >= 0.05",
+     0.9089
+    ],
+    [
+     "Stark shift reachable",
+     0.9089
+    ],
+    [
+     "no field-induced degradation",
+     0.9089
+    ],
+    [
+     "other emitters spectrally clear",
+     0.9089
+    ]
+   ],
+   "exactly_one": 0.0011,
+   "link": {
+    "rate_hz_median": 45534.444614517175,
+    "rate_hz_p10": 35048.17289277106,
+    "rate_hz_p90": 54284.70950792051,
+    "fidelity_median": 0.832896495566773,
+    "fidelity_p10": 0.7967203249107504,
+    "fidelity_p90": 0.8664157545584001,
+    "frac_proxy_above_reference_0867": 0.09605,
+    "eta_total_median": 0.3017762237299804,
+    "memory_required_s": 0.0021961396662806393
+   },
+   "node": {
+    "u_median": 0.8340058617086801,
+    "F_median": 25.878542699430895,
+    "field_median": 1.7289663637211605,
+    "field_p90": 4.242293303934773
+   },
+   "sites": {
+    "100": {
+     "sites_chip_bootstrap": 200.0,
+     "sites_independent_binomial": 119
+    },
+    "1000": {
+     "sites_chip_bootstrap": 1200.0,
+     "sites_independent_binomial": 1126
+    }
+   },
+   "overhead": {
+    "100": {
+     "cryostat_hours": 110.89,
+     "cryostat_weeks_at_100h": 1.1089,
+     "dc_stark_lines": 100,
+     "optical_io_channels": 100,
+     "operating_duty": 0.95
+    },
+    "1000": {
+     "cryostat_hours": 665.34,
+     "cryostat_weeks_at_100h": 6.6534,
+     "dc_stark_lines": 1000,
+     "optical_io_channels": 1000,
+     "operating_duty": 0.95
+    }
+   }
+  }
+ },
+ "fallback": {
+  "conservative": {
+   "lambda_seg": 3.0,
+   "p_usable": 0.02925,
+   "link": {
+    "rate_hz_median": 0.03842622116425022,
+    "fidelity_median": 0.7045570389902989,
+    "frac_proxy_above_reference_0867": 0.0,
+    "memory_required_s": 2602.3896435862616
+   },
+   "sites": {
+    "100": 4300.0,
+    "1000": 36400.0
+   }
+  },
+  "base": {
+   "lambda_seg": 3.0,
+   "p_usable": 0.6268,
+   "link": {
+    "rate_hz_median": 1.6161509607697546,
+    "fidelity_median": 0.7731206020739585,
+    "frac_proxy_above_reference_0867": 0.0,
+    "memory_required_s": 61.87540794603192
+   },
+   "sites": {
+    "100": 200.0,
+    "1000": 1700.0
+   }
+  },
+  "optimistic": {
+   "lambda_seg": 3.0,
+   "p_usable": 0.85765,
+   "link": {
+    "rate_hz_median": 27.170211656726288,
+    "fidelity_median": 0.8026623997186904,
+    "frac_proxy_above_reference_0867": 0.00055,
+    "memory_required_s": 3.6805013248854794
+   },
+   "sites": {
+    "100": 200.0,
+    "1000": 1300.0
+   }
+  }
+ },
+ "notes": [
+  "base p_usable at lambda_good=6 (outside validated density) = 0.260"
+ ],
+ "tornado": {
+  "base": 0.165375,
+  "groups": [
+   {
+    "group": "thin-film spectral diffusion",
+    "conservative": 0.00825,
+    "optimistic": 0.376875
+   },
+   {
+    "group": "cavity registration",
+    "conservative": 0.038375,
+    "optimistic": 0.38475
+   },
+   {
+    "group": "Stark reach",
+    "conservative": 0.0415,
+    "optimistic": 0.17425
+   },
+   {
+    "group": "device yield",
+    "conservative": 0.11975,
+    "optimistic": 0.1785
+   },
+   {
+    "group": "charge/photo-stability",
+    "conservative": 0.139125,
+    "optimistic": 0.178375
+   },
+   {
+    "group": "T2 retention",
+    "conservative": 0.136875,
+    "optimistic": 0.175125
+   },
+   {
+    "group": "extra-emitter handling",
+    "conservative": 0.1475,
+    "optimistic": 0.188625
+   },
+   {
+    "group": "backscatter doublet",
+    "conservative": 0.138625,
+    "optimistic": 0.16575
+   },
+   {
+    "group": "tuning degradation",
+    "conservative": 0.13875,
+    "optimistic": 0.162125
+   },
+   {
+    "group": "inhomogeneous width",
+    "conservative": 0.1455,
+    "optimistic": 0.16825
+   },
+   {
+    "group": "dose calibration",
+    "conservative": 0.173625,
+    "optimistic": 0.172625
+   },
+   {
+    "group": "intrinsic Q",
+    "conservative": 0.165375,
+    "optimistic": 0.125875
+   }
+  ]
+ },
+ "global_uncertainty": {
+  "p_usable_p10": 0.0036000000000000003,
+  "p_usable_median": 0.037333333333333336,
+  "p_usable_p90": 0.21226666666666666,
+  "frac_draws_p_below_1pct": 0.25625,
+  "sites_100_p10": 574.3,
+  "sites_100_median": 3328.0,
+  "sites_100_p90": 34758.89999999996,
+  "sites_1000_p10": 5024.7,
+  "sites_1000_median": 28758.0,
+  "sites_1000_p90": 299668.3999999996
+ },
+ "aligned_implant": {
+  "energy_keV": "not estimated (needs SRIM)",
+  "vertical_straggle_nm_assumed": 80.0,
+  "coupled_fraction": {
+   "50.0": [
+    74.6287105907937,
+    0.89149
+   ],
+   "70.0": [
+    89.2717449389472,
+    0.87195
+   ],
+   "95.0": [
+    109.9747445754908,
+    0.83252
+   ]
+  }
+ }
+}

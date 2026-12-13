@@ -1,0 +1,18 @@
+{
+  "scope": "Verify source report faults survive physical readout expansion.",
+  "rows": [
+    {
+      "distance": 3,
+      "report_fault_checks": 64
+    },
+    {
+      "distance": 5,
+      "report_fault_checks": 192
+    },
+    {
+      "distance": 7,
+      "report_fault_checks": 384
+    }
+  ],
+  "limitations": "Report-flip channel preservation only; not exhaustive physical primitive faults, higher-order correction or FT proof."
+}

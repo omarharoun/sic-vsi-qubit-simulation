@@ -1,0 +1,75 @@
+{
+  "scope": "Graphlike-subset logical witnesses; upper bounds, never full distance proofs.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "witness_fault_count": 3,
+      "logical_bits": [
+        0,
+        1
+      ],
+      "distinct_physical_instruction_locations": true,
+      "forced_fault_replay_shots": 32,
+      "excluded_hyperedge_mechanisms": 871
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "witness_fault_count": 3,
+      "logical_bits": [
+        0
+      ],
+      "distinct_physical_instruction_locations": true,
+      "forced_fault_replay_shots": 32,
+      "excluded_hyperedge_mechanisms": 879
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "witness_fault_count": 5,
+      "logical_bits": [
+        0,
+        1
+      ],
+      "distinct_physical_instruction_locations": true,
+      "forced_fault_replay_shots": 32,
+      "excluded_hyperedge_mechanisms": 5553
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "witness_fault_count": 5,
+      "logical_bits": [
+        0
+      ],
+      "distinct_physical_instruction_locations": true,
+      "forced_fault_replay_shots": 32,
+      "excluded_hyperedge_mechanisms": 5561
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "witness_fault_count": 7,
+      "logical_bits": [
+        0,
+        1
+      ],
+      "distinct_physical_instruction_locations": true,
+      "forced_fault_replay_shots": 32,
+      "excluded_hyperedge_mechanisms": 16899
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "witness_fault_count": 7,
+      "logical_bits": [
+        0
+      ],
+      "distinct_physical_instruction_locations": true,
+      "forced_fault_replay_shots": 32,
+      "excluded_hyperedge_mechanisms": 16907
+    }
+  ],
+  "limitations": "Search ignores mechanisms with more than two detector symptoms. Found paths are physical compatible witnesses for an upper bound on undetected fault count. They do not lower-bound full circuit distance, prove correctability, quantify decoder failure rates or establish suppression. Selected untimed Pauli/report model only."
+}

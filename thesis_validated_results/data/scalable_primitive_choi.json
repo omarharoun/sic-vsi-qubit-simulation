@@ -1,0 +1,49 @@
+{
+  "scope": "Ideal CNOT Choi stabilizer checks at generic physical register indices.",
+  "rows": [
+    {
+      "nuclear_count": 50,
+      "primitive": "remote",
+      "choi_generators": 4,
+      "ideal_samples": 256,
+      "negative_controls": 4
+    },
+    {
+      "nuclear_count": 50,
+      "primitive": "local_bus",
+      "choi_generators": 4,
+      "ideal_samples": 256,
+      "negative_controls": 4
+    },
+    {
+      "nuclear_count": 146,
+      "primitive": "remote",
+      "choi_generators": 4,
+      "ideal_samples": 256,
+      "negative_controls": 4
+    },
+    {
+      "nuclear_count": 146,
+      "primitive": "local_bus",
+      "choi_generators": 4,
+      "ideal_samples": 256,
+      "negative_controls": 4
+    },
+    {
+      "nuclear_count": 290,
+      "primitive": "remote",
+      "choi_generators": 4,
+      "ideal_samples": 256,
+      "negative_controls": 4
+    },
+    {
+      "nuclear_count": 290,
+      "primitive": "local_bus",
+      "choi_generators": 4,
+      "ideal_samples": 256,
+      "negative_controls": 4
+    }
+  ],
+  "interpretation": "All four independent Choi stabilizers are deterministic +1 in the ideal compiled instrument, with electron measurement and feedforward retained. Tests exercise high-index nuclear targets and reference entanglement.",
+  "limitations": "Ideal primitive-channel checks only. No noisy logical process, hardware calibration, leakage or fault-tolerance proof."
+}

@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "orientation_case": "00h0",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "00h0",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "00h1",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "00h1",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "01h0",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "01h0",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "01h1",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "01h1",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "10h0",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "10h0",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "10h1",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "10h1",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "11h0",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "11h0",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "11h1",
+      "distance": 3,
+      "incoming_pauli_trajectories": 54,
+      "all_choi_constraints_restored": true
+    },
+    {
+      "orientation_case": "11h1",
+      "distance": 5,
+      "incoming_pauli_trajectories": 150,
+      "all_choi_constraints_restored": true
+    }
+  ],
+  "complete": true,
+  "limitations": "All single incoming data Paulis; ideal encoded input, fault-free physical H+routedCNOT/extraction, noiseless Pauli frame update. Runtime conversion/lookup precedes evaluator checks. Not internal+incoming joint faults or timed FT."
+}

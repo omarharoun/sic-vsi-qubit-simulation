@@ -1,0 +1,90 @@
+{
+  "aliasing_note": "At the predeclared 2 us sampling the 0.5 MHz modulation factor is identically 1 (sin(pi*k)=0), so envelope_only and known_modulation coincide on the main cases; the resolved 0.1 us diagnostic is where misspecification is observable.",
+  "artifact": "inference_identifiability",
+  "assumptions": {
+    "envelope_only": "model exp(-tau/T2); misspecified when modulation is resolved",
+    "known_modulation": "ORACLE: modulation fixed at A=0.30, f=0.5 MHz; optimistic, not achievable inference"
+  },
+  "cases": [
+    {
+      "n_points": 101,
+      "name": "full_range_sigma0.02",
+      "predeclared": true,
+      "sigma": 0.02,
+      "tau_range_us": [
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "n_points": 101,
+      "name": "full_range_sigma0.10",
+      "predeclared": true,
+      "sigma": 0.1,
+      "tau_range_us": [
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "n_points": 21,
+      "name": "weak_observability_sigma0.10",
+      "predeclared": true,
+      "sigma": 0.1,
+      "tau_range_us": [
+        0.0,
+        40.0
+      ]
+    },
+    {
+      "n_points": 2001,
+      "name": "diag_resolved_full_sigma0.02",
+      "predeclared": false,
+      "sigma": 0.02,
+      "tau_range_us": [
+        0.0,
+        200.0
+      ]
+    },
+    {
+      "n_points": 2001,
+      "name": "diag_resolved_full_sigma0.10",
+      "predeclared": false,
+      "sigma": 0.1,
+      "tau_range_us": [
+        0.0,
+        200.0
+      ]
+    }
+  ],
+  "criterion": {
+    "max_abs_relative_bias": 0.1,
+    "max_boundary_hit_fraction": 0.05,
+    "max_relative_std": 0.1,
+    "outside_band": 0.1
+  },
+  "disclaimers": [
+    "DRAFT / SYNTHETIC ONLY -- NOT A LABORATORY ANALYSIS.",
+    "Toy additive independent Gaussian noise; no experimental data.",
+    "known_modulation uses the ORACLE A=0.30, f=0.5 (not achievable inference).",
+    "Main 2 us design aliases the 0.5 MHz modulation (factor == 1 at samples)."
+  ],
+  "n_trials": 200,
+  "noise": "additive independent zero-mean Gaussian (coherence units)",
+  "numpy_version": "2.4.6",
+  "seed": 20261017,
+  "status": "DRAFT / SYNTHETIC ONLY -- NOT A LABORATORY ANALYSIS",
+  "t2_grid_us": {
+    "points": 1951,
+    "start": 5.0,
+    "step": 0.1,
+    "stop": 200.0
+  },
+  "truth": {
+    "A": 0.3,
+    "damping": null,
+    "f_mhz": 0.5,
+    "stretch": 1.0,
+    "t2_us": 80.0
+  }
+}

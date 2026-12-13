@@ -1,0 +1,366 @@
+{
+  "scope": "Syndrome history across orientation-changing H and routed logical CNOT.",
+  "rows": [
+    {
+      "distance": 3,
+      "initial_orientation": [
+        0,
+        0
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        1,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        0,
+        0
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        0,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        1,
+        0
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        0,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        1,
+        0
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        1,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        0,
+        1
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        1,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        0,
+        1
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        0,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        1,
+        1
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        0,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 3,
+      "initial_orientation": [
+        1,
+        1
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        1,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 46,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        0,
+        0
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        1,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        0,
+        0
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        0,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        1,
+        0
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        0,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        1,
+        0
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        1,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        0,
+        1
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        1,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        0,
+        1
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        0,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        1,
+        1
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        0,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 5,
+      "initial_orientation": [
+        1,
+        1
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        1,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 134,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        0,
+        0
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        1,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        0,
+        0
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        0,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        1,
+        0
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        0,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        1,
+        0
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        1,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        0,
+        1
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        1,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        0,
+        1
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        0,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        1,
+        1
+      ],
+      "H_patch": 0,
+      "output_orientation": [
+        0,
+        1
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    },
+    {
+      "distance": 7,
+      "initial_orientation": [
+        1,
+        1
+      ],
+      "H_patch": 1,
+      "output_orientation": [
+        1,
+        0
+      ],
+      "incoming_error_mechanisms_checked": 270,
+      "clean_samples": 128,
+      "wrong_history_negative_control": true
+    }
+  ],
+  "limitations": "Ideal encoded input and abstract instruments. Incoming Pauli error history only; no physical gate faults, timed memory, arbitrary recovery controller or FT proof."
+}

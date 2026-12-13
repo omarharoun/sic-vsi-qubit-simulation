@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Primitive + optical only",
+    "shots": 200,
+    "failures": 0,
+    "rate": 0.0,
+    "interval": [
+      0,
+      0.027031133381319548
+    ],
+    "unhandled": 0,
+    "unhandled_interval": [
+      0,
+      0.027031133381319548
+    ],
+    "residual_syndromes": 6
+  },
+  {
+    "label": "+ Nuclear memory",
+    "shots": 200,
+    "failures": 6,
+    "rate": 0.03,
+    "interval": [
+      0.007460978376485809,
+      0.07773771736070276
+    ],
+    "unhandled": 0,
+    "unhandled_interval": [
+      0,
+      0.027031133381319548
+    ],
+    "residual_syndromes": 33
+  },
+  {
+    "label": "+ Nuclear + Bell-buffer memory",
+    "shots": 200,
+    "failures": 25,
+    "rate": 0.125,
+    "interval": [
+      0.07078370038750344,
+      0.19861642035742677
+    ],
+    "unhandled": 0,
+    "unhandled_interval": [
+      0,
+      0.027031133381319548
+    ],
+    "residual_syndromes": 37
+  }
+]

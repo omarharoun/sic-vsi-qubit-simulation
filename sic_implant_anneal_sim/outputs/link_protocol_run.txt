@@ -1,0 +1,80 @@
+================================================================================
+BARRETT-KOK LINK MODEL: V2 microdisk nodes (conditional fidelity, success, rate, memory)
+================================================================================
+base-design pair (P): F_P = 21.8/13.6 -> tau = 5.07/6.39 ns, beta = 0.551/0.434
+Lukin 2023 pair (M): tau = 4.2/3.5 ns; excess linewidth over lifetime limit = 16.4/17.9 MHz (M)
+
+1. PHOTONIC CONDITIONAL FIDELITY (window 1 ns .. 3 tau_long; residual lock offset 5 MHz, A)
+   Lukin 2023 pair   all Markovian (worst)          F_ph 0.7149  (lifetimes matched: 0.7152)  accept 0.535  rho 1.000
+   Lukin 2023 pair   all slow, frozen over attempt  F_ph 0.9797  (lifetimes matched: 0.9816)  accept 0.535  rho 1.000
+   Lukin 2023 pair   all slow, tau_c = 1 us         F_ph 0.9795  (lifetimes matched: 0.9815)  accept 0.535  rho 0.996
+   Lukin 2023 pair   all slow, tau_c = 0.1 us       F_ph 0.9680  (lifetimes matched: 0.9698)  accept 0.535  rho 0.667
+   base-design pair  all Markovian (worst)          F_ph 0.6639  (lifetimes matched: 0.6640)  accept 0.643  rho 1.000
+   base-design pair  all slow, frozen over attempt  F_ph 0.9568  (lifetimes matched: 0.9597)  accept 0.643  rho 1.000
+   base-design pair  all slow, tau_c = 1 us         F_ph 0.9564  (lifetimes matched: 0.9594)  accept 0.643  rho 0.995
+   base-design pair  all slow, tau_c = 0.1 us       F_ph 0.9329  (lifetimes matched: 0.9354)  accept 0.643  rho 0.611
+
+2. FULL CONDITIONAL LINK (base-design pair, window 1 ns .. 3 tau_long)
+   optimistic   all Markovian (worst)          init 80 us (measured, V1) F 0.643  p 2.01e-04  R     2.50 Hz  t95    1.198 s  T_mem(1%)    119.2 s
+   optimistic   all Markovian (worst)          init 10 us (speculative)  F 0.643  p 2.01e-04  R    19.68 Hz  t95    0.152 s  T_mem(1%)     15.1 s
+   optimistic   all slow, frozen over attempt  init 80 us (measured, V1) F 0.920  p 2.01e-04  R     2.50 Hz  t95    1.198 s  T_mem(1%)    119.2 s
+   optimistic   all slow, frozen over attempt  init 10 us (speculative)  F 0.920  p 2.01e-04  R    19.68 Hz  t95    0.152 s  T_mem(1%)     15.1 s
+   optimistic   all slow, tau_c = 0.1 us       init 80 us (measured, V1) F 0.898  p 2.01e-04  R     2.50 Hz  t95    1.198 s  T_mem(1%)    119.2 s
+   optimistic   all slow, tau_c = 0.1 us       init 10 us (speculative)  F 0.898  p 2.01e-04  R    19.68 Hz  t95    0.152 s  T_mem(1%)     15.1 s
+   base         all Markovian (worst)          init 80 us (measured, V1) F 0.581  p 2.11e-04  R     2.63 Hz  t95    1.139 s  T_mem(1%)    113.4 s
+   base         all Markovian (worst)          init 10 us (speculative)  F 0.581  p 2.11e-04  R    20.69 Hz  t95    0.145 s  T_mem(1%)     14.4 s
+   base         all slow, frozen over attempt  init 80 us (measured, V1) F 0.814  p 2.11e-04  R     2.63 Hz  t95    1.139 s  T_mem(1%)    113.4 s
+   base         all slow, frozen over attempt  init 10 us (speculative)  F 0.814  p 2.11e-04  R    20.69 Hz  t95    0.145 s  T_mem(1%)     14.4 s
+   base         all slow, tau_c = 0.1 us       init 80 us (measured, V1) F 0.795  p 2.11e-04  R     2.63 Hz  t95    1.139 s  T_mem(1%)    113.4 s
+   base         all slow, tau_c = 0.1 us       init 10 us (speculative)  F 0.795  p 2.11e-04  R    20.69 Hz  t95    0.145 s  T_mem(1%)     14.4 s
+   conservative all Markovian (worst)          init 80 us (measured, V1) F 0.490  p 2.38e-04  R     2.97 Hz  t95    1.010 s  T_mem(1%)    100.5 s
+   conservative all Markovian (worst)          init 10 us (speculative)  F 0.490  p 2.38e-04  R    23.34 Hz  t95    0.128 s  T_mem(1%)     12.8 s
+   conservative all slow, frozen over attempt  init 80 us (measured, V1) F 0.658  p 2.38e-04  R     2.97 Hz  t95    1.010 s  T_mem(1%)    100.5 s
+   conservative all slow, frozen over attempt  init 10 us (speculative)  F 0.658  p 2.38e-04  R    23.34 Hz  t95    0.128 s  T_mem(1%)     12.8 s
+   conservative all slow, tau_c = 0.1 us       init 80 us (measured, V1) F 0.644  p 2.38e-04  R     2.97 Hz  t95    1.010 s  T_mem(1%)    100.5 s
+   conservative all slow, tau_c = 0.1 us       init 10 us (speculative)  F 0.644  p 2.38e-04  R    23.34 Hz  t95    0.128 s  T_mem(1%)     12.8 s
+   per-node detection efficiency (one direction, fiber 24%): 0.0279 / 0.0219
+   background fraction per round (SNR 28): 0.034; echo-protected spin dephasing over one attempt: 2.4e-11
+
+3. INFIDELITY BUDGET (base errors; gain from removing one term at a time)
+   all slow, frozen over attempt: F = 0.814
+      remove snr                +0.0410
+      remove eps_init           +0.0354
+      remove excess_linewidth   +0.0248
+      remove eps_2ph            +0.0233
+      remove eps_pi             +0.0115
+      remove eps_isc            +0.0115
+      remove eps_sel            +0.0057
+      remove lifetime_mismatch  +0.0024
+      remove sigma_phi          +0.0018
+   all Markovian (worst): F = 0.581
+      remove excess_linewidth   +0.2582
+      remove snr                +0.0241
+      remove eps_init           +0.0208
+      remove eps_2ph            +0.0136
+      remove eps_pi             +0.0067
+      remove eps_isc            +0.0067
+      remove eps_sel            +0.0033
+      remove sigma_phi          +0.0007
+      remove lifetime_mismatch  +0.0000
+
+4. COINCIDENCE GATE |t1 - t2| <= tau_g (base-design pair, all slow and frozen, base errors)
+   gate none     F_ph 0.9568  F 0.8144  accept 0.643  R 2.63 Hz
+   gate 4.0 ns   F_ph 0.9939  F 0.8439  accept 0.351  R 1.43 Hz
+   gate 2.0 ns   F_ph 0.9983  F 0.8475  accept 0.206  R 0.84 Hz
+   gate 1.0 ns   F_ph 0.9996  F 0.8484  accept 0.112  R 0.46 Hz
+   gate 0.5 ns   F_ph 0.9999  F 0.8487  accept 0.059  R 0.24 Hz
+
+5. SINGLE-CHANGE LEVERS (from base: slow-frozen linewidth, base errors, one direction, 80 us init)
+   lifetime-limited lines (excess -> 0)   dF +0.0248   rate x1.00   memory requirement /1.00
+   init fidelity 97% -> 99.5%             dF +0.0295   rate x1.00   memory requirement /1.00
+   background SNR 28 -> 100               dF +0.0291   rate x0.95   memory requirement /0.95
+   init time 80 -> 10 us (S)              dF +0.0000   rate x7.87   memory requirement /7.87
+   fiber coupling 24% -> 50% (A)          dF +0.0000   rate x4.34   memory requirement /4.34
+   collect both directions                dF +0.0000   rate x4.00   memory requirement /4.00
+   (unknown split, not a change) Markovian instead of slow: dF -0.2334
+
+6. COMPARISON WITH THE node_budget PROXY
+   node_budget.link_metrics assumed an attempt rate r_att = 0.1/0.3/1.0 MHz (A).
+   init 80 us (measured, V1): attempt rate 12.5 kHz = 0.042 x the proxy's 0.3 MHz base
+   init 10 us (speculative): attempt rate 98.1 kHz = 0.327 x the proxy's 0.3 MHz base

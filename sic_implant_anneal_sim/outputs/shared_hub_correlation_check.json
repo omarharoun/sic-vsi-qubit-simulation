@@ -1,0 +1,173 @@
+{
+ "C1_phase_rule_max_overlap_defect": 3.3306690738754696e-16,
+ "C1_branch_prob_max_dev_from_1/4": 2.220446049250313e-16,
+ "C2_record": {
+  "t/tau_c": [
+   0.0,
+   0.3,
+   1.1
+  ],
+  "Dt*sigma_h": [
+   0.8,
+   -1.2,
+   1.0
+  ],
+  "sigma_l/sigma_h": [
+   0.4,
+   0.6,
+   0.5
+  ]
+ },
+ "C2_branch_coherence": {
+  "(0, 0)": {
+   "analytic": 0.3710877883212825,
+   "mc_circuit": 0.3713825821915557,
+   "mc_imag": 0.00035238069221550167
+  },
+  "(0, 1)": {
+   "analytic": 0.2150010433387766,
+   "mc_circuit": 0.21440540195364055,
+   "mc_imag": 0.002922475736018121
+  },
+  "(1, 0)": {
+   "analytic": 0.030437584080232387,
+   "mc_circuit": 0.032541111768526476,
+   "mc_imag": -0.00027786647333095206
+  },
+  "(1, 1)": {
+   "analytic": 0.1524232835872446,
+   "mc_circuit": 0.15281905531682935,
+   "mc_imag": -0.00019657699031200052
+  }
+ },
+ "C2_independent_product": 0.13870581881748312,
+ "C2_mc_tolerance": 0.011180339887498949,
+ "C3_independent_limit_max_dev": 5.551115123125783e-17,
+ "C4_quasi_static": {
+  "(0, 0)": {
+   "closed_form": 0.5404246821966981,
+   "tau_c=1e9_formula": 0.5404246819978219,
+   "mc_shared_sample": 0.54063034821991
+  },
+  "(0, 1)": {
+   "closed_form": 0.2428284626348211,
+   "tau_c=1e9_formula": 0.24282846258431282,
+   "mc_shared_sample": 0.24173648304588863
+  },
+  "(1, 0)": {
+   "closed_form": 0.007187585336678275,
+   "tau_c=1e9_formula": 0.00718758535197345,
+   "mc_shared_sample": 0.007904590379817597
+  },
+  "(1, 1)": {
+   "closed_form": 0.3924288625879878,
+   "tau_c=1e9_formula": 0.3924288619789383,
+   "mc_shared_sample": 0.3931242108957171
+  }
+ },
+ "C5_counterexample": {
+  "branches": {
+   "(0, 0)": {
+    "analytic": 0.011108996538242306,
+    "mc_circuit": 0.012563925746282676,
+    "GHZ_fidelity": 0.5055544982691211
+   },
+   "(0, 1)": {
+    "analytic": 0.6065306597126334,
+    "mc_circuit": 0.6051306811701866,
+    "GHZ_fidelity": 0.8032653298563167
+   },
+   "(1, 0)": {
+    "analytic": 0.6065306597126334,
+    "mc_circuit": 0.6051306811701866,
+    "GHZ_fidelity": 0.8032653298563167
+   },
+   "(1, 1)": {
+    "analytic": 0.6065306597126334,
+    "mc_circuit": 0.6051306811701866,
+    "GHZ_fidelity": 0.8032653298563167
+   }
+  },
+  "independent_product_coherence": 0.22313016014842982,
+  "independent_GHZ_fidelity": 0.611565080074215,
+  "branch_averaged_coherence": 0.45767524391903563
+ },
+ "C6_conditioning_vs_averaging": {
+  "branches": {
+   "(0, 0)": {
+    "record_averaged": 0.41293148784265926,
+    "p10_p50_p90_conditional": [
+     0.0116,
+     0.3861,
+     0.8683
+    ],
+    "exp(-E[V]/2)": 0.1594185582391771,
+    "frac_records_independent_is_optimistic": 0.449235
+   },
+   "(0, 1)": {
+    "record_averaged": 0.4129840866449755,
+    "p10_p50_p90_conditional": [
+     0.0116,
+     0.3847,
+     0.8675
+    ],
+    "exp(-E[V]/2)": 0.1600691030198013,
+    "frac_records_independent_is_optimistic": 0.44864
+   },
+   "(1, 0)": {
+    "record_averaged": 0.4130678665109054,
+    "p10_p50_p90_conditional": [
+     0.0118,
+     0.3859,
+     0.8685
+    ],
+    "exp(-E[V]/2)": 0.15943659583623315,
+    "frac_records_independent_is_optimistic": 0.44852
+   },
+   "(1, 1)": {
+    "record_averaged": 0.4127942285700026,
+    "p10_p50_p90_conditional": [
+     0.0115,
+     0.3849,
+     0.8676
+    ],
+    "exp(-E[V]/2)": 0.1594465754141716,
+    "frac_records_independent_is_optimistic": 0.44874
+   }
+  },
+  "independent_model_record_averaged": 0.3881423919911448,
+  "record_distribution": "toy: waits ~Exp(0.5 tau_c); Dt ~Laplace(0, 0.7/sigma_h); sigma_l = 0.5 sigma_h"
+ },
+ "C7_accidental_cancellation": {
+  "t/tau_c": [
+   0.0,
+   0.1,
+   0.844396660073571
+  ],
+  "Dt*sigma_h": [
+   1.0,
+   1.0,
+   -1.0
+  ],
+  "pairwise_terms": {
+   "c12": 0.9048374180359595,
+   "c13": -0.42981660551489953,
+   "c23": -0.47502081252106
+  },
+  "branch_coherence": {
+   "(0, 0)": 0.22313016014842982,
+   "(0, 1)": 0.036528049426902284,
+   "(1, 0)": 0.5270990544629215,
+   "(1, 1)": 0.5769738264404762
+  },
+  "mc_circuit": {
+   "(0, 0)": 0.22278206323501756,
+   "(0, 1)": 0.035687177341058814,
+   "(1, 0)": 0.5272681763613499,
+   "(1, 1)": 0.5772834758956631
+  },
+  "independent_product": 0.22313016014842982,
+  "sign_matrix_rank": 3
+ },
+ "ALL_CHECKS_PASS": true
+}

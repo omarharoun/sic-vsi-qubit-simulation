@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "tolerance": 2e-11,
+  "maximum_errors": {
+    "subsystem_unitary_3_axes": 8.326760891947697e-17,
+    "subsystem_unitary_6_axes": 1.7352654923862147e-17,
+    "zero_H_electron_model_all_branches": 3.469446951953614e-18,
+    "zero_H_nuclear_reference_preservation": 2.7755575615628914e-17,
+    "zero_H_total_probability": 0.0,
+    "zero_H_resolving_all_branches": 3.469446951953614e-18,
+    "correlated_input_total_probability": 1.1102230246251565e-16,
+    "maximum_branch_hermiticity": 5.485677294651096e-18,
+    "partial_trace_weight": 1.1102230246251565e-16,
+    "external_reference_marginal": 8.326674808198181e-17
+  },
+  "minimum_output_branch_eigenvalue": 0.0,
+  "terminal_branches_checked": 10,
+  "resolving_terminal_branches_checked": 25,
+  "basis": "EA,EB,nC,nT,refC,refT; dimensions (4,4,2,2,2,2)",
+  "api": [
+    "apply_subsystem(rho,S,targets,dims=DIMS)",
+    "trace_electrons(rho)",
+    "optical_attempt(rho,a,b,h_a,h_b,**protocol_kwargs)"
+  ],
+  "branch_fields": [
+    "outcome",
+    "accepted",
+    "state",
+    "elapsed_time",
+    "dead_remaining"
+  ],
+  "claim": "CPTP instrument by composition of validated local CP instruments; explicit arbitrary correlated state/reference checks and exact electron-only reduction, not global Choi enumeration.",
+  "assumptions": [
+    "Effective pulse and detector model reused without empirical defaults.",
+    "Nuclear Hamiltonians act during declared waits; optical excitation/emission jumps are instantaneous nuclear identity.",
+    "All branches retained, including rejection, metastable and leakage weights; no nuclear postselection.",
+    "Accepted detector parity corrected once inside this helper; callers must not repeat the correction.",
+    "Caller handles reset/preparation durations and retry policy; elapsed_time excludes unmodeled external work.",
+    "No tensoring of separately reduced nuclear channels into a correlated electron-nuclear state."
+  ]
+}

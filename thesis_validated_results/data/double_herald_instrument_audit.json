@@ -1,0 +1,681 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-12,
+  "maximum_absolute_errors": {
+    "branch_choi": 2.232659593708791e-16,
+    "corrected_branch_choi": 1.4946834900704541e-16,
+    "completeness": 5.551115123125783e-16,
+    "probability": 5.551115123125783e-16,
+    "odd_population": 5.551115123125783e-16,
+    "corrected_fidelity": 3.3306690738754696e-16,
+    "relabeling": 0.0
+  },
+  "phase_pairs_checked": 16,
+  "branches": 16,
+  "accepted_branches": 4,
+  "rejected_branches": 12,
+  "identically_zero_branches": 9,
+  "plus_plus_total_success_probability": 0.5,
+  "success_for_arbitrary_input": "rho[01,01] + rho[10,10]",
+  "phase_fidelity_after_detector_parity_correction": "(1+cos(phi1-phi2))/2",
+  "analytic_formulae": {
+    "single_click_sign": "s_r=+1 for (c,d)=(1,0); s_r=-1 for (0,1)",
+    "accepted_K": "(s2*exp(i*phi2)*|01><10| + s1*exp(i*phi1)*|10><01|)/2",
+    "correction": "Z_A iff s1 != s2; corrects detector parity, not unknown optical phase drift",
+    "corrected_K_up_to_global_sign": "(exp(i*phi2)*|01><10| + exp(i*phi1)*|10><01|)/2",
+    "stable_phase": "phi1=phi2 gives unit corrected Bell fidelity for |++>",
+    "gaussian_phase_average": "F=(1+exp(-sigma_delta^2/2)*cos(mu_delta))/2 for delta=phi1-phi2 Gaussian",
+    "phase_variance": "sigma_delta^2=var(phi1)+var(phi2)-2*cov(phi1,phi2)"
+  },
+  "assumptions": [
+    "ideal spin-selective, spin-preserving deterministic one-photon emission from bright=1",
+    "dark=0 emits vacuum; identical collected optical modes except stated phase",
+    "unit collection and detection; ideal 50:50 beam splitter and number resolution",
+    "perfect X_A X_B between rounds; fresh vacuum optical modes in round two",
+    "first rejected round aborts immediately; terminal electron reset is outside this instrument",
+    "Gaussian phase formula is an analytical average, not inferred device noise"
+  ],
+  "ideal_outcome_ledger": [
+    {
+      "counts": [
+        [
+          0,
+          0
+        ],
+        null
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.25,
+      "computational_basis_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "accepted": true,
+      "plus_plus_probability": 0.12499999999999994,
+      "computational_basis_probabilities": [
+        0.0,
+        0.2499999999999999,
+        0.2499999999999999,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "accepted": true,
+      "plus_plus_probability": 0.12499999999999994,
+      "computational_basis_probabilities": [
+        0.0,
+        0.2499999999999999,
+        0.2499999999999999,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "accepted": true,
+      "plus_plus_probability": 0.12499999999999994,
+      "computational_basis_probabilities": [
+        0.0,
+        0.2499999999999999,
+        0.2499999999999999,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "accepted": true,
+      "plus_plus_probability": 0.12499999999999994,
+      "computational_basis_probabilities": [
+        0.0,
+        0.2499999999999999,
+        0.2499999999999999,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          2,
+          0
+        ],
+        null
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.12500000000000003,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.5000000000000001
+      ]
+    },
+    {
+      "counts": [
+        [
+          1,
+          1
+        ],
+        null
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.0,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "counts": [
+        [
+          0,
+          2
+        ],
+        null
+      ],
+      "accepted": false,
+      "plus_plus_probability": 0.12500000000000003,
+      "computational_basis_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        0.5000000000000001
+      ]
+    }
+  ],
+  "scope": "Complete ideal two-round instrument; run this file for independent checks.\n\nElectron order is |00>, |01>, |10>, |11>; bright=1 emits one photon without\nchanging the electron. Creation operators transform as a\u2020=(c\u2020+d\u2020)/sqrt(2),\nb\u2020=exp(i*phi)*(c\u2020-d\u2020)/sqrt(2). Perfect number-resolving detectors report (c,d).\nAbort on a first-round total other than one. Otherwise reset optical modes,\napply X_A X_B, emit again, and accept exactly one photon in round two.\nDetector-parity correction is Z_A when the two single-click ports differ.\n\nThis tests a mathematical protocol, not a demonstrated V2 optical cycle.\nThe ideal audit excludes losses, dark counts, imperfect modes, extra emission,\nspin errors and timing. Rejections precede any experiment-wide reset. A separate\nhidden-flip counterexample is an incomplete history, not a calibrated channel.\n",
+  "phase_examples": [
+    {
+      "phi1_rad": 0.0,
+      "phi2_rad": 0.0,
+      "accepted_branches": [
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        },
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        }
+      ]
+    },
+    {
+      "phi1_rad": 0.4,
+      "phi2_rad": 0.4,
+      "accepted_branches": [
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        },
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 1.0
+        }
+      ]
+    },
+    {
+      "phi1_rad": 0.3,
+      "phi2_rad": -1.7,
+      "accepted_branches": [
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999996,
+          "corrected_bell_fidelity": 0.2919265817264289
+        },
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999996,
+          "corrected_bell_fidelity": 0.2919265817264289
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999996,
+          "corrected_bell_fidelity": 0.2919265817264289
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999996,
+          "corrected_bell_fidelity": 0.2919265817264289
+        }
+      ]
+    },
+    {
+      "phi1_rad": 3.141592653589793,
+      "phi2_rad": 0.0,
+      "accepted_branches": [
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 3.749399456654643e-33
+        },
+        {
+          "counts": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 3.749399456654643e-33
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 3.749399456654643e-33
+        },
+        {
+          "counts": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "probability": 0.12499999999999994,
+          "corrected_bell_fidelity": 3.749399456654643e-33
+        }
+      ]
+    }
+  ],
+  "hidden_spin_flip_counterexample": {
+    "status": "PASS",
+    "initial_state": "|11>",
+    "history": "A emits detected round-1 photon; hidden B flip 1->0; XX; B emits round-2 photon",
+    "branch_amplitude_convention": "Unknown hidden-history amplitude alpha is factored out; listed squared norms multiply |alpha|^2",
+    "branches": [
+      {
+        "counts": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "squared_norm_coefficient": 0.2499999999999999,
+        "normalized_corrected_state": "|01>",
+        "normalized_bell_overlap": 0.5
+      },
+      {
+        "counts": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "squared_norm_coefficient": 0.2499999999999999,
+        "normalized_corrected_state": "|01>",
+        "normalized_bell_overlap": 0.5
+      },
+      {
+        "counts": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "squared_norm_coefficient": 0.2499999999999999,
+        "normalized_corrected_state": "|01>",
+        "normalized_bell_overlap": 0.5
+      },
+      {
+        "counts": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "squared_norm_coefficient": 0.2499999999999999,
+        "normalized_corrected_state": "|01>",
+        "normalized_bell_overlap": 0.5
+      }
+    ],
+    "interpretation": "Unobserved spin-changing return can create a two-click product-state history from even input; it is not equivalent to photon loss alone",
+    "limitation": "Hypothetical incomplete Kraus branch, not a complete channel, measured V2 mechanism probability or total herald rate"
+  },
+  "zero_and_invalid_checks": [
+    "even-parity input success is zero",
+    "zero-probability outcomes retained without normalization",
+    "nonfinite phases rejected",
+    "correction of rejected outcome rejected"
+  ],
+  "not_tested": [
+    "loss, non-number-resolving detection and dark counts",
+    "temporal/spectral distinguishability or finite-window dynamics",
+    "complete calibrated spin-flip, readout and reset channels",
+    "physical V2 selection rules or spectator-memory disturbance"
+  ]
+}

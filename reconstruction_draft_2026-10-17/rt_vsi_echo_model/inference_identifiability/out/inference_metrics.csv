@@ -1,0 +1,15 @@
+# DRAFT / SYNTHETIC ONLY -- NOT A LABORATORY ANALYSIS.
+# Toy additive independent Gaussian noise; no experimental data.
+# known_modulation uses the ORACLE A=0.30, f=0.5 (not achievable inference).
+# Main 2 us design aliases the 0.5 MHz modulation (factor == 1 at samples).
+case,predeclared,sigma,n_points,assumption,n_trials,mean_t2_us,bias_us,relative_bias,std_us,relative_std,rmse_us,pct2_5_us,pct97_5_us,frac_outside_10pct,boundary_hit_fraction,decision
+full_range_sigma0.02,True,0.02,101,envelope_only,200,79.9805,-0.0195,-0.00024375,0.5291215342,0.006614019178,0.5281571736,78.9975,80.9025,0,0,reliable
+full_range_sigma0.02,True,0.02,101,known_modulation,200,79.9805,-0.0195,-0.00024375,0.5291215342,0.006614019178,0.5281571736,78.9975,80.9025,0,0,reliable
+full_range_sigma0.10,True,0.1,101,envelope_only,200,79.8905,-0.1095,-0.00136875,2.721616382,0.03402020477,2.717011226,74.8,85.62,0,0,reliable
+full_range_sigma0.10,True,0.1,101,known_modulation,200,79.8905,-0.1095,-0.00136875,2.721616382,0.03402020477,2.717011226,74.8,85.62,0,0,reliable
+weak_observability_sigma0.10,True,0.1,21,envelope_only,200,80.0175,0.0175,0.00021875,9.518178521,0.1189772315,9.494369384,65.6975,99.02,0.395,0,unreliable
+weak_observability_sigma0.10,True,0.1,21,known_modulation,200,80.0175,0.0175,0.00021875,9.518178521,0.1189772315,9.494369384,65.6975,99.02,0.395,0,unreliable
+diag_resolved_full_sigma0.02,False,0.02,2001,envelope_only,200,66.8215,-13.1785,-0.16473125,0.1151261052,0.001439076315,13.17900034,66.6,67,1,0,unreliable
+diag_resolved_full_sigma0.02,False,0.02,2001,known_modulation,200,79.9985,-0.0015,-1.875e-05,0.1430034965,0.001787543706,0.1426534262,79.7,80.3,0,0,reliable
+diag_resolved_full_sigma0.10,False,0.1,2001,envelope_only,200,66.8335,-13.1665,-0.16458125,0.5732984437,0.007166230546,13.17891308,65.7,67.9,1,0,unreliable
+diag_resolved_full_sigma0.10,False,0.1,2001,known_modulation,200,80.0235,0.0235,0.00029375,0.703757146,0.008796964326,0.7023887812,78.7,81.3025,0,0,reliable

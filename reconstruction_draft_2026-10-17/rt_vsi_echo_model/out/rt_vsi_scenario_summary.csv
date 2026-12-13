@@ -1,0 +1,22 @@
+# DRAFT / ILLUSTRATIVE / UNFITTED SCENARIO -- NOT HARDWARE CALIBRATION.
+# No fit, no digitized data, no confidence intervals, no calibrated modulation.
+# Ensemble V_Si anchor (Carter 2015): RT echo T2 < 10 us at low field, ~80 us at 68 mT.
+# Single V2 (Widmann 2015): T1 = 500 us; T2 inconclusive; ~160 us lower bound;
+# ~1 ms is an upper-limit estimate from T1 and is NOT a measured T2.
+# Widmann is NOT used as a V_Si fit point. Do not extrapolate beyond measured fields.
+scenario,field_mT,t2_us,modulation_amplitude,modulation_frequency_mhz,echo_at_1us,echo_at_10us,echo_at_100us,echo_at_200us
+modulation_off,0,8,0,0.5,0.8824969026,0.2865047969,3.726653172e-06,1.388794386e-11
+modulation_off,17,26,0,0.5,0.9622687144,0.6807123983,0.02136173918,0.0004563239006
+modulation_off,34,44,0,0.5,0.9775290463,0.7967034699,0.1030308035,0.01061534646
+modulation_off,51,62,0,0.5,0.9840003441,0.8510449577,0.1993081368,0.03972373339
+modulation_off,68,80,0,0.5,0.9875778005,0.8824969026,0.2865047969,0.08208499862
+modulation_on,0,8,0.3,0.5,0.6177478318,0.2865047969,3.726653172e-06,1.388794386e-11
+modulation_on,17,26,0.3,0.5,0.6735881001,0.6807123983,0.02136173918,0.0004563239006
+modulation_on,34,44,0.3,0.5,0.6842703324,0.7967034699,0.1030308035,0.01061534646
+modulation_on,51,62,0.3,0.5,0.6888002409,0.8510449577,0.1993081368,0.03972373339
+modulation_on,68,80,0.3,0.5,0.6913044603,0.8824969026,0.2865047969,0.08208499862
+modulation_on_damped,0,8,0.3,0.5,0.6203821291,0.2865047969,3.726653172e-06,1.388794386e-11
+modulation_on_damped,17,26,0.3,0.5,0.6764605202,0.6807123983,0.02136173918,0.0004563239006
+modulation_on_damped,34,44,0.3,0.5,0.6871883053,0.7967034699,0.1030308035,0.01061534646
+modulation_on_damped,51,62,0.3,0.5,0.691737531,0.8510449577,0.1993081368,0.03972373339
+modulation_on_damped,68,80,0.3,0.5,0.6942524293,0.8824969026,0.2865047969,0.08208499862

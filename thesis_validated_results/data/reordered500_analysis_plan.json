@@ -1,0 +1,23 @@
+{
+  "status": "predeclared_before_sampling",
+  "shots_per_case": 500,
+  "distances": [
+    3,
+    5
+  ],
+  "bases": [
+    "Z",
+    "X"
+  ],
+  "seed_base": 993000,
+  "circuit_sha256": {
+    "d3_Z": "b97fadf5c61516348bdb932568e34c13e4b769459e64f7cfe49edc8bd469a60a",
+    "d3_X": "b61e486cdd71deda42a46b722cefdc1017e499efd5ebc68e76c02def2e74c62d",
+    "d5_Z": "3db350c23cb66122d178533aaee3a214d8d96cd2e3c5659b23af363feb66484a",
+    "d5_X": "4537de4d281afd2c2726f49ce7cfaabb5cc4dc4d2351245a2e634b7e4dd8f314"
+  },
+  "decoder_sha256": "a8d629f5382ad274ce66045560dd7d3d28181c2803addbf1573007b8e05b9ffa",
+  "analysis": "Eight Bonferroni exact binomial intervals jointly >=95%: known failure and nonoptimal/unknown mass for each of four cases. Failure risk bounds [known LB, min(1,known UB+unknown UB)]. Per-basis d5-minus-d3 difference bounds from simultaneous risks. Claim evidence of improvement in both bases only if both upper bounds are below zero; otherwise inconclusive or adverse as appropriate. No optional extension, discarded unknowns, or pooling with four-shot pilot.",
+  "limits": "Selected inputs and assigned mean noise only. Revision motivated by prior adverse result; this is a fresh within-revision distance comparison, not a confirmatory comparison against historical schedule rates. No optional sample extension or parameter tuning. A shorter duration alone is not suppression. Hardware and universal FT remain unqualified.",
+  "question": "Does the record-remapped schedule show d5-versus-d3 error suppression in both selected bases?"
+}

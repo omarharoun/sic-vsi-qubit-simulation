@@ -1,0 +1,8 @@
+{
+  "fixed_shots": 2000,
+  "outcomes": "Recompute each decoder logical error from saved prediction and evaluator-only labels, retain unresolved cases.",
+  "uncertainty": "Four Bonferroni exact binomial intervals jointly>=95% for two known failure masses and two unresolved masses.",
+  "paired_comparison": "Count improved/worsened predictions on identical trajectories; exact two-sided binomial test only when all outcomes resolved.",
+  "missingness": "Report empirical risk-difference bounds over unknown outcomes, explicitly not confidence intervals.",
+  "scope": "SelectedX/++model experiment, not hardware/FT qualification or a calibrated operating point."
+}

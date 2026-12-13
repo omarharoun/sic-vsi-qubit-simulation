@@ -1,0 +1,9 @@
+{
+  "notebooks/02_two_operation_error_budget.ipynb": "07a4a5a3fc8a4db717d25c60518eda149159fc266803cdc0893a28c5807b8185",
+  "figures/two_operation_error_budget.png": "95ccd95093cd2de7c9f9f0fcdbb140e2f7344d82a240736bd633e8614602651a",
+  "figures/two_operation_error_budget.pdf": "a023d25f5bc40e869b3b3730caf03b9b3998bbc1ac2e2da5ac40ed94a5074d55",
+  "data/two_operation_comparison.json": "a906d879c00e61ccc3f8fa72f21a5893f8a8dbbb30fb1f22dafb8623074a9d6d",
+  "data/two_operation_window_decoder_200.json": "3fdcedadee622499c22706871cb74a8801bda8999315f06a0b99615e0696627b",
+  "data/two_operation_window_decoder_200_timed_nuclear_retry.json": "170270e840423a14f9dc2b5fd5c10d5e9d326ae09fc2e5b6e7cfa7db825b308a",
+  "data/two_operation_window_decoder_200_timed_buffer1_retry.json": "bd0d86a4dcec2789e5b0bc162927e1f47a4a7385ff04d522b827d0185f128681"
+}

@@ -1,0 +1,164 @@
+{
+ "A_records_per_schedule": 16,
+ "A_max_state_difference_between_schedules": 0.0,
+ "A_max_difference_from_ideal_CX_x3": 1.1102230246251565e-16,
+ "A_record_probabilities": [
+  0.0625
+ ],
+ "B_fault_map": {
+  "c pre X": [
+   "XX"
+  ],
+  "c pre Y": [
+   "YX"
+  ],
+  "c pre Z": [
+   "ZI"
+  ],
+  "t pre X": [
+   "IX"
+  ],
+  "t pre Y": [
+   "ZY"
+  ],
+  "t pre Z": [
+   "ZZ"
+  ],
+  "a buffer X": [
+   "IX"
+  ],
+  "a buffer Y": [
+   "ZX"
+  ],
+  "a buffer Z": [
+   "ZI"
+  ],
+  "b buffer X": [
+   "IX"
+  ],
+  "b buffer Y": [
+   "ZX"
+  ],
+  "b buffer Z": [
+   "ZI"
+  ],
+  "a after CX(c,a) X": [
+   "IX"
+  ],
+  "a after CX(c,a) Y": [
+   "IX"
+  ],
+  "a after CX(c,a) Z": [
+   "II"
+  ],
+  "c after CX(c,a) X": [
+   "XI"
+  ],
+  "c after CX(c,a) Y": [
+   "YI"
+  ],
+  "c after CX(c,a) Z": [
+   "ZI"
+  ],
+  "b after M a, before CX(b,t) X": [
+   "IX"
+  ],
+  "b after M a, before CX(b,t) Y": [
+   "ZX"
+  ],
+  "b after M a, before CX(b,t) Z": [
+   "ZI"
+  ],
+  "t after M a, before CX(b,t) X": [
+   "IX"
+  ],
+  "t after M a, before CX(b,t) Y": [
+   "ZY"
+  ],
+  "t after M a, before CX(b,t) Z": [
+   "ZZ"
+  ],
+  "b after CX(b,t), before MX b X": [
+   "II"
+  ],
+  "b after CX(b,t), before MX b Y": [
+   "ZI"
+  ],
+  "b after CX(b,t), before MX b Z": [
+   "ZI"
+  ],
+  "t after CX(b,t), before MX b X": [
+   "IX"
+  ],
+  "t after CX(b,t), before MX b Y": [
+   "IY"
+  ],
+  "t after CX(b,t), before MX b Z": [
+   "IZ"
+  ],
+  "c post X": [
+   "XI"
+  ],
+  "c post Y": [
+   "YI"
+  ],
+  "c post Z": [
+   "ZI"
+  ],
+  "t post X": [
+   "IX"
+  ],
+  "t post Y": [
+   "IY"
+  ],
+  "t post Z": [
+   "IZ"
+  ]
+ },
+ "B_mismatches_vs_prediction": 0,
+ "B2_resolved_basis_ideal_max_dev": 0.0,
+ "B2_b_after_rotation_fault_map": {
+  "X": [
+   "ZI"
+  ],
+  "Y": [
+   "ZI"
+  ],
+  "Z": [
+   "II"
+  ]
+ },
+ "C_toy_exposures": {
+  "W": 1.0,
+  "h": 0.3,
+  "eps": 0.02,
+  "D": 0.1,
+  "delta": 0.01,
+  "T2n": 5.0,
+  "T2e": 1.0,
+  "note": "dimensionless toy values, not hardware"
+ },
+ "C_output_Z_channel": {
+  "barrier (all gates after last herald)": {
+   "II": 0.533998,
+   "ZI": 0.365659,
+   "IZ": 0.042449,
+   "ZZ": 0.057893
+  },
+  "ready-link (consume on herald; same next-layer barrier)": {
+   "II": 0.790106,
+   "ZI": 0.109552,
+   "IZ": 0.066492,
+   "ZZ": 0.03385
+  },
+  "INVALID shortcut (delete buffer, keep barrier data placement)": {
+   "II": 0.805083,
+   "ZI": 0.094574,
+   "IZ": 0.01758,
+   "ZZ": 0.082763
+  }
+ },
+ "C_exact_mixture_vs_composed_max_dev": 9.992007221626409e-16,
+ "C_ready_vs_shortcut_total_variation": 0.06389,
+ "ALL_CHECKS_PASS": true
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "Local-operation timing sensitivities for fixed d-round schedules.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "local_service_s": 0.3730199999999994,
+      "latency_coefficients": {
+        "electron_CX_s": 337,
+        "electron_readout_s": 337,
+        "electron_reset_s": 232,
+        "nuclear_H_s": 259,
+        "feedforward_s": 114
+      },
+      "baseline_contributions_s": {
+        "electron_CX_s": 0.0337,
+        "electron_readout_s": 0.337,
+        "electron_reset_s": 0.00232,
+        "nuclear_H_s": 0,
+        "feedforward_s": 0
+      },
+      "readout_share": 0.9034368130395168
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "local_service_s": 0.3719099999999994,
+      "latency_coefficients": {
+        "electron_CX_s": 336,
+        "electron_readout_s": 336,
+        "electron_reset_s": 231,
+        "nuclear_H_s": 260,
+        "feedforward_s": 115
+      },
+      "baseline_contributions_s": {
+        "electron_CX_s": 0.033600000000000005,
+        "electron_readout_s": 0.336,
+        "electron_reset_s": 0.00231,
+        "nuclear_H_s": 0,
+        "feedforward_s": 0
+      },
+      "readout_share": 0.9034443817052528
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "local_service_s": 1.4285800000000077,
+      "latency_coefficients": {
+        "electron_CX_s": 1289,
+        "electron_readout_s": 1289,
+        "electron_reset_s": 1068,
+        "nuclear_H_s": 1133,
+        "feedforward_s": 238
+      },
+      "baseline_contributions_s": {
+        "electron_CX_s": 0.12890000000000001,
+        "electron_readout_s": 1.289,
+        "electron_reset_s": 0.01068,
+        "nuclear_H_s": 0,
+        "feedforward_s": 0
+      },
+      "readout_share": 0.9022945862324777
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "local_service_s": 1.4274700000000078,
+      "latency_coefficients": {
+        "electron_CX_s": 1288,
+        "electron_readout_s": 1288,
+        "electron_reset_s": 1067,
+        "nuclear_H_s": 1134,
+        "feedforward_s": 240
+      },
+      "baseline_contributions_s": {
+        "electron_CX_s": 0.1288,
+        "electron_readout_s": 1.288,
+        "electron_reset_s": 0.01067,
+        "nuclear_H_s": 0,
+        "feedforward_s": 0
+      },
+      "readout_share": 0.9022956699615354
+    }
+  ],
+  "interpretation": "Coefficients count critical-path exposure, including composite reset/readout/remote services; not raw gate counts. Readout duration, error, charge survival and spectator disturbance must be measured jointly. A timing-only speedup does not preserve assumed fidelity.",
+  "limitations": "Assigned durations and fixed homogeneous schedule; tested perturbations only. Hardware gate instruments, scheduling changes and contention may change this model. Zero H/feedforward are unqualified assumptions. Running stochastic study is unchanged."
+}

@@ -1,0 +1,252 @@
+{
+  "record_type": "Unfilled operating-cell measurement request",
+  "qualification_status": "UNMEASURED; not a simulation input or evidence of feasibility",
+  "purpose": "Qualify one coherent compiled nuclear bus on the actual candidate SiC cell",
+  "provenance": {
+    "wafer_id": null,
+    "die_id": null,
+    "device_id": null,
+    "emitter_id": null,
+    "fabrication_recipe_revision": null,
+    "measurement_timestamp": null,
+    "raw_data_location": null
+  },
+  "operating_conditions": {
+    "temperature_K": null,
+    "magnetic_field_vector_T": null,
+    "bias_V": null,
+    "optical_excitation_sequence": null,
+    "electron_working_pair": null,
+    "electron_reset_protocol": null,
+    "nucleus_A_identity_and_couplings": null,
+    "nucleus_B_identity_and_couplings": null,
+    "Q_preparation": null,
+    "D_R0_R1_Q_spectator_states": null
+  },
+  "timing_convention": "All durations are seconds. Native DDRF excludes external preparation/analysis pi/2 pulses; include those only as the four electron Hadamards. Record physical phase-update time unless frame tracking is demonstrated.",
+  "duration_records": {
+    "nuclear_A_start_pi_over_2": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "DDRF_A_first": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "DDRF_B": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "DDRF_A_second": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "electron_H_1": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "electron_H_2": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "electron_H_3": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "electron_H_4": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "nuclear_A_end_pi_over_2": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "nuclear_B_end_pi_over_2": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "all_inter_operation_gaps": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "physical_phase_updates": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    },
+    "directly_measured_total_bus": {
+      "value_s": null,
+      "uncertainty_s": null,
+      "method": null,
+      "raw_trace_reference": null
+    }
+  },
+  "native_DDRF_details": {
+    "A": {
+      "N": null,
+      "tau_s": null,
+      "MW_pi_durations_s": null,
+      "RF_amplitude_and_axis": null,
+      "phase_updates": null
+    },
+    "B": {
+      "N": null,
+      "tau_s": null,
+      "MW_pi_durations_s": null,
+      "RF_amplitude_and_axis": null,
+      "phase_updates": null
+    }
+  },
+  "readout_instrument_requirements": {
+    "status": "UNMEASURED; scalar published fidelity is insufficient to populate this record",
+    "source_version": null,
+    "protocol_and_thresholds": null,
+    "prepared_state_calibration_and_uncertainty": null,
+    "outcomes": [
+      "reported_0",
+      "reported_1",
+      "rejected",
+      "leakage",
+      "timeout"
+    ],
+    "raw_counts_by_input_state_and_outcome": null,
+    "accepted_probability_by_input_state": null,
+    "conditional_confusion_matrix": null,
+    "outcome_conditioned_post_measurement_state": null,
+    "duration_distribution_by_outcome_including_reset_and_retries": null,
+    "spectator_backaction_during_readout": null,
+    "repeated_readout_correlations": null,
+    "model_rule": "Use unnormalized outcome maps and explicit branch timing. A rejection before data coupling and a missing result after data coupling have different consequences. Do not model a post-coupling rejection as an operation that never occurred.",
+    "retry_rule": "A geometric retry model requires evidence that reset restores the same starting instrument without additional data damage or temporal correlations. Otherwise retain outcome history and accumulated backaction.",
+    "version_warning": "Lai PRL 132 180803 reports 94.95% at 1 ms and dual-step 99.03% at 0.28 ms. arXiv 2401.04470v1 reports different metrics; its 89.8% acceptance must not be attached to the published operating point without verification.",
+    "architecture_priority": {
+      "evidence": "outputs/local_timing_sensitivity.json",
+      "assigned_base_readout_fraction": 0.8783239323126512,
+      "assigned_followup_readout_fraction": 0.8552049542907698,
+      "interpretation": "Readout dominates the assigned local critical-path budget. Fractions are model sensitivities, not measured bottlenecks or physical operation counts."
+    },
+    "duration_error_sweep": {
+      "status": "PROPOSED; no measurements supplied",
+      "vary": [
+        "Optical integration duration",
+        "Report threshold and rejection policy",
+        "Reset/retry policy",
+        "Basis-rotation-to-optical-readout delay",
+        "Number and timing of neighboring optical attempts"
+      ],
+      "retain_per_setting": [
+        "Allocated and attempted trial denominators",
+        "Prepared-state label with calibration uncertainty",
+        "All photon arrival times or counts and controller timestamps",
+        "Reported bit, reject/timeout/leakage/charge-loss outcome",
+        "Postmeasurement data and spectator diagnostics",
+        "Reset count and full elapsed duration",
+        "Wafer/device/session identifiers and trial order"
+      ],
+      "analysis": "Estimate outcome-resolved instruments and duration distributions jointly; randomize/interleave settings to separate duration tradeoffs from drift. Hold out sessions/devices for predictive checks. Do not substitute best-duration and best-fidelity results from different settings."
+    },
+    "compiler_parameter_mapping": {
+      "electron_readout_s": "Optical/report-service interval used by current compiler, not automatically the published full nuclear readout duration. Explicit start/end timestamps required.",
+      "electron_reset_s": "Separately charged reset service. If a measured full instrument includes reset, replace the composite duration rather than adding reset twice.",
+      "electron_CX_s": "Coherent mapping gate service; measured full nuclear instruments may already include it.",
+      "nuclear_H_s": "Currently zero by assumption; measure complete basis rotations and spectators.",
+      "feedforward_s": "Currently zero by assumption; measure decision-to-action latency distribution and concurrency.",
+      "replacement_rule": "A complete calibrated reset/readout instrument replaces the corresponding component-channel composition. Do not retain both calibrated total errors and the component errors that generated them."
+    }
+  },
+  "required_records": [
+    "Actual timestamped sequence, including resets, gaps, optical pulses and branch-dependent delays; identify what is outside the bus.",
+    "Independent electron reset, leakage and sign-branch characterization; pure-pair or demonstrated gauge-compatible logical instrument.",
+    "Phase-sensitive gate data for superpositions and entangled inputs, with raw counts and SPAM calibration; population transfer alone insufficient.",
+    "Joint spectator coherence/correlations during the same optical/reset/control sequence, not a separate Hahn T2.",
+    "Unnormalized outcome counts for success, rejection, leakage, reset failure and missing readout, with denominators and timestamps.",
+    "Temporal-drift and repeated-cycle data; a single averaged process must not conceal persistent hidden states.",
+    "Input/measurement settings and compatible-channel uncertainty or explicit gauge-fixing assumptions; report identifiable quantities.",
+    "Native rotations and phase-frame updates validated for the actual A/B nuclei; merged ideal rotations require implemented-axis verification.",
+    "For sequential optical links, preserve signed detection-time differences, absolute link-attempt times, both fusion outcomes, feedforward/frame actions, herald acceptance and spectral-frequency time traces on the same hub/leaves. Estimate conditional phase covariance and mean; do not substitute a single linewidth or average timing."
+  ],
+  "acceptance_rule": "No scalar fidelity cutoff certifies fault tolerance. Propagate the measured compatible operating-channel set, timing, leakage and loss into the complete logical architecture. Approve only against its specified logical performance and resource requirements.",
+  "important_non_equivalences": [
+    "Pulse fidelity is not a two-qubit process fidelity.",
+    "Hahn coherence is not operating coherence.",
+    "Optical proxy selection is not qualified register yield.",
+    "Reported fidelity conditioned on acceptance is not an unconditional instrument.",
+    "Numbers from different emitters or process recipes cannot fill one operating-cell record."
+  ],
+  "measurement_planning_note": "Shot counts, instruments and partner responsibilities remain to be set with the laboratory; user lab-access clarification is pending.",
+  "operating_memory_qualification": {
+    "status": "PROPOSED; UNMEASURED; simulation assumptions must not populate measurement fields",
+    "motivation": {
+      "source": "outputs/explicit_memory_ablation_result_audit.json",
+      "selected_X_CNOT_shots_each": 2000,
+      "model_failures": {
+        "no_memory": 5,
+        "buffer_only": 23,
+        "nuclear_only": 115,
+        "both": 161
+      },
+      "interpretation": "Nuclear exposure is a priority under the assigned model, not a measured dominant device error. Phase-specific studies are pending."
+    },
+    "same_device_requirement": "Use the same identified emitter, nuclear register, photonic structure, operating fields, optical policy and control sequence intended for gates and links. Keep fabrication cohort and all rejected candidates in qualification denominators.",
+    "sequence_families": [
+      {
+        "name": "idle control",
+        "purpose": "Reference evolution with the intended preservation/decoupling pulses and full timing; do not substitute an unrelated Hahn-echo lifetime."
+      },
+      {
+        "name": "link waiting",
+        "purpose": "Replay actual successful and failed optical attempts, resets and herald-conditioned delays. Include neighboring-cell attempts where relevant."
+      },
+      {
+        "name": "local services",
+        "purpose": "Resolve basis rotations, mappings, driven gates, resets, optical integration and decision latency separately; retain their order and conditional branches."
+      },
+      {
+        "name": "complete schedule",
+        "purpose": "Replay preparation, extraction, optional follow-up and readout with natural branch statistics; retain errors and rejected outcomes instead of selecting quiet trajectories."
+      }
+    ],
+    "diagnostics": "Use calibrated complementary nuclear preparations and analysis phases for transverse coherence, plus population, leakage/charge-state and spectator diagnostics. For driven gates, acquire a compatible operation-instrument characterization rather than treating the entire duration as idle dephasing.",
+    "raw_per_trial_fields": [
+      "wafer/die/device/nucleus and recipe identifiers",
+      "randomized setting, trial index, session and wall-clock time",
+      "initial-state and analysis settings with calibration records",
+      "all pulse/attempt/reset/mapping/rotation/readout start and stop times",
+      "herald outcomes including failures, rejected reports and timeouts",
+      "controller decision and physical-action times",
+      "nuclear and spectator outcomes with all allocated/attempted denominators",
+      "neighbor activity, control-channel assignment and drift diagnostics"
+    ],
+    "design": "Randomize or interleave controls and sequence families. Keep repeated trials in chronological order. Include independent sessions and multiple candidate devices; shot counts and laboratory ownership remain unset.",
+    "analysis": "Estimate phase, contrast, population changes, outcome-conditioned maps and temporal/cross-nucleus correlations with uncertainty. Test the exponential independent-dephasing assumption rather than imposing it. Preserve branch-conditioned waiting histories. Validate predictions on held-out sequences/sessions.",
+    "compiler_replacement_rule": "Replace the current nuclear_T2_s=10 assumption and layer-lumped channels with identified operating maps at the appropriate sequence locations. If a calibrated gate/readout map already includes memory exposure, remove that component from separately inserted noise to avoid double counting.",
+    "qualification_gate": "No acceptance number is established here. Propagate the compatible measured channel set and timing uncertainty through the logical architecture, including distance scaling, and assess the specified logical performance/resource target.",
+    "measured_channels": null,
+    "raw_data_reference": null,
+    "laboratory_owner": null,
+    "measurement_budget": null
+  }
+}

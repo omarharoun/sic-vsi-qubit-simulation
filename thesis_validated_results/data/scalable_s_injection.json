@@ -1,0 +1,33 @@
+{
+  "scope": "Encoded S injection with ideal |Y_L>; isolated readout-error correction only.",
+  "rows": [
+    {
+      "distance": 3,
+      "trials": 40,
+      "corrected_failures": 0,
+      "uncorrected_parity_failures": 12,
+      "remote_CX": 9,
+      "ancilla_readouts": 9,
+      "readout_syndromes": 8
+    },
+    {
+      "distance": 5,
+      "trials": 104,
+      "corrected_failures": 0,
+      "uncorrected_parity_failures": 20,
+      "remote_CX": 25,
+      "ancilla_readouts": 25,
+      "readout_syndromes": 22
+    },
+    {
+      "distance": 7,
+      "trials": 200,
+      "corrected_failures": 0,
+      "uncorrected_parity_failures": 28,
+      "remote_CX": 49,
+      "ancilla_readouts": 49,
+      "readout_syndromes": 44
+    }
+  ],
+  "limitations": "Ideal encoded |Y_L> and Choi input. One flipped final ancilla report with otherwise fault-free circuit; NOT internal gate faults, incoming data faults, timing, noisy ancilla preparation or full FT. Classical decoder uses only final ancilla Z-check parities; Choi constraints evaluator-only. Single-error lookup is not a general decoder."
+}

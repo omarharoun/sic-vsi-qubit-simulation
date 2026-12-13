@@ -1,0 +1,149 @@
+{
+  "scope": "Audit fixed500/case timed comparison and simultaneous uncertainty bounds.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "shots": 500,
+      "known_failures": 30,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.03474849179035374,
+        0.09498168059297439
+      ],
+      "unknown_interval": [
+        0.0,
+        0.011470350110827865
+      ],
+      "failure_probability_bounds": [
+        0.03474849179035374,
+        0.10645203070380226
+      ],
+      "solver_seconds": 11.23063310229918
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "shots": 500,
+      "known_failures": 35,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.042497845622103986,
+        0.10698556518341167
+      ],
+      "unknown_interval": [
+        0.0,
+        0.011470350110827865
+      ],
+      "failure_probability_bounds": [
+        0.042497845622103986,
+        0.11845591529423953
+      ],
+      "solver_seconds": 11.79381351894699
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "shots": 500,
+      "known_failures": 32,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.03782380192985744,
+        0.09980682087944066
+      ],
+      "unknown_interval": [
+        0.0,
+        0.011470350110827865
+      ],
+      "failure_probability_bounds": [
+        0.03782380192985744,
+        0.11127717099026853
+      ],
+      "solver_seconds": 295.267552003701
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "shots": 500,
+      "known_failures": 69,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.09886820648340135,
+        0.18503745587367953
+      ],
+      "unknown_interval": [
+        0.0,
+        0.011470350110827865
+      ],
+      "failure_probability_bounds": [
+        0.09886820648340135,
+        0.1965078059845074
+      ],
+      "solver_seconds": 348.48518508588313
+    }
+  ],
+  "comparisons": [
+    {
+      "basis": "Z",
+      "from_distance": 3,
+      "to_distance": 5,
+      "difference_bounds": [
+        -0.06862822877394481,
+        0.0765286791999148
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    },
+    {
+      "basis": "X",
+      "from_distance": 3,
+      "to_distance": 5,
+      "difference_bounds": [
+        -0.019587708810838184,
+        0.15400996036240341
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    }
+  ],
+  "family_coverage": "At least95% across 8 exact binomial intervals under independent trials and a fixed sampling/solver policy.",
+  "limitations": "Selected eigenstate inputs and mean assigned timing. d extraction rounds before and after CNOT. Unknown solver outcomes bounded, not treated as successes. Distance trends do not demonstrate a fault-tolerant architecture or hardware operating point.",
+  "both_basis_distance_improvement_established": false,
+  "unencoded_comparisons": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "bare_error": 0.002030566181057347,
+      "coded_minus_bare_bounds": [
+        0.03271792560929639,
+        0.10442146452274491
+      ]
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "bare_error": 0.09041835479143723,
+      "coded_minus_bare_bounds": [
+        -0.04792050916933324,
+        0.028037560502802303
+      ]
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "bare_error": 0.002030566181057347,
+      "coded_minus_bare_bounds": [
+        0.03579323574880009,
+        0.10924660480921118
+      ]
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "bare_error": 0.2247350034714568,
+      "coded_minus_bare_bounds": [
+        -0.12586679698805547,
+        -0.028227197486949407
+      ]
+    }
+  ],
+  "unencoded_scope": "Selected eigenstate input, assigned mean timing and pure-dephasing storage. Padding placement specified, not a unique hardware comparator; no T1/leakage/calibration. Bare gate at matched total wall time, not equal physical resource count. No encoded-versus-unencoded claim until coded study uncertainty is evaluated. Extra idle before bare CNOT; descriptive comparison under assigned parameters, not hardware computational break-even."
+}

@@ -1,0 +1,274 @@
+{
+ "1_stabilizers_commute": true,
+ "1_rank_stabilizers": 16,
+ "1_rank_endpoint_signature": 20,
+ "1_kernel_dim": 16,
+ "1_kernel_equals_stabilizer_space": true,
+ "2_min_weight_columns": [
+  {
+   "bit": 0,
+   "weight": 2,
+   "type": "Z",
+   "support": [
+    1,
+    2
+   ]
+  },
+  {
+   "bit": 1,
+   "weight": 2,
+   "type": "X",
+   "support": [
+    3,
+    6
+   ]
+  },
+  {
+   "bit": 2,
+   "weight": 1,
+   "type": "Z",
+   "support": [
+    2
+   ]
+  },
+  {
+   "bit": 3,
+   "weight": 2,
+   "type": "X",
+   "support": [
+    5,
+    7
+   ]
+  },
+  {
+   "bit": 4,
+   "weight": 1,
+   "type": "X",
+   "support": [
+    6
+   ]
+  },
+  {
+   "bit": 5,
+   "weight": 2,
+   "type": "Z",
+   "support": [
+    2,
+    4
+   ]
+  },
+  {
+   "bit": 6,
+   "weight": 1,
+   "type": "X",
+   "support": [
+    7
+   ]
+  },
+  {
+   "bit": 7,
+   "weight": 1,
+   "type": "Z",
+   "support": [
+    8
+   ]
+  },
+  {
+   "bit": 8,
+   "weight": 2,
+   "type": "Z",
+   "support": [
+    10,
+    11
+   ]
+  },
+  {
+   "bit": 9,
+   "weight": 2,
+   "type": "X",
+   "support": [
+    12,
+    15
+   ]
+  },
+  {
+   "bit": 10,
+   "weight": 1,
+   "type": "Z",
+   "support": [
+    11
+   ]
+  },
+  {
+   "bit": 11,
+   "weight": 2,
+   "type": "X",
+   "support": [
+    14,
+    16
+   ]
+  },
+  {
+   "bit": 12,
+   "weight": 1,
+   "type": "X",
+   "support": [
+    15
+   ]
+  },
+  {
+   "bit": 13,
+   "weight": 2,
+   "type": "Z",
+   "support": [
+    11,
+    13
+   ]
+  },
+  {
+   "bit": 14,
+   "weight": 1,
+   "type": "X",
+   "support": [
+    16
+   ]
+  },
+  {
+   "bit": 15,
+   "weight": 1,
+   "type": "Z",
+   "support": [
+    17
+   ]
+  },
+  {
+   "bit": 16,
+   "weight": 3,
+   "type": "Z",
+   "support": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "bit": 17,
+   "weight": 6,
+   "type": "X",
+   "support": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+   ]
+  },
+  {
+   "bit": 18,
+   "weight": 6,
+   "type": "Z",
+   "support": [
+    0,
+    1,
+    2,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "bit": 19,
+   "weight": 3,
+   "type": "X",
+   "support": [
+    9,
+    12,
+    15
+   ]
+  }
+ ],
+ "2_right_inverse_ok": true,
+ "2_representative_mod_S_ok": true,
+ "3_L1_equals_baseline_endpoint_choi_rows": true,
+ "3_L2_equals_L0": true,
+ "3_determinism_out_of_20": {
+  "after_0_CNOT": {
+   "baseline_one_CNOT_endpoint_rows_deterministic": 18,
+   "correct_reference_rows_deterministic": 20
+  },
+  "after_1_CNOT": {
+   "baseline_one_CNOT_endpoint_rows_deterministic": 20,
+   "correct_reference_rows_deterministic": 20
+  },
+  "after_2_CNOT": {
+   "baseline_one_CNOT_endpoint_rows_deterministic": 18,
+   "correct_reference_rows_deterministic": 20
+  }
+ },
+ "3_induced_20bit_map_block_diag_B_I4_ok": true,
+ "3_B_is_permutation_like_rows": [
+  2,
+  1,
+  2,
+  1,
+  1,
+  2,
+  1,
+  2,
+  1,
+  2,
+  1,
+  2,
+  2,
+  1,
+  2,
+  1
+ ],
+ "3_stale_reference_mislabels_of_536_errors": 380,
+ "4_two_operation_scenarios": {
+  "S0_no_faults": {
+   "nonzero_code_syndrome": false,
+   "logical_failure_after_ideal_correction": false
+  },
+  "S1_late_residual_plus_new_error": {
+   "late_X_patch0_qubit": 0,
+   "new_X_patch1_qubit": 12,
+   "op1_alone_evaluated": {
+    "nonzero_code_syndrome": true,
+    "logical_failure_after_ideal_correction": false
+   },
+   "carried_two_ops": {
+    "nonzero_code_syndrome": false,
+    "logical_failure_after_ideal_correction": true
+   },
+   "fresh_state_op2_only": {
+    "nonzero_code_syndrome": false,
+    "logical_failure_after_ideal_correction": false
+   }
+  },
+  "S2_last_round_measurement_flip": {
+   "correct_carry": {
+    "nonzero_code_syndrome": false,
+    "logical_failure_after_ideal_correction": false
+   },
+   "residual_weight_correct": 0,
+   "commit_and_fresh_restart": {
+    "nonzero_code_syndrome": true,
+    "logical_failure_after_ideal_correction": false
+   },
+   "residual_weight_wrong": 1
+  },
+  "S3_frame_propagation": {
+   "correct": {
+    "nonzero_code_syndrome": false,
+    "logical_failure_after_ideal_correction": false
+   },
+   "frame_not_propagated": {
+    "nonzero_code_syndrome": true,
+    "logical_failure_after_ideal_correction": false
+   }
+  }
+ },
+ "ALL_CHECKS_PASS": true
+}

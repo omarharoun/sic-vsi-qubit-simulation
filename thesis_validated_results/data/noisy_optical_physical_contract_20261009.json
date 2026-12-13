@@ -1,0 +1,74 @@
+{
+  "title": "Physical contract for a minimal complete conditional noisy optical instrument",
+  "date": "2026-10-09",
+  "verdict": "Four local states can support a complete CPTP effective model of the declared pulse sequence, hidden jumps, metastable recovery, losses and detector records. Completeness of that model is not completeness or calibration of V2 photodynamics.",
+  "baseline_audit": "sic_takeover/outputs/v2_physical_link_audit_20261008.json",
+  "existing_ideal_reference": "sic_takeover/double_herald_instrument.py",
+  "new_research": "No new literature search was needed; source details and physical inconsistencies were checked in the previous audit.",
+  "required_state_contract": {
+    "basis": ["0: selected signed ground dark state ms=-1/2", "1: selected signed ground bright state ms=-3/2", "M: one effective metastable population", "L: leakage or unavailable population outside the working pair"],
+    "optical_label": "Bright excitation is O2/A2 in the conventions documented yesterday. Preserve the signed-state definition rather than relying on the line label alone.",
+    "working_pair_flip": "X exchanges 0 and 1 and acts as the identity on M and L unless another physical control is explicitly modeled. A computational two-level X must not flip or erase metastable population.",
+    "scope_of_M": "One exponential lifetime is a declared effective assumption. V2 has more than one metastable contribution and drive-dependent deshelving; no measured single lifetime is assigned to the entire mechanism.",
+    "scope_of_L": "An absorbing L state is acceptable for a single-attempt model. It cannot stand for a renewable device without an explicit recovery/repump channel and time. Distinct leakage states are merged only because no later modeled operation distinguishes them."
+  },
+  "emission_contract": {
+    "coherent_branch": "Preserve the amplitude coherence between dark/vacuum and bright/collected-photon paths until a physical environment or observed measurement removes it. Do not sample whether a node was bright before mixing the photons.",
+    "illustrative_effective_map": "V0 = |0,vac><0| + sqrt(q_emit) exp(i theta_emit)|1,1ph><1| + sqrt(q_coherent_miss) exp(i theta_miss)|1,vac><1| + |M,vac><M| + |L,vac><L|. Separate hidden-jump maps from bright have amplitudes sqrt(q_j) and explicit target 0,1,M,L; q_emit+q_coherent_miss+sum(q_j)=1. This is an effective construction, not a fitted microscopic pulse model.",
+    "hidden_environment": "A spin-preserving unobserved emission is a different Kraus branch from coherent under-excitation. Hidden photons, ISC phonons, recovery events and other distinguishable environmental histories are summed as density matrices, not coherently added amplitudes.",
+    "failure_of_loss_only_assumption": "A detected photon at A and hidden bright-to-dark return at B can create |10> from input |11>. The inter-round flip produces |01>, permitting a second detected photon and a false accepted history. The same return after the flip has different consequences.",
+    "excitation_errors": "A v1 model may assume perfect instantaneous excitation and say so. Calling it excitation-error-inclusive additionally requires distinct coherent missed-excitation amplitude/phase, off-resonant dark excitation and any extra-photon process claimed. One photon per node per round excludes re-excitation during a finite pulse; do not represent that mechanism by changing collection efficiency.",
+    "no_double_counting": "Separate useful-mode emission, collected-arm transmission and detector efficiency by reference plane. An uncollected-radiative jump is not also an additional collection-loss factor. Total ISC probability is neither automatically Bell infidelity nor automatically harmless loss."
+  },
+  "recovery_and_clock_contract": {
+    "required_order": "Pulse/emission instrument; recovery for the interval before the inter-round flip; X on the ground pair; recovery for the interval after that flip; second pulse/emission instrument. In general R(t_after) X R(t_before) cannot be replaced by R(t_before+t_after) X or X R(t_before+t_after).",
+    "time_origin": "Define when the effective M population is injected. Treating the optical event as instantaneous at the pulse time is valid only as an explicit approximation when the omitted excitation/emission duration is negligible on the relevant recovery scale. Finite detection windows must not leave their elapsed recovery time unaccounted.",
+    "recovery_example": "For survival s=exp(-Gamma*t), use Kstay=P_01+sqrt(s)|M><M|+|L><L| and Jg=sqrt((1-s)b_g)|g><M| for g in {0,1,L}, with nonnegative b_g summing to one. Then sum KdaggerK=I; returns are unobserved incoherent branches. This is a memoryless effective recovery model.",
+    "delayed_population": "M or L persisting into a pulse stays present according to the defined optical map. Do not renormalize it out or count it as a prepared ground-state qubit.",
+    "branch_durations": "Early first-round rejection and full two-round attempts can have different durations. Include detection gates, wait intervals, control, decision latency and terminal recovery/reset. Define whether detector recovery overlaps these intervals rather than adding it twice.",
+    "retry_renewal": "Geometric waiting and R=p_success/E[T] require a renewal policy that restores the declared initial quantum state and detector state, including its preparation/qualification time and failures. Without that policy, retain the terminal state and detector availability for the next attempt. An absorbing leakage state cannot be freely reset to |++>.",
+    "spectator_limit": "Electron-only recovery does not characterize the nuclear memory channel. Report optical instruments and terminal electron availability without claiming nuclear protection or repeat-until-success memory fidelity."
+  },
+  "optics_and_detector_contract": {
+    "mixing": "Reuse the verified balanced beam-splitter convention and enough Fock states to include two photons. Threshold detectors can report one click for two photons at one port; a qubit optical mode would miss this history.",
+    "loss": "Apply arm loss before interference and detector loss after interference when their meanings differ. Trace distinct lost-photon modes rather than treating loss as a coherent rescaling of all successful amplitudes.",
+    "observed_records": "Define number-resolving records and threshold-click records separately. Aggregate hidden true counts incoherently into each observed record; acceptance depends only on observed records and declared qualification checks.",
+    "background": "Independent Poisson background per live detection gate is a permissible classical response model. Include zero, one and multiple background events exactly, or use an exact at-least-two tail when that is sufficient for acceptance. Do not silently truncate and renormalize its probability.",
+    "availability": "Retain each detector's availability across rounds and retries. A dead detector cannot record signal or background. Specify whether an unrecorded hit extends dead time and whether the two detectors recover independently.",
+    "coarse_grained_limit": "A gate-integrated model can stipulate that any click sets recovery at gate end, with a chosen stochastic recovery law. It is then complete under that rule. It is not an exact continuous dead-time detector, whose response depends on signal and background arrival times and possible recovery inside the gate.",
+    "phase": "A constant phi per round denotes the modeled coherent relative emission/path phase. Equal static phase in both rounds cancels for ideal odd histories; differential round phase changes the Bell phase. It does not implement frequency mismatch, timing jitter or random spectral diffusion unless time-dependent wavepacket phases and detector time records are actually included.",
+    "mode_assumption": "Identical temporal, spectral and polarization modes except for specified phases are a legitimate restricted default. Do not claim photon distinguishability has been modeled merely because a phase parameter exists."
+  },
+  "output_contract": {
+    "branch_maps": "Every observed outcome is a completely positive trace-nonincreasing map; all accepted and rejected outcomes together are trace preserving on the full 16-dimensional two-node input, including M and L. No-click and multiple-click branches must remain in this sum.",
+    "hidden_ledger": "Keep hidden jump/return labels for diagnostics and marginalization checks, but never allow the controller to condition on them unless a modeled observable provides that information.",
+    "fidelity": "Report fidelity against an embedded computational Bell target using the entire accepted state's trace as denominator. If a conditional computational-subspace fidelity is also shown, separately report its survival probability and label the additional conditioning.",
+    "zero_success": "Return an explicit undefined/not-applicable conditional fidelity at zero acceptance probability. A normalized zero state or an assigned unit fidelity is invalid.",
+    "provenance": "All branch probabilities, recovery times, detector parameters and phases are hypothetical controls unless tied to matching measurements. No paper's unrelated best-case values become joint defaults."
+  },
+  "must_have_validation": [
+    "Check local emission and recovery Kraus completeness for valid parameters, including zero/one branch probabilities and zero/infinite effective waits; reject nonfinite or out-of-range values.",
+    "Verify the summed full two-round instrument is trace preserving on all 16 basis states and arbitrary coherent inputs, and independently compare summed superoperator/Choi results where practical.",
+    "Recover the existing ideal branch Choi maps, four 1/8 probabilities on |++>, total 1/2 acceptance and detector-parity correction in the ideal number-resolving limit.",
+    "With spin-preserving loss only and equal ideal detectors, verify p_success=eta_A*eta_B/2 on |++> under the same emission convention, unit accepted Bell fidelity, and zero acceptance from both even basis inputs.",
+    "Repeat the loss-only limit with threshold detection; include bunched two-photon round-one records and confirm that the second round rejects their ideal even-parity contribution.",
+    "Enable a single hidden bright-to-dark path and verify nonzero accepted even-parity histories without dropping their weight from total fidelity.",
+    "Compare otherwise identical recovery immediately before versus immediately after the flip; verify different false-herald behavior. Check survival, all return branches and retained M/L population sum correctly.",
+    "Test M/L as initial inputs, residual metastable survival into round two, zero recovery, complete recovery and an absorbing leakage branch.",
+    "Verify no counts with zero emission/background or zero live detection efficiency; verify possible false acceptance from background alone and exact probability normalization for large background.",
+    "Test detector fully recovered versus unrecovered across rounds, independent-port behavior and preservation of availability into the next modeled attempt or explicit renewal.",
+    "Verify common phase cancellation, differential phase dependence and any implemented correction convention. Do not test a timestamp correction if timestamps are absent from the model.",
+    "Verify coarse-graining observed outcomes equals explicit marginalization over true photon counts and hidden jump histories; merging records must not create interference between environmental alternatives.",
+    "Check entangled-reference inputs or an equivalent Choi identity so computational truth tables do not mask coherence loss.",
+    "Check a fully accepting background-driven branch with leakage contributes zero Bell overlap and finite accepted weight rather than disappearing by postselection.",
+    "If rates/waiting times are reported, test the stated renewal policy and duration ledger; otherwise restrict results to one-attempt probabilities, states and elapsed-time distributions."
+  ],
+  "acceptance_statement": "Passing these checks supports a complete, reproducible conditional effective model with its declared pulse, mode and detector approximations. It does not establish a calibrated V2 channel, realistic nuclear-memory performance, a physical link rate, fabrication yield or fault tolerance.",
+  "sources_reused": [
+    {"url": "https://www.nature.com/articles/s41534-024-00861-6", "location": "Table 1, Discussion and Fig. 5", "relevance": "V2 optical/ISC structure, metastable times and excitation-versus-branching tradeoff."},
+    {"url": "https://arxiv.org/pdf/quant-ph/0408040", "location": "Protocol steps i-v, Eqs. 2-3", "relevance": "Double-heralding assumptions and unobserved round-one photons."},
+    {"url": "https://arxiv.org/pdf/0709.3285", "location": "Eqs. 20-21 and Conclusion", "relevance": "Detection-time-dependent phase with known detuning; unknown detuning cannot be corrected by timestamps alone."},
+    {"url": "https://arxiv.org/html/2512.20281v1", "location": "Supplement III Eq. 4", "relevance": "Nuclear evolution depends on the electron state, preventing a free spectator-identity assumption."}
+  ],
+  "skipped": "No code changes, expensive sweeps, new simulations, source-author contact, hardware measurements or original-folder edits."
+}

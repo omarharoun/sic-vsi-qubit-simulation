@@ -1,0 +1,80 @@
+{
+  "scope": "Complete generic instrument with assigned mean timing and optical noise.\n16 simultaneous links; no calibrated operating point or logical-rate claim.\n",
+  "complete": true,
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "duration_s": 0.4851409840159839,
+      "nuclear_memory_intervals": 190,
+      "optical_locations": 1452,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "duration_s": 0.4840309840159839,
+      "nuclear_memory_intervals": 189,
+      "optical_locations": 1452,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "duration_s": 1.009973431753442,
+      "nuclear_memory_intervals": 414,
+      "optical_locations": 4524,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "duration_s": 1.008863431753442,
+      "nuclear_memory_intervals": 413,
+      "optical_locations": 4524,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "duration_s": 1.9846557877307784,
+      "nuclear_memory_intervals": 810,
+      "optical_locations": 9228,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "duration_s": 1.9835457877307785,
+      "nuclear_memory_intervals": 809,
+      "optical_locations": 9228,
+      "ambiguous_single_event_signatures": 0,
+      "silent_logical_effects": [],
+      "record_maps_preserved": true
+    }
+  ],
+  "parameters": {
+    "rate_Hz": 300,
+    "nuclear_T2_s": 10,
+    "electron_CX_s": 0.0001,
+    "electron_readout_s": 0.001,
+    "electron_reset_s": 1e-05,
+    "nuclear_H_s": 0,
+    "feedforward_s": 0,
+    "buffer_T2_s": 1,
+    "primitive_p": 0.0001,
+    "cell_local_optical_p": 0.0001,
+    "max_links": 16
+  },
+  "limitations": "Fixed extraction rounds, ideal Bell resource construction plus assigned Pauli noise. Mean waits, marginal buffer ages and layer-lumped nuclear dephasing; no joint random timing, calibrated driven instruments, leakage, crosstalk or hardware qualification. No finite-noise performance, adaptive live recovery or fault-tolerance claim."
+}

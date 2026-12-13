@@ -1,0 +1,251 @@
+{
+  "scope": "Assigned timing with a cap on simultaneous links; no hardware capacity claim.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "max_simultaneous_links": 1,
+      "peak_links": 1,
+      "link_wait_s": 0.8299999999999979,
+      "local_service_s": 0.3848999999999984,
+      "total_s": 1.2148999999999963,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "Z",
+      "max_simultaneous_links": 4,
+      "peak_links": 4,
+      "link_wait_s": 0.4577777777777774,
+      "local_service_s": 0.1901999999999998,
+      "total_s": 0.6479777777777772,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "Z",
+      "max_simultaneous_links": 16,
+      "peak_links": 16,
+      "link_wait_s": 0.324640984015984,
+      "local_service_s": 0.1605,
+      "total_s": 0.48514098401598404,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "Z",
+      "max_simultaneous_links": null,
+      "peak_links": 16,
+      "link_wait_s": 0.324640984015984,
+      "local_service_s": 0.1605,
+      "total_s": 0.48514098401598404,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "max_simultaneous_links": 1,
+      "peak_links": 1,
+      "link_wait_s": 0.8299999999999979,
+      "local_service_s": 0.3848999999999984,
+      "total_s": 1.2148999999999963,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "max_simultaneous_links": 4,
+      "peak_links": 4,
+      "link_wait_s": 0.4577777777777774,
+      "local_service_s": 0.1890899999999998,
+      "total_s": 0.6468677777777772,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "max_simultaneous_links": 16,
+      "peak_links": 16,
+      "link_wait_s": 0.324640984015984,
+      "local_service_s": 0.15939,
+      "total_s": 0.484030984015984,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "max_simultaneous_links": null,
+      "peak_links": 16,
+      "link_wait_s": 0.324640984015984,
+      "local_service_s": 0.15939,
+      "total_s": 0.484030984015984,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "max_simultaneous_links": 1,
+      "peak_links": 1,
+      "link_wait_s": 2.6433333333333673,
+      "local_service_s": 1.196420000000011,
+      "total_s": 3.839753333333378,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "max_simultaneous_links": 4,
+      "peak_links": 4,
+      "link_wait_s": 1.402222222222219,
+      "local_service_s": 0.5540200000000001,
+      "total_s": 1.9562422222222189,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "max_simultaneous_links": 16,
+      "peak_links": 16,
+      "link_wait_s": 0.618753431753432,
+      "local_service_s": 0.39121999999999957,
+      "total_s": 1.0099734317534317,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "max_simultaneous_links": null,
+      "peak_links": 48,
+      "link_wait_s": 0.512688643297321,
+      "local_service_s": 0.37691999999999964,
+      "total_s": 0.8896086432973207,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "max_simultaneous_links": 1,
+      "peak_links": 1,
+      "link_wait_s": 2.6433333333333673,
+      "local_service_s": 1.196420000000011,
+      "total_s": 3.839753333333378,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "max_simultaneous_links": 4,
+      "peak_links": 4,
+      "link_wait_s": 1.402222222222219,
+      "local_service_s": 0.55291,
+      "total_s": 1.955132222222219,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "max_simultaneous_links": 16,
+      "peak_links": 16,
+      "link_wait_s": 0.618753431753432,
+      "local_service_s": 0.39010999999999957,
+      "total_s": 1.0088634317534315,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "max_simultaneous_links": null,
+      "peak_links": 48,
+      "link_wait_s": 0.512688643297321,
+      "local_service_s": 0.37580999999999964,
+      "total_s": 0.8884986432973206,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "max_simultaneous_links": 1,
+      "peak_links": 1,
+      "link_wait_s": 5.443333333333239,
+      "local_service_s": 2.440100000000104,
+      "total_s": 7.883433333333343,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "max_simultaneous_links": 4,
+      "peak_links": 4,
+      "link_wait_s": 2.848333333333351,
+      "local_service_s": 1.0981000000000116,
+      "total_s": 3.9464333333333625,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "max_simultaneous_links": 16,
+      "peak_links": 16,
+      "link_wait_s": 1.214355787730791,
+      "local_service_s": 0.7703000000000102,
+      "total_s": 1.984655787730801,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "max_simultaneous_links": null,
+      "peak_links": 96,
+      "link_wait_s": 0.6636022467089983,
+      "local_service_s": 0.7043000000000096,
+      "total_s": 1.3679022467090078,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "max_simultaneous_links": 1,
+      "peak_links": 1,
+      "link_wait_s": 5.443333333333239,
+      "local_service_s": 2.440100000000104,
+      "total_s": 7.883433333333343,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "max_simultaneous_links": 4,
+      "peak_links": 4,
+      "link_wait_s": 2.848333333333351,
+      "local_service_s": 1.0969900000000117,
+      "total_s": 3.945323333333363,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "max_simultaneous_links": 16,
+      "peak_links": 16,
+      "link_wait_s": 1.214355787730791,
+      "local_service_s": 0.7691900000000101,
+      "total_s": 1.983545787730801,
+      "untimed_fault_signatures_preserved": true
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "max_simultaneous_links": null,
+      "peak_links": 96,
+      "link_wait_s": 0.6636022467089983,
+      "local_service_s": 0.7031900000000095,
+      "total_s": 1.3667922467090077,
+      "untimed_fault_signatures_preserved": true
+    }
+  ],
+  "assumptions": {
+    "per_active_link_rate_Hz": 300,
+    "link_completion": "Independent exponential; barrier waits use mean maximum.",
+    "optical_capacity": "Cap counts concurrent links, not physical channels, detectors or routing switches."
+  },
+  "limitations": "Greedy schedule, not optimum. No shared bandwidth contention, detector deadtime, switching delay, fabricated routing or memory-calibrated error rates. Fixed extraction-round count; no threshold or distance-suppression claim."
+}

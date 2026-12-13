@@ -1,0 +1,158 @@
+{
+  "scope": "Critical-path service accounting, not noisy performance prediction.",
+  "rows": [
+    {
+      "basis": "Z",
+      "stages": [
+        {
+          "stage": "preparation",
+          "link_wait_s": 0.6000000000000002,
+          "local_s": 0.40973999999999844,
+          "local_by_operation_s": {
+            "R": 0.08658,
+            "H": 0.0,
+            "CX": 0.21659999999999952,
+            "M": 0.05328,
+            "MX": 0.05328,
+            "CZ": 0.0
+          }
+        },
+        {
+          "stage": "CNOT_and_extraction",
+          "link_wait_s": 0.3860965608465608,
+          "local_s": 0.12884000000000007,
+          "local_by_operation_s": {
+            "CX": 0.07555999999999995,
+            "R": 0.02664,
+            "H": 0.0,
+            "M": 0.01332,
+            "MX": 0.01332
+          }
+        },
+        {
+          "stage": "conditional_followup",
+          "link_wait_s": 0.19999999999999976,
+          "local_s": 0.1365800000000001,
+          "local_by_operation_s": {
+            "R": 0.02886,
+            "H": 0.0,
+            "CX": 0.07219999999999994,
+            "M": 0.01776,
+            "MX": 0.01776
+          }
+        },
+        {
+          "stage": "readout",
+          "link_wait_s": 0,
+          "local_s": 0.00111,
+          "local_by_operation_s": {
+            "M": 0.00111
+          }
+        }
+      ],
+      "branches": [
+        {
+          "followup": 0,
+          "link_wait_s": 0.986096560846561,
+          "local_s": 0.5396899999999986,
+          "fixed_schedule_local_fraction": 0.35371264490661114,
+          "fixed_schedule_duration_by_link_rate_s": {
+            "300": 1.5257865608465595,
+            "1000": 0.8355189682539669,
+            "3000": 0.6382996560846547
+          },
+          "infinite_link_rate_fixed_schedule_floor_s": 0.5396899999999986
+        },
+        {
+          "followup": 1,
+          "link_wait_s": 1.1860965608465608,
+          "local_s": 0.6762699999999986,
+          "fixed_schedule_local_fraction": 0.363124002662823,
+          "fixed_schedule_duration_by_link_rate_s": {
+            "300": 1.8623665608465594,
+            "1000": 1.0320989682539667,
+            "3000": 0.7948796560846547
+          },
+          "infinite_link_rate_fixed_schedule_floor_s": 0.6762699999999986
+        }
+      ]
+    },
+    {
+      "basis": "X",
+      "stages": [
+        {
+          "stage": "preparation",
+          "link_wait_s": 0.6000000000000002,
+          "local_s": 0.41084999999999844,
+          "local_by_operation_s": {
+            "R": 0.08769,
+            "H": 0.0,
+            "CX": 0.21659999999999952,
+            "M": 0.05328,
+            "MX": 0.05328
+          }
+        },
+        {
+          "stage": "CNOT_and_extraction",
+          "link_wait_s": 0.3860965608465608,
+          "local_s": 0.12884000000000007,
+          "local_by_operation_s": {
+            "CX": 0.07555999999999995,
+            "R": 0.02664,
+            "H": 0.0,
+            "M": 0.01332,
+            "MX": 0.01332
+          }
+        },
+        {
+          "stage": "conditional_followup",
+          "link_wait_s": 0.19999999999999976,
+          "local_s": 0.1365800000000001,
+          "local_by_operation_s": {
+            "R": 0.02886,
+            "H": 0.0,
+            "CX": 0.07219999999999994,
+            "M": 0.01776,
+            "MX": 0.01776
+          }
+        },
+        {
+          "stage": "readout",
+          "link_wait_s": 0,
+          "local_s": 0.00111,
+          "local_by_operation_s": {
+            "MX": 0.00111
+          }
+        }
+      ],
+      "branches": [
+        {
+          "followup": 0,
+          "link_wait_s": 0.986096560846561,
+          "local_s": 0.5407999999999985,
+          "fixed_schedule_local_fraction": 0.35418247304202577,
+          "fixed_schedule_duration_by_link_rate_s": {
+            "300": 1.5268965608465594,
+            "1000": 0.8366289682539668,
+            "3000": 0.6394096560846546
+          },
+          "infinite_link_rate_fixed_schedule_floor_s": 0.5407999999999985
+        },
+        {
+          "followup": 1,
+          "link_wait_s": 1.1860965608465608,
+          "local_s": 0.6773799999999986,
+          "fixed_schedule_local_fraction": 0.3635033647497404,
+          "fixed_schedule_duration_by_link_rate_s": {
+            "300": 1.8634765608465593,
+            "1000": 1.033208968253967,
+            "3000": 0.7959896560846548
+          },
+          "infinite_link_rate_fixed_schedule_floor_s": 0.6773799999999986
+        }
+      ]
+    }
+  ],
+  "assumptions": "Same serial preparation/followup and parallel gate schedule; service durations unchanged. Link waits scale inversely with assigned rate. No control contention or scheduling optimization.",
+  "limitations": "Fixed branches only. Changing link rate also changes memory errors and adaptive trigger probability; do not infer aggregate throughput or logical error from this table. Local service includes electron resets, mappings and reports, not just readout integration. H/feedforward durations remain zero. No demonstrated operating point."
+}

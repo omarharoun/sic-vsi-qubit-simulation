@@ -1,0 +1,7 @@
+H24 (arXiv:2401.04465v2) Fig. 3a nuclear Rabi digitisation (FIGURE-DERIVED, not a stated value)
+Render: PDF page 3 at scale 2.6, crop y 0-55%. x calibrated from the inward ticks 0/100/200/300 us at px [np.float64(968.5), np.float64(1122.0), np.float64(1275.5), np.float64(1429.0)] (linear fit).
+Markers: 30 orange round blobs (5-18 px). Fit: y_px = c + a*cos(2*pi*t/T + ph).
+Result: T = 108.4 +/- 0.3 us (least-squares fit uncertainty ONLY: not a calibrated systematic timing precision; digitisation and time-axis systematics excluded);
+pi time = 54.2 us; f_Rabi = 9.22 kHz. Nucleus: SiII (29Si, A_zz = 8.660(3) MHz, H24 Table I, p.5),
+driven 'in both states ms = +-1/2 with same Rabi frequency' (H24 p.3), B ~ 0.14 T (H24 p.4).
+Scope: a strong-nucleus RF pi time in the ms = +-1/2 manifold. It is NOT a weak-nucleus rotation duration and NOT a complete CNOT duration; do not use it as a hardware timing assignment.

@@ -1,0 +1,140 @@
+{
+  "scope": "Exact finite-noise distribution for the selected abstract Y factory.",
+  "method": "Exact 16-bin XOR convolution of the Stim detector-error model, with approximate_disjoint_errors=False. Three acceptance bits and one evaluator-only output bit. No Monte Carlo error.",
+  "rows": [
+    {
+      "raw_error": 0,
+      "support_error": 0,
+      "acceptance": 1.0,
+      "conditional_output_error": 0.0,
+      "improves_raw": false
+    },
+    {
+      "raw_error": 0,
+      "support_error": 1e-06,
+      "acceptance": 0.999955201126605,
+      "conditional_output_error": 7.999994222719189e-06,
+      "improves_raw": false
+    },
+    {
+      "raw_error": 0,
+      "support_error": 0.0001,
+      "acceptance": 0.995531247690237,
+      "conditional_output_error": 0.0007999426855545621,
+      "improves_raw": false
+    },
+    {
+      "raw_error": 0,
+      "support_error": 0.001,
+      "acceptance": 0.9563082907129188,
+      "conditional_output_error": 0.007994678713207387,
+      "improves_raw": false
+    },
+    {
+      "raw_error": 0.001,
+      "support_error": 0,
+      "acceptance": 0.993020972014,
+      "conditional_output_error": 7.02104202076178e-09,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.001,
+      "support_error": 1e-06,
+      "acceptance": 0.9929765304578521,
+      "conditional_output_error": 8.018061639447734e-06,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.001,
+      "support_error": 0.0001,
+      "acceptance": 0.9885878626155884,
+      "conditional_output_error": 0.0008010579261535045,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.001,
+      "support_error": 0.001,
+      "acceptance": 0.9496777491976283,
+      "conditional_output_error": 0.008006089046334793,
+      "improves_raw": false
+    },
+    {
+      "raw_error": 0.01,
+      "support_error": 0,
+      "acceptance": 0.9320721399999999,
+      "conditional_output_error": 7.214218504589142e-06,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.01,
+      "support_error": 1e-06,
+      "acceptance": 0.9320308189455765,
+      "conditional_output_error": 1.5334947090941916e-05,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.01,
+      "support_error": 0.0001,
+      "acceptance": 0.9279503051545482,
+      "conditional_output_error": 0.0008192654462556593,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.01,
+      "support_error": 0.001,
+      "acceptance": 0.89177229849762,
+      "conditional_output_error": 0.008126121503676064,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.05,
+      "support_error": 0,
+      "acceptance": 0.6990875,
+      "conditional_output_error": 0.0010194628712428702,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.05,
+      "support_error": 1e-06,
+      "acceptance": 0.6990581074591651,
+      "conditional_output_error": 0.0010283071419568699,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.05,
+      "support_error": 0.0001,
+      "acceptance": 0.6961555516095645,
+      "conditional_output_error": 0.001903984007467548,
+      "improves_raw": true
+    },
+    {
+      "raw_error": 0.05,
+      "support_error": 0.001,
+      "acceptance": 0.6704213695367462,
+      "conditional_output_error": 0.009873306465272165,
+      "improves_raw": true
+    }
+  ],
+  "break_even": [
+    {
+      "raw_error": 0.001,
+      "support_error_break_even": 0.0001248371918336488
+    },
+    {
+      "raw_error": 0.01,
+      "support_error_break_even": 0.0012308511984883805
+    },
+    {
+      "raw_error": 0.05,
+      "support_error_break_even": 0.005505072079540697
+    }
+  ],
+  "limitations": "Exact for the selected independent Pauli/report model at the abstract factory-gate level. Uniform supporting q is not calibrated SiC physical error, not our measured or simulated complete-operation failure probability. Excludes correlated resources, storage, leakage and physical gate implementation. Break-even is purification gain only, NOT a fault-tolerance threshold.",
+  "independent_check": {
+    "shots": 200000,
+    "seed": 987123,
+    "raw_error": 0.01,
+    "support_error": 0.001,
+    "all_16_joint_bins_within_six_sigma_plus_five_count_tolerance": true
+  }
+}

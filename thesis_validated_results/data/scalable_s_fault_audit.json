@@ -1,0 +1,444 @@
+{
+  "scope": "Selected internal single-fault recovery for S injection with ideal Y_L input.",
+  "rows": [
+    {
+      "distance": 3,
+      "extraction_rounds": 1,
+      "conflicts": [
+        {
+          "runtime": [
+            8
+          ],
+          "incoming_signatures": [
+            4
+          ],
+          "all_signatures": [
+            0,
+            4,
+            5,
+            770,
+            775
+          ]
+        },
+        {
+          "runtime": [
+            14
+          ],
+          "incoming_signatures": [
+            288
+          ],
+          "all_signatures": [
+            0,
+            16,
+            18,
+            36,
+            288,
+            304,
+            306
+          ]
+        },
+        {
+          "runtime": [
+            18
+          ],
+          "incoming_signatures": [
+            128
+          ],
+          "all_signatures": [
+            0,
+            64,
+            128,
+            160,
+            192,
+            224
+          ]
+        }
+      ],
+      "incoming_counterexamples": [
+        {
+          "qubit": 2,
+          "patch": "data",
+          "pauli": "Z",
+          "endpoint_bits": [
+            2
+          ]
+        },
+        {
+          "qubit": 5,
+          "patch": "data",
+          "pauli": "Z",
+          "endpoint_bits": [
+            2
+          ]
+        },
+        {
+          "qubit": 11,
+          "patch": "ancilla",
+          "pauli": "Z",
+          "endpoint_bits": [
+            2
+          ]
+        },
+        {
+          "qubit": 14,
+          "patch": "ancilla",
+          "pauli": "Z",
+          "endpoint_bits": [
+            2
+          ]
+        }
+      ],
+      "incoming_groups": 39,
+      "incoming_trajectories": 0,
+      "runtime_groups": 94,
+      "failed_groups": 3,
+      "examples": [
+        [
+          8
+        ],
+        [
+          14
+        ],
+        [
+          18
+        ]
+      ],
+      "runtime_detectors": 20,
+      "remote_CX": 49,
+      "noise_locations": {
+        "post_R_Pauli": 139,
+        "post_H_Pauli": 97,
+        "two_qubit_Pauli": 188,
+        "readout_report_flip": 139,
+        "correction_target_Pauli": 123
+      }
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 1,
+      "conflicts": [
+        {
+          "runtime": [
+            22
+          ],
+          "incoming_signatures": [
+            32
+          ],
+          "all_signatures": [
+            0,
+            32,
+            34,
+            50331664,
+            50331698
+          ]
+        },
+        {
+          "runtime": [
+            28
+          ],
+          "incoming_signatures": [
+            16777472
+          ],
+          "all_signatures": [
+            0,
+            132,
+            264,
+            16777472,
+            16777604
+          ]
+        },
+        {
+          "runtime": [
+            42
+          ],
+          "incoming_signatures": [
+            32768
+          ],
+          "all_signatures": [
+            0,
+            18432,
+            32768,
+            33792,
+            52224
+          ]
+        },
+        {
+          "runtime": [
+            48
+          ],
+          "incoming_signatures": [
+            17039360
+          ],
+          "all_signatures": [
+            0,
+            131072,
+            135168,
+            270336,
+            17039360,
+            17170432,
+            17174528
+          ]
+        },
+        {
+          "runtime": [
+            58
+          ],
+          "incoming_signatures": [
+            8388608
+          ],
+          "all_signatures": [
+            0,
+            2097152,
+            8388608,
+            9437184,
+            10485760,
+            11534336
+          ]
+        }
+      ],
+      "incoming_counterexamples": [
+        {
+          "qubit": 4,
+          "patch": "data",
+          "pauli": "Z",
+          "endpoint_bits": [
+            5
+          ]
+        },
+        {
+          "qubit": 9,
+          "patch": "data",
+          "pauli": "Z",
+          "endpoint_bits": [
+            5
+          ]
+        },
+        {
+          "qubit": 29,
+          "patch": "ancilla",
+          "pauli": "Z",
+          "endpoint_bits": [
+            5
+          ]
+        },
+        {
+          "qubit": 34,
+          "patch": "ancilla",
+          "pauli": "Z",
+          "endpoint_bits": [
+            5
+          ]
+        }
+      ],
+      "incoming_groups": 113,
+      "incoming_trajectories": 0,
+      "runtime_groups": 330,
+      "failed_groups": 5,
+      "examples": [
+        [
+          22
+        ],
+        [
+          28
+        ],
+        [
+          42
+        ],
+        [
+          48
+        ],
+        [
+          58
+        ]
+      ],
+      "runtime_detectors": 60,
+      "remote_CX": 153,
+      "noise_locations": {
+        "post_R_Pauli": 427,
+        "post_H_Pauli": 305,
+        "two_qubit_Pauli": 580,
+        "readout_report_flip": 427,
+        "correction_target_Pauli": 379
+      }
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 1,
+      "conflicts": [
+        {
+          "runtime": [
+            40
+          ],
+          "incoming_signatures": [
+            256
+          ],
+          "all_signatures": [
+            0,
+            256,
+            260,
+            844424930132096,
+            844424930132356
+          ]
+        },
+        {
+          "runtime": [
+            46
+          ],
+          "incoming_signatures": [
+            281474976712704
+          ],
+          "all_signatures": [
+            0,
+            1032,
+            2064,
+            281474976712704,
+            281474976713736
+          ]
+        },
+        {
+          "runtime": [
+            68
+          ],
+          "incoming_signatures": [
+            4194304
+          ],
+          "all_signatures": [
+            0,
+            2162688,
+            4194304,
+            4227072,
+            6389760
+          ]
+        },
+        {
+          "runtime": [
+            74
+          ],
+          "incoming_signatures": [
+            281475010265088
+          ],
+          "all_signatures": [
+            0,
+            16908288,
+            33816576,
+            281475010265088,
+            281475027173376
+          ]
+        },
+        {
+          "runtime": [
+            96
+          ],
+          "incoming_signatures": [
+            68719476736
+          ],
+          "all_signatures": [
+            0,
+            35433480192,
+            68719476736,
+            69256347648,
+            104689827840
+          ]
+        },
+        {
+          "runtime": [
+            102
+          ],
+          "incoming_signatures": [
+            282024732524544
+          ],
+          "all_signatures": [
+            0,
+            274877906944,
+            277025390592,
+            554050781184,
+            282024732524544,
+            282299610431488,
+            282301757915136
+          ]
+        },
+        {
+          "runtime": [
+            118
+          ],
+          "incoming_signatures": [
+            140737488355328
+          ],
+          "all_signatures": [
+            0,
+            17592186044416,
+            140737488355328,
+            149533581377536,
+            158329674399744,
+            167125767421952
+          ]
+        }
+      ],
+      "incoming_counterexamples": [
+        {
+          "qubit": 6,
+          "patch": "data",
+          "pauli": "Z",
+          "endpoint_bits": [
+            8
+          ]
+        },
+        {
+          "qubit": 13,
+          "patch": "data",
+          "pauli": "Z",
+          "endpoint_bits": [
+            8
+          ]
+        },
+        {
+          "qubit": 55,
+          "patch": "ancilla",
+          "pauli": "Z",
+          "endpoint_bits": [
+            8
+          ]
+        },
+        {
+          "qubit": 62,
+          "patch": "ancilla",
+          "pauli": "Z",
+          "endpoint_bits": [
+            8
+          ]
+        }
+      ],
+      "incoming_groups": 227,
+      "incoming_trajectories": 0,
+      "runtime_groups": 710,
+      "failed_groups": 7,
+      "examples": [
+        [
+          40
+        ],
+        [
+          46
+        ],
+        [
+          68
+        ],
+        [
+          74
+        ],
+        [
+          96
+        ]
+      ],
+      "runtime_detectors": 120,
+      "remote_CX": 313,
+      "noise_locations": {
+        "post_R_Pauli": 867,
+        "post_H_Pauli": 625,
+        "two_qubit_Pauli": 1180,
+        "readout_report_flip": 867,
+        "correction_target_Pauli": 771
+      }
+    }
+  ],
+  "limitations": "Ideal encoded Y_L and Choi inputs. One selected physical Pauli/report event; untimed. Group criterion permits at most one residual data Pauli modulo stabilizers, not exact error removal. Incoming single Pauli on either data or Y-ancilla patch with fault-free gate is required to recover exactly and checked by actual trajectories. Internal fault and incoming error budgets are separate. No noisy resource preparation, higher-order faults, timed noise, internal-fault trajectories or full fault-tolerance claim. Evaluator-only output constraints used offline to test existence of a frame; runtime ancilla/readout and flagged-output-extraction detectors are its permitted inputs."
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "Source-specific instrument compatibility audit; not a claim that all SiC electron readout is impossible.",
+  "source": "https://arxiv.org/html/2401.04465v2",
+  "source_evidence": {
+    "protocol": "Repeated nuclear-to-electron conditional mapping and optical electron readout/reset, with CRC conditioning.",
+    "reported_switching_rates_Hz": {
+      "dark": [
+        8,
+        2
+      ],
+      "bright": [
+        100,
+        10
+      ]
+    },
+    "interpretation": "Population switching under this readout; not a spectator coherence T2 or universal electron-readout error.",
+    "readout_fidelity_and_acceptance": [
+      [
+        0.92,
+        1.0
+      ],
+      [
+        0.995,
+        0.1
+      ]
+    ],
+    "timing_note": "250 repetitions with a 15 microsecond optical window imply at least 3.75 ms optical exposure, before mapping/reset/CRC overhead. This is not a complete instrument duration."
+  },
+  "compiler_evidence": {
+    "file": "transversal_remote_expansion.py",
+    "remote_CNOT_sequence": [
+      "Bell electrons a,b",
+      "CX nucleus_c -> electron_a",
+      "M electron_a",
+      "CX electron_b -> nucleus_t",
+      "MX electron_b",
+      "conditional X nucleus_t and Z nucleus_c"
+    ],
+    "requirement": "Stored nuclei c,t retain arbitrary quantum information during electron measurement; each independent cell currently has one nuclear role."
+  },
+  "compatibility_conclusion": "The cited nuclear-memory readout is not a drop-in realization of these electron measurements. Directly measuring the occupied data nucleus would collapse arbitrary data. A dedicated readout nucleus or an independently qualified electron instrument requires new resource, timing and spectator-channel accounting. This does not exclude a more elaborate state-transfer protocol.",
+  "architecture_branches": [
+    {
+      "option": "Direct electron instrument",
+      "evidence_needed": "Report error, latency, acceptance and postmeasurement nuclear channel in the same operating settings."
+    },
+    {
+      "option": "Additional nuclear readout ancilla",
+      "evidence_needed": "Joint two-nucleus yield, electron-state mapping, optical reset disturbance on data nucleus, scheduling conflicts and accumulated ancilla backaction."
+    },
+    {
+      "option": "Alternative encoded cell or transfer protocol",
+      "evidence_needed": "Explicit arbitrary-input instrument and complete physical allocation before assigning measured scalar fidelities."
+    }
+  ],
+  "decision": "Do not insert nuclear readout fidelity as electron report-error parameter. Keep current simulation conditional; qualify one branch before manufacturing extrapolation."
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "Reference-plane and conditioning ledger for a two-photon SiC link; no new rate estimate.",
+  "source_record": "outputs/v2_reflector_fabrication_evidence.json",
+  "photon_probability_per_prepared_attempt": {
+    "expression": "eta_i = p_exc_i * b_ZPL_i * beta_ZPL_i * T_interface_i * T_route_i * T_filter_i * eta_detector_i",
+    "definitions": {
+      "p_exc": "Probability of desired optical excitation in the declared pulsed protocol.",
+      "b_ZPL": "Emission branching into the chosen useful optical transition; include Purcell modification only if independently calibrated.",
+      "beta_ZPL": "Probability that such a photon enters the specified guided mode.",
+      "T_interface": "Transmission from that guided-mode reference plane to routing input.",
+      "T_route": "Route transmission between named input/output planes.",
+      "T_filter": "Transmission within the actual spectral/polarization/time acceptance.",
+      "eta_detector": "Detection probability at the final detector input."
+    },
+    "rule": "Every physical loss appears once. If an empirical aggregate already spans several planes, replace those factors rather than multiply both."
+  },
+  "herald_model": {
+    "conditional": "For a declared ideal two-photon analyzer, conditional true-herald probability can be written c_analyzer*eta_a*eta_b; c_analyzer=1/2 belongs only to the matching ideal protocol.",
+    "unconditional": "Use the joint expectation E[eligible_a_and_b * p_true_herald_given_state] over charge, frequency, route and attempt history. Do not multiply marginal eligibility or mean transmissions without justified independence.",
+    "wall_clock": "Accepted herald count divided by total elapsed operating time, including CRC, repump, failed attempts, switch settling and recovery. For stationary regenerative cycles, R=E[accepted heralds per cycle]/E[cycle duration].",
+    "quality": "True-herald rate, false-herald fraction and conditional spin-state fidelity are separate outputs."
+  },
+  "why_PSB_counts_do_not_identify_link_eta": [
+    "Continuous-wave PLE saturation counts are not pulsed excitation probability.",
+    "PSB branching, mode collection, filter transmission and detector response differ from the selected ZPL channel.",
+    "CRC-selected brightness omits rejected time unless its denominator and overhead are retained.",
+    "Improved counts under one drive setting cannot inherit coherence or spectral stability measured at another."
+  ],
+  "required_data": [
+    "Same-device pulsed useful-transition emission and spectral branching",
+    "Calibrated transmission between named reference planes at the operating wavelength",
+    "Joint two-device charge/frequency eligibility including rejection timestamps",
+    "Concurrent route allocation, actual attempt rate and detector dead time",
+    "Heralded-state validation and false-click characterization under those settings"
+  ],
+  "decision": "The measured PSB count evidence alone cannot determine the assigned300Hz link. Keep that rate explicitly hypothetical until this ledger is populated."
+}

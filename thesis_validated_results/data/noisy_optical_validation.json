@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "tolerance": 2e-11,
+  "checks": {
+    "ideal_complete_physical_channel": {
+      "trace_error": 4.440892098500626e-16,
+      "minimum_branch_choi_eigenvalue": -6.959710021205882e-16,
+      "entangled_reference_trace": 1.0
+    },
+    "ideal_all_branch_choi_max_error": 2.22240534242526e-16,
+    "loss_only": [
+      {
+        "resolving": true,
+        "probability": 0.06999999999999997,
+        "fidelity": 0.9999999999999998
+      },
+      {
+        "resolving": false,
+        "probability": 0.06999999999999997,
+        "fidelity": 0.9999999999999998
+      }
+    ],
+    "independent_background_limits": [
+      {
+        "resolving": true,
+        "dark_only_probability": 0.0003843157756609293,
+        "one_source_blocked_probability": 0.007916904978615143
+      },
+      {
+        "resolving": false,
+        "dark_only_probability": 0.0003881814482486312,
+        "one_source_blocked_probability": 0.008035420675546879
+      }
+    ],
+    "unavailable_state_not_postselected": {
+      "accepted_probability": 0.0003881814482486312,
+      "logical_fraction": 0.0,
+      "bell_fidelity": 0.0
+    },
+    "hidden_spin_change": {
+      "probability": 0.38399999999999973,
+      "fidelity": 0.9166666666666664,
+      "even_input_probability": 0.25599999999999984,
+      "even_input_fidelity": 0.4999999999999999,
+      "formula": "p=(1-f)^2*(1+f)/2; F=(1+f/2)/(1+f); p_from_11=2*(1-f)^2*f"
+    },
+    "shelving_and_recovery": {
+      "wait": 0.3,
+      "recovered_fraction": 0.45118836390597356,
+      "probability": 0.34887605528998206,
+      "fidelity": 0.9586155959227686,
+      "wait_after_flip_probability": 0.3199999999999998,
+      "wait_after_flip_fidelity": 0.9999999999999998,
+      "assumption": "Shelved population returns exclusively to dark; equal waiting before versus after the logical flip"
+    },
+    "detector_dead_time": {
+      "fully_dead_clicked_port_probability": 0.25,
+      "initial_readiness": [
+        {
+          "initial_dead_remaining": [
+            0.25,
+            0.0
+          ],
+          "probability": 0.2499999999999999
+        },
+        {
+          "initial_dead_remaining": [
+            0.75,
+            0.0
+          ],
+          "probability": 0.12499999999999994
+        },
+        {
+          "initial_dead_remaining": [
+            0.75,
+            0.75
+          ],
+          "probability": 0.0
+        }
+      ],
+      "accepted_terminal_metadata": {
+        "elapsed_time": 0.6,
+        "dead_remaining": [
+          0.7000000000000001,
+          0.30000000000000004
+        ]
+      },
+      "aborted_terminal_metadata": {
+        "elapsed_time": 0.1,
+        "dead_remaining": [
+          0.8,
+          0.6
+        ]
+      }
+    },
+    "numpy_scalar_timing": {
+      "probability": 0.2499999999999999,
+      "fidelity": 0.9999999999999998
+    },
+    "fully_distinguishable_photons": {
+      "probability": 0.4999999999999998,
+      "fidelity": 0.4999999999999999
+    },
+    "partial_mode_overlap": {
+      "probability": 0.49999999999999967,
+      "fidelity": 0.6528538382600969
+    },
+    "phase_correlations": {
+      "common_phase_fidelity": 0.9999999999999998,
+      "differential_binary_phase_fidelity": 0.4999999999999999,
+      "independent_same_marginals_fidelity": 0.8405894386191682,
+      "common_and_independent_marginals": "each round: phase 0 or 1.2 radians with probability 1/2"
+    },
+    "unequal_output_detector_efficiency": {
+      "probability": 0.17999999999999994,
+      "fidelity": 0.9999999999999997
+    },
+    "local_emission_and_multichannel_recovery": {
+      "emission_completeness_error": 1.1102230246251565e-16,
+      "recovered_populations": [
+        0.24328767121788336,
+        0.12164383560894171,
+        0.5945205479701945,
+        0.040547945202980565
+      ],
+      "population_order": [
+        "dark",
+        "bright",
+        "metastable",
+        "unavailable"
+      ],
+      "two_source_optical_isometry_error": 2.220446049250313e-16,
+      "two_photon_same_port_probability": 0.5684499999999999
+    },
+    "combined_nonideal_complete_physical_channel": {
+      "trace_error": 4.441402251638826e-16,
+      "minimum_branch_choi_eigenvalue": -1.888249440417978e-15,
+      "entangled_reference_trace": 1.0
+    },
+    "zero_success_and_invalid_input": {
+      "zero_success_fidelity": null,
+      "forbidden_even_input_probability": 0.0,
+      "tiny_nonzero_success_probability": 5e-19,
+      "tiny_nonzero_fidelity": 0.9999999999999998,
+      "invalid_cases_rejected": 8
+    }
+  },
+  "scope": "Independent exact limits and complete-map checks under explicit model assumptions; no measured V2 operating channel or fault-tolerance claim."
+}

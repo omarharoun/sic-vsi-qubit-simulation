@@ -1,0 +1,28 @@
+{
+  "scope": "Seven-to-one Y distillation: ideal supporting gates, explicit noisy resources.",
+  "trajectories": 512,
+  "input_error_patterns": 128,
+  "accepted_weight_counts": {
+    "0": 1,
+    "3": 7,
+    "4": 7,
+    "7": 1
+  },
+  "qubits": 15,
+  "raw_Y_states": 7,
+  "output_qubit": 7,
+  "preparation_gate_names": [
+    "CX",
+    "H"
+  ],
+  "acceptance": "Three X-readout parity checks; no output-state information used.",
+  "limitations": "Abstract logical-level instrument with ideal CSS encoded-Bell preparation, CNOT, readout and Pauli correction. S appears only in raw Y-resource preparation. Each raw resource has optional Z error. No supporting-operation noise, storage, leakage, correlated batch model, SiC physical expansion or factory rate/area qualified.",
+  "supporting_fault_audit": {
+    "model": "Uniform selected depolarizing faults after supporting H/CX/feedforward, report flips on injection/readout; raw Y resources perfect; output MY ideal.",
+    "silent_logical_first_order_coefficient_estimates": [
+      7.99999411109155,
+      7.999999375344724
+    ],
+    "interpretation": "Nonzero accepted logical-error term linear in supporting-operation error. The cubic raw-state formula alone cannot predict factory output fidelity."
+  }
+}

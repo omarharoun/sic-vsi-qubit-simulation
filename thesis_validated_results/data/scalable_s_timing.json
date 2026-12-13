@@ -1,0 +1,195 @@
+{
+  "scope": "S injection timing excluding ideal resource preparation; assigned parameters.",
+  "parameters": {
+    "rate_Hz": 300,
+    "nuclear_T2_s": 10,
+    "electron_CX_s": 0.0001,
+    "electron_readout_s": 0.001,
+    "electron_reset_s": 1e-05,
+    "nuclear_H_s": 0,
+    "feedforward_s": 0
+  },
+  "rows": [
+    {
+      "distance": 3,
+      "extraction_rounds": 1,
+      "max_links": 1,
+      "remote_CX": 49,
+      "wait_s": 0.16333333333333316,
+      "service_s": 0.07387999999999996,
+      "total_s": 0.2372133333333331,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 3,
+      "extraction_rounds": 1,
+      "max_links": 4,
+      "remote_CX": 49,
+      "wait_s": 0.09888888888888885,
+      "service_s": 0.039779999999999996,
+      "total_s": 0.13866888888888884,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 3,
+      "extraction_rounds": 1,
+      "max_links": 16,
+      "remote_CX": 49,
+      "wait_s": 0.0870449735449735,
+      "service_s": 0.037579999999999995,
+      "total_s": 0.12462497354497348,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 3,
+      "extraction_rounds": 2,
+      "max_links": 1,
+      "remote_CX": 89,
+      "wait_s": 0.29666666666666663,
+      "service_s": 0.13675,
+      "total_s": 0.4334166666666667,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 3,
+      "extraction_rounds": 2,
+      "max_links": 4,
+      "remote_CX": 89,
+      "wait_s": 0.18055555555555552,
+      "service_s": 0.07514999999999998,
+      "total_s": 0.2557055555555555,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 3,
+      "extraction_rounds": 2,
+      "max_links": 16,
+      "remote_CX": 89,
+      "wait_s": 0.16466005291005284,
+      "service_s": 0.07294999999999997,
+      "total_s": 0.23761005291005283,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 1,
+      "max_links": 1,
+      "remote_CX": 153,
+      "wait_s": 0.5100000000000011,
+      "service_s": 0.22379999999999944,
+      "total_s": 0.7338000000000006,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 1,
+      "max_links": 4,
+      "remote_CX": 153,
+      "wait_s": 0.2761111111111112,
+      "service_s": 0.10170000000000001,
+      "total_s": 0.3778111111111112,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 1,
+      "max_links": 16,
+      "remote_CX": 153,
+      "wait_s": 0.16115773578273582,
+      "service_s": 0.07529999999999999,
+      "total_s": 0.23645773578273582,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 2,
+      "max_links": 1,
+      "remote_CX": 281,
+      "wait_s": 0.9366666666666634,
+      "service_s": 0.41898999999999814,
+      "total_s": 1.3556566666666616,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 2,
+      "max_links": 4,
+      "remote_CX": 281,
+      "wait_s": 0.5072222222222216,
+      "service_s": 0.19458999999999982,
+      "total_s": 0.7018122222222214,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 2,
+      "max_links": 16,
+      "remote_CX": 281,
+      "wait_s": 0.30161648074148073,
+      "service_s": 0.14729000000000006,
+      "total_s": 0.44890648074148076,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 1,
+      "max_links": 1,
+      "remote_CX": 313,
+      "wait_s": 1.0433333333333303,
+      "service_s": 0.4530799999999979,
+      "total_s": 1.4964133333333283,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 1,
+      "max_links": 4,
+      "remote_CX": 313,
+      "wait_s": 0.5508333333333323,
+      "service_s": 0.19787999999999978,
+      "total_s": 0.748713333333332,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 1,
+      "max_links": 16,
+      "remote_CX": 313,
+      "wait_s": 0.23824916287416284,
+      "service_s": 0.13407999999999998,
+      "total_s": 0.37232916287416284,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 2,
+      "max_links": 1,
+      "remote_CX": 577,
+      "wait_s": 1.9233333333333507,
+      "service_s": 0.8511499999999999,
+      "total_s": 2.7744833333333503,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 2,
+      "max_links": 4,
+      "remote_CX": 577,
+      "wait_s": 1.0149999999999972,
+      "service_s": 0.3803499999999991,
+      "total_s": 1.3953499999999963,
+      "untimed_dem_preserved": true
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 2,
+      "max_links": 16,
+      "remote_CX": 577,
+      "wait_s": 0.43935770248270256,
+      "service_s": 0.2626499999999998,
+      "total_s": 0.7020077024827023,
+      "untimed_dem_preserved": true
+    }
+  ],
+  "limitations": "One round rejected by recovery contract, retained only as comparison. Ideal encoded Y ancilla and input preparation excluded. Independent 300Hz active links; mean-maximum barriers and greedy schedule; no shared resource contention. Nuclear H/feedforward assigned zero. No physical timing validation or timed error suppression."
+}

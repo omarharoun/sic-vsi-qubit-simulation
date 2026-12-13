@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-14",
+  "goal": "Establish the smallest justified history-aware composition guarantee for the completed bounded effective SiC gate model and document the boundary to calibrated logical performance.",
+  "evidence_classes": {
+    "analytic": "Statements proved from explicit effective-model assumptions, not measurements.",
+    "numerical": "Floating-point implementation checks with stated tolerances; sampled cases are not uniform proofs.",
+    "hypothetical": "Declared control, reset, timing and channel choices used only for mathematical examples.",
+    "measured": "No new measured inputs available."
+  },
+  "milestones": [
+    {
+      "priority": 1,
+      "name": "Uniform incoming detector history audit",
+      "deliverable": "Exact readiness-partition argument plus a small reproducible finite-case calculation and an independently derived conservative analytic channel-distance bound.",
+      "acceptance_tests": [
+        "Derive every possible acquisition time for at most two attempts.",
+        "Account for equality boundaries, unbounded residual tail and continuous outgoing clocks.",
+        "Retain every success/reject/reset/unavailable history without normalizing success.",
+        "Check ideal analytic limits and boundary/negative controls.",
+        "Distinguish exact-real structural proof from floating-point evidence and avoid presenting an uncertified numerical grid maximum as a rigorous uniform constant."
+      ],
+      "dependencies": [
+        "Reviewed fixed-duration two-attempt instrument",
+        "Abrupt nonparalyzable detector model",
+        "Same detector/reset policy and timing in both compared models"
+      ],
+      "evidence": [
+        "analytic",
+        "numerical",
+        "hypothetical"
+      ],
+      "stop_criteria": "Stop the uniform claim if timing/readiness depends on any omitted continuous state or output-label differences are discarded. Do not expand beyond fixed one/two-attempt controller."
+    },
+    {
+      "priority": 2,
+      "name": "Two-invocation composability check",
+      "deliverable": "Exact two-data-qubit channel composition with carried detector history and supplied intervening preparation channel/duration.",
+      "acceptance_tests": [
+        "Independent normalized-Choi contraction agrees with Kraus/reference calculations on an entangled input.",
+        "Full flagged composition conserves probability and preserves the reference marginal.",
+        "Ideal two-CNOT success branch equals the identity Choi map times its probability.",
+        "A negative control incorrectly resetting detector readiness must change success probability.",
+        "Specify that final-electron discard/reprepare is an explicit ideal interface assumption, not a calibrated reset."
+      ],
+      "dependencies": [
+        "Milestone1 history interface",
+        "Supplied data preparation channel and duration",
+        "Coarse output controller using no discarded local readout bits"
+      ],
+      "evidence": [
+        "analytic",
+        "numerical",
+        "hypothetical"
+      ],
+      "stop_criteria": "Stop if composition requires unretained electron correlations or undocumented preparation; state that richer instrumentation/measurement is required."
+    },
+    {
+      "priority": 3,
+      "name": "Durable composition research package",
+      "deliverable": "New notebook and machine-readable proof/validation records in the original SiC thesis collection, preserving notebook26 and all completed outputs.",
+      "acceptance_tests": [
+        "All embedded checks execute successfully",
+        "Source/record provenance and limits explicit",
+        "Independent scientific/code review complete",
+        "Original copies byte-verified without unrelated overwrites"
+      ],
+      "dependencies": [
+        "Milestones1and2"
+      ],
+      "evidence": [
+        "analytic",
+        "numerical"
+      ],
+      "stop_criteria": "Do not deliver unverified claims; retain useful negative results and mark any incomplete check."
+    },
+    {
+      "priority": 4,
+      "name": "Calibrated logical operation study",
+      "deliverable": "A compatible measured-channel logical schedule, predeclared distance comparison and full time/rejection budget.",
+      "acceptance_tests": [
+        "Same-device joint memory/reset/readout/control data and uncertainties",
+        "Physical preparation/timing and detector-response qualification",
+        "Code-distance error suppression with uncertainty",
+        "Fabrication and joint operating-yield evidence kept separate"
+      ],
+      "dependencies": [
+        "Experimental channel/timing data or justified supplied calibrated instruments",
+        "Controller/resource architecture decisions"
+      ],
+      "evidence": [
+        "measured",
+        "numerical"
+      ],
+      "stop_criteria": "Do not invent calibration or launch another arbitrary logical sweep. Stop this milestone at the experimental dependency and report missing inputs."
+    }
+  ],
+  "constraints": [
+    "No outreach",
+    "No paid external compute",
+    "No hardware jobs",
+    "No credential changes",
+    "No fault-tolerance claim from ideal or assumed-parameter checks"
+  ],
+  "progress": {
+    "checkpoint_date": "2026-10-14",
+    "milestone_1": "Complete: exhaustive finite binary64 readiness partition, 49 representative checks, independent interior regressions and exact rational analytic certificate. Both compared model instruments conserve trace and are positive to numerical tolerance.",
+    "milestone_2": "Complete: full terminal ledger retains subnormalized quantum maps, entangled reference, stage-qualified failures and detector clocks. Independent Kraus/reference checks and no-carryover negative control PASS; overflow guards checked.",
+    "milestone_3": "Final independent reviews and preflight PASS:14 executed Python cells and10 source AST/hash matches;8 final artifacts ready for guarded original delivery. Final byte verification is recorded in history_composition_delivery_20261014.json.",
+    "milestone_4": "Waiting for compatible experimental data; no new arbitrary logical sweep.",
+    "automation": "Confirmed PAUSED through the app at the experimental dependency; existing hourly cadence and original target preserved.",
+    "live_processes": [],
+    "remaining_dependency": "Compatible same-device experimental channels/timing and fabrication qualification data; no further assumed-parameter logical sweep authorized as a substitute."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "Two CNOTs without state reset, for actual first-recovery residual classes.\nSecond boundary fault-free; ideal input and noiseless frame updates.\n",
+  "complete": true,
+  "rows": [
+    {
+      "distance": 3,
+      "first_recovery_residual_classes": 47,
+      "second_gate_restored": 47,
+      "failed": 0,
+      "examples": []
+    },
+    {
+      "distance": 5,
+      "first_recovery_residual_classes": 135,
+      "second_gate_restored": 135,
+      "failed": 0,
+      "examples": []
+    }
+  ],
+  "limitations": "Representative residual classes are equivalent modulo first-output stabilizers. No fresh encoded state between gates. Tests selected single-event first-boundary residuals followed by fault-free second boundary, not faults in both, noisy prep or timed operation. Missing keys are reported rather than silently corrected."
+}

@@ -1,0 +1,2049 @@
+{
+  "scope": "Full two-operation minimum-fault-weight decoding pilot; no timing noise.\nEndpoint constraints are used for predicted frame labels and offline evaluation,\nnever as observations supplied to optimization. Not logical-coset ML.\n",
+  "retry_indices": [
+    8,
+    20,
+    37,
+    49,
+    56,
+    77,
+    113,
+    177
+  ],
+  "variant": "_timed_buffer1",
+  "timing_model": "Mean nuclear waits and independent marginal Bell-buffer phases; assigned rate300Hz,T2n10s,T2e1s",
+  "shots": 200,
+  "known_failures": 25,
+  "unknown": 0,
+  "optimal": 200,
+  "nonzero_residual_syndromes": 37,
+  "known_failure_mass": 0.125,
+  "known_failure_mass_interval": [
+    0.07752824578179955,
+    0.18700311917307053
+  ],
+  "unknown_mass_interval": [
+    0,
+    0.021671849652908394
+  ],
+  "interval_scope": "Two Bonferroni exact binomial intervals jointly at least95%; known failures and unhandled mass separately.",
+  "rows": [
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.26588871600688435,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08812564599793404,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.08045519699226134,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.07866409100824967,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.1344809849979356,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.06917080999119207,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.13781277800444514,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.19758713801275007,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 2.671174826013157,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.09283615800086409,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 524288,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05074129201238975,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 327680,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05383979601901956,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.18529097101418301,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.06535846402402967,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.27593403999344446,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 327712,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.1038580099993851,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65536,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.05640429601771757,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.054725846013752744,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65540,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.0807971789909061,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10701179000898264,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 2.66284373900271,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": true
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.14730153200798668,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.15655820100801066,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 1,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.21998346198233776,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.15882049399078824,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.042869550990872085,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 9216,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.1227943460107781,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.10349393801880069,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 160,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.0769027040223591,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04203598402091302,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06639168597757816,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.058852326998021454,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.13515334800467826,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65572,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.2344729729811661,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.07546436798293144,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.029310657002497464,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.22846678300993517,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65536,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 3.3760806739737745,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 263168,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true,
+      "previous_status": 1,
+      "previous_logical_failure": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.12099444001796655,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04610932199284434,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.033986289985477924,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.2327533210045658,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 160,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.03824613700271584,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 32,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 1.1082571459992323,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.07908672300982289,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.12149215501267463,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04943379701580852,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 327680,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05132472998229787,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 327840,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06883057099184953,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 3.4631830870057456,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": true
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.6157112630025949,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.08111401100177318,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 262144,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.08355603701784275,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.14499143601278774,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.090729924995685,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.0631278769869823,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 2.840723772998899,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08177112499834038,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.09060870899702422,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.07685590602341108,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 327680,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08578325100825168,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.07378645800054073,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05713383198599331,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10900714801391587,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65536,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08089650701731443,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.02111420498113148,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.13176792897866108,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 1028,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.15518970199627802,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.21851358099956997,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.13925420501618646,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.056409568001981825,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 32768,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08310892697772942,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.039479883009335026,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 40960,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.07382488800794818,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.1383196329989005,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65536,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.03291336100664921,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65568,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.05487361899577081,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 524800,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 4.990315221977653,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": true
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.03569857298862189,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06245347298681736,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04351568300626241,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04500142499455251,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.02866928098956123,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.1161069979716558,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.04900841601192951,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.017995245987549424,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.018163956992793828,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 1280,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.11182750901207328,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65541,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.19676296898978762,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.07685512898024172,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 131074,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.07906801300123334,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.0761077239876613,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.06333858199650422,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.042475722002564,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.13077487799455412,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 1.7295536640158389,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.017923581996001303,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.30659164901589975,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.11490867001703009,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.03656995398341678,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.01841994101414457,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.2969729649776127,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.11552324800868519,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65537,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.09731451902189292,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.14183002000208944,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.046349894982995465,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.14640310499817133,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.21923620600136928,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65536,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.44413511600578204,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.0514807409781497,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.09452394099207595,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65540,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.05070913297822699,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 1.1555162069853395,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 1.4083446919976268,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.18892434099689126,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.18877613500808366,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 64,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.11662202098523267,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65665,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.12958740201429464,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65540,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05120325801544823,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 327680,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.025636478007072583,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 128,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.018341513990890235,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.024044701014645398,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05422956999973394,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.049176244996488094,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.03642762001254596,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.03527936100726947,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.23665802399045788,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65568,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08214208600111306,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.051619064004626125,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04296622599940747,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65537,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04393358700326644,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.052665801980765536,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.032316691998858005,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10358611401170492,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65536,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08924180900794454,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.05140025797300041,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04221154798869975,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06319875197368674,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 128,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.2886442379967775,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65568,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.04209230002015829,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.079391401988687,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.09197047998895869,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10848830299801193,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04999279900221154,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.07292276300722733,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.04024239300633781,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10544896498322487,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.19936911299009807,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.16062916698865592,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.13872555500711314,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.24674630799563602,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 263168,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.22353596601169556,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.10306084700278006,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.08276024999213405,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.12371143998461775,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.14085733899264596,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.16475982099655084,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.45351774999289773,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.16343538500950672,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 274592,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.04398774798028171,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.061145150975789875,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.01796746300533414,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06158025600598194,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10311720799654722,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08264182499260642,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 5,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.03277612497913651,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.03317497298121452,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.050617867993423715,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 4,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.05476169000030495,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.040884820016799495,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65568,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08629833700251766,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65537,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.03941866199602373,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06591735102119856,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.050363832997391,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.035417498991591856,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.04068629301036708,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10799577401485294,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 5.236979044013424,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false,
+      "previous_status": 1,
+      "previous_logical_failure": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04546456201933324,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.09068352699978277,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06389217000105418,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.0711462390027009,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.027345478010829538,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04074601497268304,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 32772,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.10173432799638249,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.05026245699264109,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.0534666390158236,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.06176181900082156,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04249549802625552,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.04505425502429716,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 655360,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.16765271700569429,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.0581314800074324,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.06329689000267535,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 8192,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": true
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.026499222993152216,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.03521463100332767,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 65568,
+      "nonzero_code_syndrome": true,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 3,
+      "status": 0,
+      "seconds": 0.08016063997638412,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.02433394599938765,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 2,
+      "status": 0,
+      "seconds": 0.02718396601267159,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 0,
+      "status": 0,
+      "seconds": 0.01815070799784735,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    },
+    {
+      "branch": 1,
+      "status": 0,
+      "seconds": 0.0335953600006178,
+      "feasible": true,
+      "optimal": true,
+      "residual_signature": 0,
+      "nonzero_code_syndrome": false,
+      "logical_failure_after_ideal_correction": false
+    }
+  ],
+  "limitations": "Two-operation deferred software correction, assigned primitive/optical noise only; timing/memory only in named variant, no joint random waits or decoder latency, noisy preparation, leakage, coherent errors or distance scaling. Ideal final correction for evaluation. Minimum fault weight is not exact categorical or logical-coset likelihood. No hardware FT claim."
+}

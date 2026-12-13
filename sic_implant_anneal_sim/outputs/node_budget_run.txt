@@ -1,0 +1,103 @@
+================================================================================
+1. DESIGN CHOICE per scenario (V2 per disk with u>=0.5, overcoupling)
+================================================================================
+   conservative  lambda_good 1.0, eta_out 0.50  (p_usable 0.0002)
+   base          lambda_good 3.0, eta_out 0.65  (p_usable 0.1624)
+   optimistic    lambda_good 3.0, eta_out 0.80  (p_usable 0.9104)
+   base at lambda_good 6 (unvalidated density, ~6x Lukin-like): p_usable 0.260
+
+================================================================================
+2. BASELINE B: waterfall, nodes, links, resources
+================================================================================
+
+   [conservative]  p_usable = 0.0000  (mean V2 in sampled annulus 10.1; 'exactly one coupled emitter' would be 0.124)
+     fabricated disk survives                    0.6946   step 0.695
+     cavity registered to network frequency      0.1010   step 0.145
+     V2 with coupling u >= 0.3                   0.0757   step 0.750
+     charge/photo-stable                         0.0606   step 0.800
+     electron T2 retained                        0.0484   step 0.799
+     indistinguishability proxy >= 0.5           0.0004   step 0.008
+     photon efficiency >= 0.05                   0.0004   step 1.000
+     Stark shift reachable                       0.0000   step 0.000
+     no field-induced degradation                0.0000   step nan
+     other emitters spectrally clear             0.0000   step nan
+     N= 100: not estimable - 0 usable of 20,000 simulated disks (rule-of-three 95% bound: p_usable < 1.5e-04)
+     N=1000: not estimable - 0 usable of 20,000 simulated disks (rule-of-three 95% bound: p_usable < 1.5e-04)
+
+   [base]  p_usable = 0.1635  (mean V2 in sampled annulus 24.8; 'exactly one coupled emitter' would be 0.003)
+     fabricated disk survives                    0.9025   step 0.902
+     cavity registered to network frequency      0.4875   step 0.540
+     V2 with coupling u >= 0.3                   0.4798   step 0.984
+     charge/photo-stable                         0.4728   step 0.985
+     electron T2 retained                        0.4670   step 0.988
+     indistinguishability proxy >= 0.5           0.2001   step 0.429
+     photon efficiency >= 0.05                   0.2001   step 1.000
+     Stark shift reachable                       0.1842   step 0.920
+     no field-induced degradation                0.1802   step 0.978
+     other emitters spectrally clear             0.1635   step 0.907
+     links: rate median 1.2e+03 Hz (10-90% 7.7e+02-1.7e+03); raw fidelity median 0.764 (10-90% 0.740-0.796); 0% of links above the illustrative 0.867 proxy reference
+     [proxy, superseded] ad hoc 10-pair memory estimate 0.081 s; use link_protocol.memory_requirement (waiting-time model) instead
+     N= 100: disks to fabricate (99%) 900  [independent-binomial would say 750]
+     N=1000: disks to fabricate (99%) 7,000  [independent-binomial would say 6,538]
+     test time: N=100 774 h, N=1000 6,022 h (~60 setup-weeks at 100 h/week)
+
+   [optimistic]  p_usable = 0.9089  (mean V2 in sampled annulus 24.3; 'exactly one coupled emitter' would be 0.001)
+     fabricated disk survives                    0.9706   step 0.971
+     cavity registered to network frequency      0.9603   step 0.989
+     V2 with coupling u >= 0.3                   0.9497   step 0.989
+     charge/photo-stable                         0.9474   step 0.998
+     electron T2 retained                        0.9464   step 0.999
+     indistinguishability proxy >= 0.5           0.9089   step 0.960
+     photon efficiency >= 0.05                   0.9089   step 1.000
+     Stark shift reachable                       0.9089   step 1.000
+     no field-induced degradation                0.9089   step 1.000
+     other emitters spectrally clear             0.9089   step 1.000
+     links: rate median 4.6e+04 Hz (10-90% 3.5e+04-5.4e+04); raw fidelity median 0.833 (10-90% 0.797-0.866); 10% of links above the illustrative 0.867 proxy reference
+     [proxy, superseded] ad hoc 10-pair memory estimate 0.0022 s; use link_protocol.memory_requirement (waiting-time model) instead
+     N= 100: disks to fabricate (99%) 200  [independent-binomial would say 119]
+     N=1000: disks to fabricate (99%) 1,200  [independent-binomial would say 1,126]
+     test time: N=100 111 h, N=1000 665 h (~7 setup-weeks at 100 h/week)
+
+================================================================================
+3. FALLBACK F: cavity-free a-plane waveguide nodes (>=0.7 um film)
+================================================================================
+   conservative  p_usable 0.029; sites for 100/1000: 4,300 / 36,400; link rate 0.038 Hz, fidelity 0.705
+   base          p_usable 0.627; sites for 100/1000: 200 / 1,700; link rate 1.6 Hz, fidelity 0.773
+   optimistic    p_usable 0.858; sites for 100/1000: 200 / 1,300; link rate 27 Hz, fidelity 0.803
+
+================================================================================
+4. SENSITIVITY: one parameter group to its conservative / optimistic value (base design)
+================================================================================
+   thin-film spectral diffusion                   p_usable 0.0083 .. 0.3769   (base 0.1654)
+   cavity registration                            p_usable 0.0384 .. 0.3847   (base 0.1654)
+   Stark reach                                    p_usable 0.0415 .. 0.1742   (base 0.1654)
+   device yield                                   p_usable 0.1197 .. 0.1785   (base 0.1654)
+   charge/photo-stability                         p_usable 0.1391 .. 0.1784   (base 0.1654)
+   T2 retention                                   p_usable 0.1369 .. 0.1751   (base 0.1654)
+   extra-emitter handling                         p_usable 0.1475 .. 0.1886   (base 0.1654)
+   backscatter doublet                            p_usable 0.1386 .. 0.1658   (base 0.1654)
+   tuning degradation                             p_usable 0.1388 .. 0.1621   (base 0.1654)
+   inhomogeneous width                            p_usable 0.1455 .. 0.1683   (base 0.1654)
+   dose calibration                               p_usable 0.1736 .. 0.1726   (base 0.1654)
+   intrinsic Q                                    p_usable 0.1654 .. 0.1259   (base 0.1654)
+
+================================================================================
+5. GLOBAL UNCERTAINTY (all parameters drawn between their bounds; base design fixed)
+================================================================================
+   p_usable: median 0.037, 10-90% 0.0036-0.212; 26% of draws below 1%
+   sites for N=100: median 3,328, 10-90% 574 - 34,759
+   sites for N=1000: median 28,758, 10-90% 5,025 - 299,668
+
+================================================================================
+6. ALIGNED-IMPLANT VARIANT: depth, straggle, damage in this same device
+================================================================================
+   verified anchor: 14 keV He -> Rp 95 nm (3C-SiC, simulation quoted in arXiv:2405.02035)
+   mid-film depth 225-310 nm needs He well above 14 keV (Babin used 6 keV for 30-40 nm);
+   energy and straggle require a SRIM run; stopping.py gives 187 nm at 14 keV (~2x too deep)
+   i-line 220 nm opening, lateral straggle 50 nm: sigma_xy 75 nm -> 89% of implanted V2 at u >= 0.5 (metric-B limit 138 nm)
+   i-line 220 nm opening, lateral straggle 70 nm: sigma_xy 89 nm -> 87% of implanted V2 at u >= 0.5 (metric-B limit 138 nm)
+   i-line 220 nm opening, lateral straggle 95 nm: sigma_xy 110 nm -> 83% of implanted V2 at u >= 0.5 (metric-B limit 138 nm)
+   conversion 0.085/ion: 11.8 ions per opening for lambda=1 -> local fluence 3.1e+10 cm^-2 = 0.31x Babin's 1e11 cm^-2
+   conversion 0.270/ion: 3.7 ions per opening for lambda=1 -> local fluence 9.7e+09 cm^-2 = 0.10x Babin's 1e11 cm^-2
+
+figure: /home/omar/Documents/Academic/SiC/sic_implant_anneal_sim/outputs/node_budget.png; text overlaps: 0 []

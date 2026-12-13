@@ -1,0 +1,44 @@
+{
+  "shots_per_case": 500,
+  "cases": [
+    {
+      "distance": 3,
+      "basis": "Z"
+    },
+    {
+      "distance": 3,
+      "basis": "X"
+    },
+    {
+      "distance": 5,
+      "basis": "Z"
+    },
+    {
+      "distance": 5,
+      "basis": "X"
+    },
+    {
+      "distance": 7,
+      "basis": "Z"
+    },
+    {
+      "distance": 7,
+      "basis": "X"
+    }
+  ],
+  "seed_base": 959000,
+  "independent_of_pilot": true,
+  "primary_outcome": "Either terminal logical bit misdecoded; nonoptimal solves unknown, never successes.",
+  "analysis": "For six cases report known-failure and unknown frequencies with twelve Bonferroni-adjusted two-sided exact binomial intervals (family coverage at least95%). True failure bounded below by known-failure lower bound and above by sum of known-failure and unknown upper bounds, capped at1. Show all six cases. Do not infer threshold or FT from a fixed-round selected-input comparison.",
+  "stopping": "Exactly500samples percase; no stopping or extension based on observed outcomes. Resume only after verified terminal process using saved samples and predictions.",
+  "limitations": "Assigned mean timing and marginal buffer phases; fixed extraction rounds, no universal gates, online state-preserving recovery, calibration or hardware qualification.",
+  "decoder_sha256": "a8d629f5382ad274ce66045560dd7d3d28181c2803addbf1573007b8e05b9ffa",
+  "circuit_sha256": {
+    "d3_Z": "ca29406de6629dc5a9c78ff5f986c5cac7b4ce7f53b454824745ab714e45abcb",
+    "d3_X": "cf34c434ab2ae824ff3373efcfe489bf7cf79ee00e9ec4bc33f5412b85479d30",
+    "d5_Z": "11ac549809a53870c1a9c54787b15a83f321960668322cbba6c13618c944bc40",
+    "d5_X": "acedd5910377225b22c3351c7b3f94174b144afb2fcc0e45af7cf92cba40d659",
+    "d7_Z": "809f5325aef1a187320c069a72c592bc9945fa60e031d5f11c60c518515538b6",
+    "d7_X": "695fe5934d3f7f02bbe4006e47d59146156d14429c87da1ae90316f81f757268"
+  }
+}

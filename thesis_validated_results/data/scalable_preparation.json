@@ -1,0 +1,66 @@
+{
+  "scope": "Distance-generic physical logical-basis preparation; not fault tolerant.\nReset, flagged check measurement and report-controlled Pauli correction.\n",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "random_reports": 8,
+      "max_correction_weight": 2,
+      "remote_CX": 80,
+      "electron_reports": 242,
+      "runtime_detectors": 24,
+      "missing_feedforward_detected": true
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "random_reports": 8,
+      "max_correction_weight": 2,
+      "remote_CX": 80,
+      "electron_reports": 242,
+      "runtime_detectors": 24,
+      "missing_feedforward_detected": true
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "random_reports": 24,
+      "max_correction_weight": 4,
+      "remote_CX": 256,
+      "electron_reports": 754,
+      "runtime_detectors": 72,
+      "missing_feedforward_detected": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "random_reports": 24,
+      "max_correction_weight": 4,
+      "remote_CX": 256,
+      "electron_reports": 754,
+      "runtime_detectors": 72,
+      "missing_feedforward_detected": true
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "random_reports": 48,
+      "max_correction_weight": 6,
+      "remote_CX": 528,
+      "electron_reports": 1538,
+      "runtime_detectors": 144,
+      "missing_feedforward_detected": true
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "random_reports": 48,
+      "max_correction_weight": 6,
+      "remote_CX": 528,
+      "electron_reports": 1538,
+      "runtime_detectors": 144,
+      "missing_feedforward_detected": true
+    }
+  ],
+  "limitations": "Ideal Bell resources and primitive instruments. Feedforward supports solve syndrome signs but are not optimized for fault spread. No noisy preparation/recovery criterion or FT claim. MPP endpoint is evaluation only, not runtime."
+}

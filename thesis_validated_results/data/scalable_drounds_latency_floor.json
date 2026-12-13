@@ -1,0 +1,54 @@
+{
+  "scope": "Separate link-wait and local-service costs of the fixed d-round schedules.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "link_coefficient": 224.57726023976028,
+      "local_service_floor_s": 0.3730199999999994,
+      "duration_300Hz_s": 1.121610867465867,
+      "duration_3000Hz_s": 0.44787908674658616
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "link_coefficient": 224.57726023976028,
+      "local_service_floor_s": 0.3719099999999994,
+      "duration_300Hz_s": 1.120500867465867,
+      "duration_3000Hz_s": 0.44676908674658616
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "link_coefficient": 669.9095238095259,
+      "local_service_floor_s": 1.4285800000000077,
+      "duration_300Hz_s": 3.661611746031761,
+      "duration_3000Hz_s": 1.651883174603183
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "link_coefficient": 669.9095238095259,
+      "local_service_floor_s": 1.4274700000000078,
+      "duration_300Hz_s": 3.660501746031761,
+      "duration_3000Hz_s": 1.650773174603183
+    }
+  ],
+  "comparisons": [
+    {
+      "basis": "Z",
+      "target_d3_300Hz_duration_s": 1.121610867465867,
+      "d5_local_floor_s": 1.4285800000000077,
+      "d5_rate_to_match_duration_Hz": null,
+      "interpretation": "No finite link rate suffices with unchanged local timings/schedule."
+    },
+    {
+      "basis": "X",
+      "target_d3_300Hz_duration_s": 1.120500867465867,
+      "d5_local_floor_s": 1.4274700000000078,
+      "d5_rate_to_match_duration_Hz": null,
+      "interpretation": "No finite link rate suffices with unchanged local timings/schedule."
+    }
+  ],
+  "limitations": "Greedy 16-link schedule held fixed; independent exponential-link mean barriers. Local floor belongs to assigned compiler durations, not a physical lower bound or optimum schedule. No reset/readout error tradeoff held valid under speedup, no claim faster links improve logical error enough. Zero nuclear H/feedforward remain optimistic."
+}

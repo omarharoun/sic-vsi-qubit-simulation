@@ -1,0 +1,28 @@
+==============================================================================
+MICRODISK MODE (Lukin 2023 geometry: suspended, c-cut, R from SEM)
+==============================================================================
+  R 12.4 um, t 535 nm, n 2.6: m = 200, lambda = 915.07 nm, slab TM0 n_eff = 2.4654
+  validation (a): root vs Lam asymptotic, rel. diff 3.2e-03
+  validation (b): V_sw = 126.8 (lambda/n)^3 vs Lukin 128 -> -0.9%; F_max(Q=1.3e5) = 77.9 vs 77  [V_tw = 253.7]
+  radial lobe: peak 306 nm inside the edge, FWHM 453 nm, Gaussian-equivalent 1/e^2 half-width 385 nm (assumed before: 250)
+  vertical: cos^2(kappa z), kappa t/2 = 1.517; u_z >= 0.5 for |z| <= 139 nm; >= 0.8 for |z| <= 82 nm
+  FSR 1434 GHz; radiation-limited Q 1.6e+16 (not limiting)
+  metric A (mean radial >= 0.9): sigma <= 92.7 nm   [old Gaussian w=250: 60.54 nm]
+  metric B (90% of singles >= 0.5, ideal depth): sigma <= 138.1 nm, best target -30 nm from peak   [old Gaussian: 89.48 nm]
+
+  sensitivity (one factor at a time):
+  case                   lambda nm   FWHM   w_eq  inset   V_sw  F_max   sigA   sigB
+  base                      915.07    453    385    306  126.8   77.9   92.7  138.1
+  t = 450 nm                916.71    461    391    310  113.7   86.9   94.2  140.4
+  t = 620 nm                918.49    450    383    304  139.9   70.6   92.1  137.2
+  R = 12.25 um              917.12    452    384    304  124.2   79.6   92.5  137.8
+  R = 12.55 um              917.03    456    387    307  128.4   77.0   93.2  138.9
+  n = 2.55                  917.70    461    391    310  121.4   81.4   94.2  140.4
+  n = 2.65                  916.46    448    380    302  131.3   75.2   91.5  136.4
+
+  film volume with coupling above threshold (uniform creation):
+    u >= 0.3: 12.70 um^3
+    u >= 0.5: 7.62 um^3
+    u >= 0.7: 4.03 um^3
+
+figure: /home/omar/Documents/Academic/SiC/sic_implant_anneal_sim/outputs/microdisk_mode.png; text overlaps: 0 []

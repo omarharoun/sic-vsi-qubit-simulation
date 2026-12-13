@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "tolerance": 2e-11,
+  "maximum_errors": {
+    "trace_preservation": 2.2228033417402094e-16,
+    "choi_hermiticity": 3.469446951953614e-16,
+    "semigroup": 7.447602459741819e-16,
+    "zero_duration": 0.0,
+    "zero_coupling_existing_recovery": 1.1102230246251565e-16,
+    "deterministic_level_0_unitary": 1.6653357666852997e-16,
+    "deterministic_level_1_unitary": 1.7772239894833365e-16,
+    "deterministic_level_3_unitary": 1.1102230246251565e-16,
+    "zero_recovery_rate_M_unitary": 5.33167196845001e-16,
+    "external_reference_trace": 0.0,
+    "same_populations_different_phases": 5.551115123125783e-17,
+    "analytic_random_return_coherence": 3.3306690738754696e-16,
+    "static_common_H_echo": 1.270023711670069e-16,
+    "nonrefocused_common_X_Hamiltonian": 2.220446049250313e-16,
+    "reset_completeness": 1.1102230246251565e-16,
+    "reset_retains_unavailable_2": 0.0,
+    "reset_retains_unavailable_3": 0.0,
+    "reset_conditional_nuclear_kick": 5.551115123125783e-17
+  },
+  "minimum_choi_eigenvalue": -1.4298193133959728e-15,
+  "random_return_integration_convergence": [
+    {
+      "bins": 16,
+      "max_absolute_error": 0.00036039303319099566
+    },
+    {
+      "bins": 64,
+      "max_absolute_error": 2.249696287176624e-05
+    },
+    {
+      "bins": 256,
+      "max_absolute_error": 1.405952550883367e-06
+    }
+  ],
+  "synthetic_example": {
+    "not_empirical": true,
+    "Gamma": 1.0,
+    "duration": 1.0,
+    "H_M": "2 Z; H_0=H_1=H_L=0",
+    "populations_equal_with_or_without_H_M": true,
+    "remaining_M_probability": 0.36787944117144233,
+    "no_echo_coherence": [
+      -0.23300241857067494,
+      -0.029838525591635023
+    ],
+    "no_echo_coherence_magnitude": 0.23490522486583107,
+    "midpoint_echo_coherence": [
+      0.6646003061225718,
+      -0.4406331933618751
+    ],
+    "midpoint_echo_coherence_magnitude": 0.7974027702425542,
+    "interpretation": "Population-only observations cannot identify nuclear phase loss; the fixed X echo refocuses the tested static common Z Hamiltonian but not every unknown random switching time. A general static Hamiltonian with an X component need not be refocused."
+  },
+  "api": {
+    "spectator_recovery": "spectator_recovery(node,duration,hamiltonians) -> 64x64 column-major joint superoperator; basis e*2+n",
+    "nuclear_channel": "nuclear_channel(node,duration,hamiltonians,electron_state) -> 4x4 reduced channel for an initially uncorrelated specified electron state only",
+    "reset_kraus": "reset_kraus(unitaries,success_probabilities) -> success/failure lists of 8x8 Kraus operators; two nuclear2x2 unitaries and two accessible-ground probabilities"
+  },
+  "physical_assumptions": [
+    "All four H_e are supplied finite Hermitian matrices in angular-frequency units; no fitted or empirical metastable coupling.",
+    "One exponential metastable recovery rate; electron return jumps are nuclear identity at the jump instant and unobserved.",
+    "Ground/leakage Hamiltonians are static within each interval; no nuclear T1/T2, optical excitation residence or additional jump backaction unless explicitly composed.",
+    "Reset Kraus histories distinguish initial electron level in an unobserved environment; only success/failure is accessible. M/L never reset automatically.",
+    "Reset duration and where its nuclear evolution occurs must be supplied by the caller; instantaneous reset maps do not establish zero physical cost."
+  ],
+  "measurement_bridge": [
+    "Calibrate H_0 and H_1 with electron-state-conditioned nuclear Ramsey and rotation-axis measurements, using multiple input/output bases and matched timing.",
+    "Fit recovery rate and return branching from level/charge-resolved delay series; fluorescence population data alone do not determine H_M.",
+    "Probe nuclear +/-X,+/-Y,+/-Z through controlled shelving/recovery delays, retaining electron return, herald/reject and charge records; fit H_M only if the likelihood is identifiable after SPAM and branching uncertainty.",
+    "Fit reset success probabilities, duration and conditional nuclear process for each accessible electron input, including failed resets and occupied data memories.",
+    "Use general process maps if observed reset/jump disturbance is nonunitary; the two supplied reset unitaries are a restricted conditional model.",
+    "Relative identity offsets between H_e change electron coherence in a joint superposition; do not independently discard them as global phases without calibration."
+  ],
+  "composition_limits": [
+    "Apply the full joint channel when electron and nucleus are correlated; do not multiply standalone nuclear channels into a herald instrument.",
+    "Across attempts retain electron/nuclear correlations, classical detector state, failure records and explicit reset/recovery time.",
+    "No repeated-attempt renewal rate follows unless the reset/qualification policy actually restores the declared initial state.",
+    "This local channel does not by itself supply the electron-pair optical instrument, fault-tolerance evidence or fabrication yield."
+  ],
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2512.20281v1",
+      "location": "Supplement III Eq.4",
+      "use": "Electron-conditioned nuclear Hamiltonian motivates distinct H_e, not a measured H_M."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41534-024-00861-6",
+      "location": "Table1, metastable-state discussion",
+      "use": "Multiple metastable contributions and drive dependence limit a one-lifetime effective model."
+    }
+  ],
+  "reused_evidence": [
+    "outputs/measurement_identifiability.json",
+    "outputs/pulse_approximation_budget.json",
+    "outputs/v2_physical_link_audit_20261008.json",
+    "outputs/noisy_optical_physical_contract_20261009.json"
+  ]
+}

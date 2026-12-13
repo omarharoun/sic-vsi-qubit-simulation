@@ -1,0 +1,66 @@
+{
+  "scope": "Selected internal single-fault recovery for S injection with ideal Y_L input.",
+  "rows": [
+    {
+      "distance": 3,
+      "extraction_rounds": 2,
+      "conflicts": [],
+      "incoming_counterexamples": [],
+      "incoming_groups": 39,
+      "incoming_trajectories": 54,
+      "runtime_groups": 214,
+      "failed_groups": 0,
+      "examples": [],
+      "runtime_detectors": 36,
+      "remote_CX": 89,
+      "noise_locations": {
+        "post_R_Pauli": 251,
+        "post_H_Pauli": 185,
+        "two_qubit_Pauli": 340,
+        "readout_report_flip": 251,
+        "correction_target_Pauli": 219
+      }
+    },
+    {
+      "distance": 5,
+      "extraction_rounds": 2,
+      "conflicts": [],
+      "incoming_counterexamples": [],
+      "incoming_groups": 113,
+      "incoming_trajectories": 150,
+      "runtime_groups": 738,
+      "failed_groups": 0,
+      "examples": [],
+      "runtime_detectors": 108,
+      "remote_CX": 281,
+      "noise_locations": {
+        "post_R_Pauli": 779,
+        "post_H_Pauli": 585,
+        "two_qubit_Pauli": 1060,
+        "readout_report_flip": 779,
+        "correction_target_Pauli": 683
+      }
+    },
+    {
+      "distance": 7,
+      "extraction_rounds": 2,
+      "conflicts": [],
+      "incoming_counterexamples": [],
+      "incoming_groups": 227,
+      "incoming_trajectories": 294,
+      "runtime_groups": 1574,
+      "failed_groups": 0,
+      "examples": [],
+      "runtime_detectors": 216,
+      "remote_CX": 577,
+      "noise_locations": {
+        "post_R_Pauli": 1587,
+        "post_H_Pauli": 1201,
+        "two_qubit_Pauli": 2164,
+        "readout_report_flip": 1587,
+        "correction_target_Pauli": 1395
+      }
+    }
+  ],
+  "limitations": "Ideal encoded Y_L and Choi inputs. One selected physical Pauli/report event; untimed. Group criterion permits at most one residual data Pauli modulo stabilizers, not exact error removal. Incoming single Pauli on either data or Y-ancilla patch with fault-free gate is required to recover exactly and checked by actual trajectories. Internal fault and incoming error budgets are separate. No noisy resource preparation, higher-order faults, timed noise, internal-fault trajectories or full fault-tolerance claim. Evaluator-only output constraints used offline to test existence of a frame; runtime ancilla/readout and flagged-output-extraction detectors are its permitted inputs."
+}

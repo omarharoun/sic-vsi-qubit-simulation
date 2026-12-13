@@ -1,0 +1,22 @@
+{
+  "scope": "Exact placement accounting for separated nuclear-memory channels.",
+  "rows": [
+    {
+      "followup": 0,
+      "nonmemory_atomic_instructions": 14628,
+      "full_memory_instructions": 742,
+      "wait_memory_instructions": 247,
+      "service_memory_instructions": 495,
+      "exact_position_and_probability_reconstruction": true
+    },
+    {
+      "followup": 1,
+      "nonmemory_atomic_instructions": 17016,
+      "full_memory_instructions": 930,
+      "wait_memory_instructions": 307,
+      "service_memory_instructions": 623,
+      "exact_position_and_probability_reconstruction": true
+    }
+  ],
+  "limitation": "Proves circuit channel placement and probability accounting under this model. Does not justify layer-lumped memory as a physical driven-operation instrument."
+}

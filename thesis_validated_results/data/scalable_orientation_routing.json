@@ -1,0 +1,30 @@
+{
+  "rows": [
+    {
+      "distance": 3,
+      "cells": 50,
+      "base_optical_pairs": 73,
+      "orientation_optical_pairs": 81,
+      "added_pairs": 8,
+      "maximum_neighbors": 5
+    },
+    {
+      "distance": 5,
+      "cells": 146,
+      "base_optical_pairs": 233,
+      "orientation_optical_pairs": 257,
+      "added_pairs": 24,
+      "maximum_neighbors": 6
+    },
+    {
+      "distance": 7,
+      "cells": 290,
+      "base_optical_pairs": 481,
+      "orientation_optical_pairs": 529,
+      "added_pairs": 48,
+      "maximum_neighbors": 6
+    }
+  ],
+  "scope": "Optical compatibility graph for flagged extraction, aligned and mixed-orientation CNOTs; one nuclear role per cell.",
+  "limitations": "Graph connectivity only. Not independent physical channels, simultaneous capacity, routing loss, switching delay, manufacturing yield or rate qualification."
+}

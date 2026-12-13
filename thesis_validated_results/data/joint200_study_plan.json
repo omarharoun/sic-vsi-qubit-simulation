@@ -1,0 +1,11 @@
+{
+  "target_accepted_trajectories": 200,
+  "seed": 9302601,
+  "stopping_rule": "Fixed accepted sample size; no outcome-based stopping",
+  "sampling": "Uniform branch proposal with causal trigger rejection; retain joint random link waits and Bell buffer ages.",
+  "comparison": "Paired average versus timing-conditioned minimum-fault-weight decoder on identical operational records.",
+  "solver_policy": "3 seconds initially, retry any nonoptimal solve for15 seconds; report feasible, optimal and unknown separately.",
+  "evaluation": "Offline ideal-final-correction classifier; no evaluator observations supplied to decoder.",
+  "uncertainty": "Four Bonferroni exact binomial intervals, familywise95%; paired exact discordance test descriptive, no hardware claim.",
+  "limitations": "Ideal preparation/final correction, assigned channels and link law; no leakage, slow drift, consumption noise, decoder latency, distance scaling or same-device qualification."
+}

@@ -1,0 +1,116 @@
+{
+  "aliasing_note": "alias_control samples modulation == 1 exactly at every sample; A and f are unidentifiable there",
+  "artifact": "joint_modulation_fit",
+  "bounds": {
+    "A": [
+      0.0,
+      0.6
+    ],
+    "T2_us": [
+      40.0,
+      120.0
+    ],
+    "f_mhz": [
+      0.3,
+      0.7
+    ]
+  },
+  "cases": [
+    {
+      "alias_control": false,
+      "cadence_us": 0.2,
+      "n_points": 1001,
+      "name": "alias_safe_sigma0.02",
+      "sigma": 0.02
+    },
+    {
+      "alias_control": false,
+      "cadence_us": 0.2,
+      "n_points": 1001,
+      "name": "alias_safe_sigma0.10",
+      "sigma": 0.1
+    },
+    {
+      "alias_control": true,
+      "cadence_us": 2.0,
+      "n_points": 101,
+      "name": "alias_control_sigma0.02",
+      "sigma": 0.02
+    },
+    {
+      "alias_control": true,
+      "cadence_us": 2.0,
+      "n_points": 101,
+      "name": "alias_control_sigma0.10",
+      "sigma": 0.1
+    }
+  ],
+  "coarse_grid": {
+    "A_step": 0.1,
+    "T2_step_us": 2.0,
+    "f_step_mhz": 0.01,
+    "n_nodes": 11767
+  },
+  "criterion": {
+    "kind": "diagnostic only",
+    "rule": "|bias| <= max(2% of truth, 2*std/sqrt(N)) and boundary<=0.05"
+  },
+  "disclaimers": [
+    "DRAFT / SYNTHETIC ONLY -- NOT A LABORATORY ANALYSIS; NO HARDWARE CLAIMS.",
+    "Toy additive i.i.d. Gaussian noise; no experimental data.",
+    "oracle holds A,f at truth (optimistic ceiling, not achievable inference).",
+    "alias_control: A and f are NOT identifiable; fitted values are meaningless."
+  ],
+  "models": {
+    "envelope_only": "fit T2 with exp(-tau/T2)",
+    "joint": "fit T2,A,f",
+    "oracle": "fit T2 with A,f held at truth (optimistic ceiling)"
+  },
+  "noise": {
+    "sigmas": [
+      0.02,
+      0.1
+    ],
+    "type": "additive i.i.d. zero-mean Gaussian"
+  },
+  "numpy_version": "2.4.6",
+  "refinement": {
+    "A_step": 0.02,
+    "T2_step_us": 0.2,
+    "distinct": {
+      "A": 0.15,
+      "T2_us": 4.0,
+      "f_mhz": 0.03
+    },
+    "f_step_mhz": 0.001,
+    "half_width": {
+      "A": 0.1,
+      "T2_us": 6.0,
+      "f_mhz": 0.03
+    },
+    "multistart": 3,
+    "tie_break": "deterministic lexicographic (cost, T2, A, f)"
+  },
+  "runtime_cap_seconds": 60.0,
+  "runtime_seconds": 5.4224735560128465,
+  "seed": 20261018,
+  "status": "DRAFT / SYNTHETIC ONLY -- NOT A LABORATORY ANALYSIS; NO HARDWARE CLAIMS",
+  "t2_only_grid": {
+    "n": 401,
+    "step_us": 0.2
+  },
+  "trials": {
+    "design_reduced": false,
+    "projected_seconds": 8.871216638945043,
+    "requested": 40,
+    "used": 40
+  },
+  "truth": {
+    "A": 0.3,
+    "T2_us": 80.0,
+    "damping": null,
+    "f_mhz": 0.5,
+    "stretch": 1.0
+  },
+  "uncertainty": "empirical Monte Carlo spread over seeded trials (not bootstrap, not HW CI)"
+}

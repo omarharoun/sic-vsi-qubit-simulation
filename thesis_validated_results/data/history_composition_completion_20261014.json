@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-14",
+  "status": "validated_effective_model_package",
+  "scope": "Finite one/two-attempt detector-history bound and explicit two-invocation composition; physical fault tolerance remains unproved.",
+  "source_checks": {
+    "optical_detector.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "noisy_optical_model.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "optical_parameter_fit.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "nuclear_spectator_channel.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "joint_optical_attempt.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "optical_to_gate_bridge.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "optical_gate_independent_checks.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "history_composition_reference.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "detector_history_audit.py": "AST and SHA256 match after declared import/main removal and audit rename",
+    "two_invocation_history_audit.py": "AST and SHA256 match after declared import/main removal and audit rename"
+  },
+  "source_sha256": {
+    "optical_detector": "40d1e08164a69aedc249b28fe9b287741010b21e914798c109e7f41c98785f49",
+    "noisy_optical_model": "c11b1667a8ef82de97d0970a792529907ace476c39494a468b676f99d4d31904",
+    "optical_parameter_fit": "e32f177ce812f62d7c62d77fca790524636b56b6a36477cbbd1d60b9f800cb5d",
+    "nuclear_spectator_channel": "cc38493c9d00fdd0cfdf83a8ecf493484da27018aef2e00a044e8f13a405b9d8",
+    "joint_optical_attempt": "bd45e2f77dc253510aef733980af349ccf35eb1580ca80e9827137221a9485fd",
+    "optical_to_gate_bridge": "e604ad0a8c71b49e3b695dad07f45f2202d4589cb82730c8647603d1c314d3d3",
+    "optical_gate_independent_checks": "271b0cbae5ee0a6b835d1a042cd3d4525abf0d27865952f5cec42d7b0dd21d7e",
+    "history_composition_reference": "da0879c83d3a8ee82e71440b0fe88fae55d426e2df157fc301f67a99fab86987",
+    "detector_history_audit": "36b57c8e3f93c3eb765af2a20117db569305f1ebe7a8d708e0cd0f2210d1263c",
+    "two_invocation_history_audit": "8980feff17225f1148da91198d4ce3624104a9b38f8de3ec346a0893ede70582"
+  },
+  "notebook_validation": {
+    "status": "PASS",
+    "source_modules": 10,
+    "new_audits_executed": 3,
+    "unrelated_previous_audits_rerun": false,
+    "independent_reference_error_checks": 15,
+    "readiness_cells_per_port": 7,
+    "readiness_paired_cases": 49,
+    "analytic_uniform_upper_bound": 0.039520000000000007,
+    "floating_numerical_diagnostic": 0.0058504011848963255,
+    "two_invocation_audit_status": "PASS",
+    "two_invocation_error_checks": 11,
+    "synthetic_composition_terminal_histories": 5,
+    "provenance": "All parameters and controls hypothetical/synthetic; no hardware calibration or fault-tolerance claim",
+    "execution": "Sequential Python execution, not a Jupyter kernel"
+  },
+  "executed_code_cells": 14,
+  "portability_check": "Executed in an unrelated temporary directory with workspace file access denied by a Python audit hook; no workspace access attempted.",
+  "independent_review": "Root source/proof review plus separate mathematical and controller review; see included records.",
+  "evidence": {
+    "analytic": "Finite readiness proof and exact rational Duhamel certificate.",
+    "numerical": "Ordinary floating-point Choi, trace, positivity and independent Kraus/reference checks.",
+    "hypothetical": "All parameter values, effective timing and deterministic electron preparation.",
+    "measured": "No new experimental inputs."
+  },
+  "result_interpretation": "The numerical ~0.0058504 and analytic ~0.03952 bounds compare chosen Hamiltonian and zero-H models; neither is a measured gate infidelity or threshold. The 1/8 versus 1/4 carryover example is synthetic.",
+  "remaining_dependency": [
+    "Compatible same-device optical/radiative/detector measurements.",
+    "Joint operating nuclear memory, reset, readout and finite control/preparation channels with uncertainties and timing.",
+    "Calibrated full logical schedule and uncertainty-supported distance suppression; matched fabrication cohorts and qualified yield."
+  ],
+  "not_checked": [
+    "Hardware calibration or execution.",
+    "New logical-distance sweep.",
+    "Jupyter kernel execution; cells ran sequentially in Python."
+  ],
+  "delivery": "Original destination copies must pass the guarded byte verification; final paths and hashes are recorded separately in history_composition_delivery_20261014.json."
+}

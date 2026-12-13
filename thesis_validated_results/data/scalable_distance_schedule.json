@@ -1,0 +1,84 @@
+{
+  "scope": "Complete CNOT with d extraction rounds on each side; candidate, not FT proof.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "rounds_before_CNOT": 3,
+      "rounds_after_CNOT": 3,
+      "prep_rounds": 1,
+      "remote_CX": 569,
+      "detectors": 224,
+      "single_event_groups": 1564,
+      "ambiguous_groups": 0,
+      "scheduled_untimed_dem_preserved": true,
+      "assigned_duration_16links_s": 1.1216108674658711
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "rounds_before_CNOT": 3,
+      "rounds_after_CNOT": 3,
+      "prep_rounds": 1,
+      "remote_CX": 569,
+      "detectors": 224,
+      "single_event_groups": 1568,
+      "ambiguous_groups": 0,
+      "scheduled_untimed_dem_preserved": true,
+      "assigned_duration_16links_s": 1.1205008674658712
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "rounds_before_CNOT": 5,
+      "rounds_after_CNOT": 5,
+      "prep_rounds": 1,
+      "remote_CX": 2841,
+      "detectors": 1056,
+      "single_event_groups": 8648,
+      "ambiguous_groups": 0,
+      "scheduled_untimed_dem_preserved": true,
+      "assigned_duration_16links_s": 3.6616117460318276
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "rounds_before_CNOT": 5,
+      "rounds_after_CNOT": 5,
+      "prep_rounds": 1,
+      "remote_CX": 2841,
+      "detectors": 1056,
+      "single_event_groups": 8652,
+      "ambiguous_groups": 0,
+      "scheduled_untimed_dem_preserved": true,
+      "assigned_duration_16links_s": 3.6605017460318274
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "rounds_before_CNOT": 7,
+      "rounds_after_CNOT": 7,
+      "prep_rounds": 1,
+      "remote_CX": 7969,
+      "detectors": 2880,
+      "single_event_groups": 25276,
+      "ambiguous_groups": 0,
+      "scheduled_untimed_dem_preserved": true,
+      "assigned_duration_16links_s": 9.829576005291171
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "rounds_before_CNOT": 7,
+      "rounds_after_CNOT": 7,
+      "prep_rounds": 1,
+      "remote_CX": 7969,
+      "detectors": 2880,
+      "single_event_groups": 25280,
+      "ambiguous_groups": 0,
+      "scheduled_untimed_dem_preserved": true,
+      "assigned_duration_16links_s": 9.82846600529117
+    }
+  ],
+  "limitations": "One physical preparation round, then d verification rounds before CNOT and d after, destructive readout. d rounds is a candidate schedule, not a proven sufficient round count for this flag circuit. Fixed ideal/selected-single-event checks only; no higher-order recovery, finite-noise suppression, leakage, hardware calibration or controller qualification. Timing assigned independent300Hz links, zeroH/feedforward, excludes missing channels."
+}

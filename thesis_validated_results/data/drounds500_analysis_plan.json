@@ -1,0 +1,22 @@
+{
+  "status": "specified_not_started_pending_solver_feasibility",
+  "shots_per_case": 500,
+  "distances": [
+    3,
+    5
+  ],
+  "bases": [
+    "Z",
+    "X"
+  ],
+  "seed_base": 991000,
+  "circuit_sha256": {
+    "d3_Z": "d9b122cd6ff9c0ad41f43c6120edf71c7819b99d5e561ae5ba44d86afd2cfd7d",
+    "d3_X": "42a3dbcda4a34564ca02e863c966cd889228d953fbff72e350538c6e5cae3d74",
+    "d5_Z": "4d1e57a8e7ee8d7381be931deef76d780360313fb9b81a1858993adfc8533022",
+    "d5_X": "5a8f8f78ed68959af968518510e9b159e3a66ccf84c2fa330272228a3d39a345"
+  },
+  "decoder_sha256": "a8d629f5382ad274ce66045560dd7d3d28181c2803addbf1573007b8e05b9ffa",
+  "analysis": "Eight Bonferroni exact binomial intervals jointly >=95%: known failure and nonoptimal/unknown mass for each of four cases. Failure risk bounds [known LB, min(1,known UB+unknown UB)]. Per-basis d5-minus-d3 difference bounds from simultaneous risks. Claim evidence of improvement in both bases only if both upper bounds are below zero; otherwise inconclusive or adverse as appropriate. No optional extension, discarded unknowns, or pooling with four-shot pilot.",
+  "limits": "Selected-input comparison across two distances, not a threshold or arbitrary-state FT demonstration. Assigned mean timing, no hardware calibration. Pilot may reveal decoder infeasibility and prevent launching this study."
+}

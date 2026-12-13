@@ -1,0 +1,17 @@
+{
+  "scope": "Selected X/++ complete-CNOT nuclear timing-phase removal.",
+  "shots_each": 2000,
+  "variants": {
+    "nuclear_wait": {
+      "seed": 934302,
+      "retained": "primitive, optical, nuclear dephasing during mean link waits"
+    },
+    "nuclear_service": {
+      "seed": 935302,
+      "retained": "primitive, optical, nuclear dephasing assigned after local services"
+    }
+  },
+  "controls": "Both omit buffer phase. Durations, physical operations, trigger policy and decoder algorithm unchanged. Reconstruction of full nuclear model passed exactly.",
+  "analysis": "Compare with neither-memory and full-nuclear controls; four variants, eight simultaneous exact binomial intervals including unresolved mass. No matched trajectories or additive causal rate claims.",
+  "limits": "Not physical engineering interventions. Local-service phase placement is approximate and excludes driven instrument calibration."
+}

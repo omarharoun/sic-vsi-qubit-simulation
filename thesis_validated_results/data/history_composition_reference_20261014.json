@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "scope": "Independent normalized-Choi composition checks for two bounded invocations.\n\nJ uses output tensor input order and trace J equals the maximally-mixed-input\noutcome probability. The external reference is never reset. Between successful\ninvocations, the synthetic model explicitly discards/prepares electrons in |++>\nand applies a supplied CPTP data channel for a supplied duration. This requires\nfresh electrons or a qualified reset; no laboratory preparation is established.\n",
+  "tolerance": 2e-11,
+  "seed": 14102026,
+  "convention": "J[a,i,b,j]=E(|i><j|)[a,b]/d; S[a+d*b,i+d*j]=d*J[a,i,b,j]. No branch renormalization.",
+  "maximum_errors": {
+    "first_reshuffle": 2.7755575615628914e-17,
+    "preparation_reshuffle": 0.0,
+    "second_reshuffle": 0.0,
+    "preparation_trace_preservation": 0.0,
+    "entangled_input_direct_composition": 1.4344892562864775e-17,
+    "composed_choi_against_kraus": 7.026820889674406e-18,
+    "superoperator_composition": 2.8609792490763984e-17,
+    "entangled_input_composed_choi": 2.1011375099354104e-17,
+    "subnormalized_input_linearity": 1.0551910960100404e-17,
+    "first_ideal_success_probability": 4.440892098500626e-16,
+    "two_gate_success_retaining_carryover": 5.551115123125783e-17,
+    "two_gate_success_erasing_carryover": 1.1102230246251565e-16,
+    "retained_complete_instrument_trace_preservation": 1.3877787807814457e-16,
+    "erased_control_complete_instrument_trace_preservation": 1.6653345369377348e-16,
+    "stop_after_first_failure_probability": 0.0
+  },
+  "entangled_input_check": {
+    "data_dimension": 4,
+    "reference_dimension": 3,
+    "first_branch_probability": 0.42006217188306993,
+    "two_branch_probability": 0.20434083828923572,
+    "preparation": "Synthetic amplitude damping gamma=.17 on control data; CPTP, reference untouched."
+  },
+  "exact_detector_counterexample": {
+    "first_success_probability": 0.5,
+    "inter_round_wait": 1.0,
+    "detector_holdoff": [
+      1.0,
+      1.0
+    ],
+    "between_invocation_preparation_duration": 0.25,
+    "between_invocation_data_channel": "identity",
+    "second_incoming_detector_states": [
+      [
+        0.0,
+        0.75
+      ],
+      [
+        0.75,
+        0.0
+      ]
+    ],
+    "second_success_probability_with_carryover": 0.25,
+    "two_gate_success_with_carryover": 0.12499999999999978,
+    "two_gate_success_erasing_carryover": 0.24999999999999956,
+    "analytic_two_gate_success_with_carryover": 0.125,
+    "analytic_two_gate_success_erasing_carryover": 0.25,
+    "first_failure_stops_probability": 0.5,
+    "ideal_successful_operation": "CNOT composed with CNOT is identity, including on an entangled input."
+  },
+  "assumptions": [
+    "Each second invocation uses fresh or reinitialized electron |++> after an explicit electron trace-and-prepare map; old electrons are not reused coherently.",
+    "The supplied preparation data channel is the entire modeled data disturbance; the external reference is retained untouched. Calling link_gate to obtain J does not reset actual data/reference states.",
+    "Between-invocation preparation consumes the declared duration, reducing detector residuals. All times are synthetic effective units; local control/readout costs remain excluded by link_gate.",
+    "A first-invocation failure stops; preparation and the second invocation are applied only after gate_success. Subsequent failures remain terminal states.",
+    "A physical reset correlated with data requires a qualified joint electron/data preparation instrument. The discarded-electron interface cannot establish that instrument or certify free renewal.",
+    "Only the declared detector residual is carried here; persistent unmodeled environments or controller bits require a richer interface."
+  ],
+  "limits": "Mathematical and synthetic two-invocation checks only; no uniform controller-history bound, hardware calibration, physical throughput, logical-distance suppression or fault-tolerance result."
+}

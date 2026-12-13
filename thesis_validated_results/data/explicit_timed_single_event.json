@@ -1,0 +1,128 @@
+{
+  "scope": "Selected DEM single-event ambiguity audit with causal branch filtering.\nThis is not a full circuit-level fault-tolerance proof.\n",
+  "rows": [
+    {
+      "basis": "Z",
+      "variant": "mean",
+      "followup": 0,
+      "total_dem_mechanisms": 1309,
+      "causally_retained_mechanisms": 474,
+      "runtime_groups": 475,
+      "ambiguities": [],
+      "silent_logical_labels": [],
+      "injected_terminal_logical_fault_detected": true
+    },
+    {
+      "basis": "Z",
+      "variant": "mean",
+      "followup": 1,
+      "total_dem_mechanisms": 1591,
+      "causally_retained_mechanisms": 943,
+      "runtime_groups": 943,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "Z",
+      "variant": "nuclear",
+      "followup": 0,
+      "total_dem_mechanisms": 1309,
+      "causally_retained_mechanisms": 474,
+      "runtime_groups": 475,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "Z",
+      "variant": "nuclear",
+      "followup": 1,
+      "total_dem_mechanisms": 1591,
+      "causally_retained_mechanisms": 943,
+      "runtime_groups": 943,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "Z",
+      "variant": "buffer",
+      "followup": 0,
+      "total_dem_mechanisms": 1309,
+      "causally_retained_mechanisms": 474,
+      "runtime_groups": 475,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "Z",
+      "variant": "buffer",
+      "followup": 1,
+      "total_dem_mechanisms": 1591,
+      "causally_retained_mechanisms": 943,
+      "runtime_groups": 943,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "X",
+      "variant": "mean",
+      "followup": 0,
+      "total_dem_mechanisms": 1383,
+      "causally_retained_mechanisms": 472,
+      "runtime_groups": 473,
+      "ambiguities": [],
+      "silent_logical_labels": [],
+      "injected_terminal_logical_fault_detected": true
+    },
+    {
+      "basis": "X",
+      "variant": "mean",
+      "followup": 1,
+      "total_dem_mechanisms": 1587,
+      "causally_retained_mechanisms": 943,
+      "runtime_groups": 943,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "X",
+      "variant": "nuclear",
+      "followup": 0,
+      "total_dem_mechanisms": 1383,
+      "causally_retained_mechanisms": 472,
+      "runtime_groups": 473,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "X",
+      "variant": "nuclear",
+      "followup": 1,
+      "total_dem_mechanisms": 1587,
+      "causally_retained_mechanisms": 943,
+      "runtime_groups": 943,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "X",
+      "variant": "buffer",
+      "followup": 0,
+      "total_dem_mechanisms": 1383,
+      "causally_retained_mechanisms": 472,
+      "runtime_groups": 473,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    },
+    {
+      "basis": "X",
+      "variant": "buffer",
+      "followup": 1,
+      "total_dem_mechanisms": 1587,
+      "causally_retained_mechanisms": 943,
+      "runtime_groups": 943,
+      "ambiguities": [],
+      "silent_logical_labels": []
+    }
+  ],
+  "limitations": "One DEM event, not every microscopic fault, leakage or coherent process. A follow-up fault alone cannot trigger its own branch, so it is excluded from the single-event adaptive set; it remains present in full finite-noise simulations. Passing only rules out this selected observational ambiguity, not accumulated errors or logical-distance failure. No assertion that the operational weighted decoder selects the single-event label; multi-event hypotheses may have lower cost."
+}

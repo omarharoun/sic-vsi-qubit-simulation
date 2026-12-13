@@ -1,0 +1,32 @@
+{
+  "scope": "Exact <=4-event cancellation audit using linear fingerprints as an index only.",
+  "rows": [
+    {
+      "distance": 5,
+      "basis": "Z",
+      "dem_sha256": "9097f8882702fb30c533bf05ae74eacc7ed148ea8bd07618ffc967fb4e393fdb",
+      "unique_events_including_identity": 8648,
+      "enumerated_pairs": 37398276,
+      "pair_array_bytes": 486177588,
+      "candidate_fingerprint_buckets": 0,
+      "nonconflicting_collision_buckets": 0,
+      "logical_conflicts": [],
+      "all_buckets_checked": true
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "dem_sha256": "3ebf1b753f80719c7fba3a8677e51cf079b28e03cb7e9a37f1bcb24736d768b1",
+      "unique_events_including_identity": 8652,
+      "enumerated_pairs": 37432878,
+      "pair_array_bytes": 486627414,
+      "candidate_fingerprint_buckets": 0,
+      "nonconflicting_collision_buckets": 0,
+      "logical_conflicts": [],
+      "all_buckets_checked": true
+    }
+  ],
+  "complete": true,
+  "method": "All identity/single/two-event XORs enumerated. Equal exact syndromes imply equal linear fingerprints, so indexing cannot hide a logical conflict. Mixed-label buckets are checked with full integer syndromes. Forced total fingerprint collision toy tests pass.",
+  "limitations": "No conflicts excludes <=4-event undetected logical XORs in the selected DEM superset; conflicts need physical compatibility/replay. Numerical array enumeration is not an arbitrary-state FT or hardware proof."
+}

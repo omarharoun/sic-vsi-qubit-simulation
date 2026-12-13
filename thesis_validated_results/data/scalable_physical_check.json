@@ -1,0 +1,37 @@
+{
+  "scope": "Physical compiler mapping checks; ideal instruments, not noisy FT evidence.",
+  "legacy_default_regression": true,
+  "rows": [
+    {
+      "distance": 3,
+      "nuclear_roles": 50,
+      "ideal_samples": 256,
+      "physical_qubits": 100,
+      "remote_CX": 169,
+      "measurements": 466,
+      "detectors": 64,
+      "memory_covers_all_nuclei": true
+    },
+    {
+      "distance": 5,
+      "nuclear_roles": 146,
+      "ideal_samples": 256,
+      "physical_qubits": 292,
+      "remote_CX": 537,
+      "measurements": 1458,
+      "detectors": 192,
+      "memory_covers_all_nuclei": true
+    },
+    {
+      "distance": 7,
+      "nuclear_roles": 290,
+      "ideal_samples": 256,
+      "physical_qubits": 580,
+      "remote_CX": 1105,
+      "measurements": 2978,
+      "detectors": 384,
+      "memory_covers_all_nuclei": true
+    }
+  ],
+  "limitations": "Ideal encoded input, serial abstract timing and isolated roles. No higher-order fault validation, noisy preparation, logical recovery or distance suppression demonstrated."
+}

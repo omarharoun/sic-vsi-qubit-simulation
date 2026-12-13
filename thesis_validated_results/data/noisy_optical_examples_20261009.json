@@ -1,0 +1,476 @@
+{
+  "status": "PASS",
+  "scope": "Dimensionless synthetic examples, not measured V2 performance or optimization.",
+  "hidden_flip": [
+    {
+      "hidden_flip_probability": 0.0,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.4999999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "hidden_flip_probability": 0.01,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.49495049999999974,
+      "bell_fidelity": 0.9950495049504948,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.019601999999999998
+    },
+    {
+      "hidden_flip_probability": 0.05,
+      "total_probability": 0.9999999999999996,
+      "accepted_probability": 0.47381249999999964,
+      "bell_fidelity": 0.9761904761904762,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.09024999999999993
+    },
+    {
+      "hidden_flip_probability": 0.1,
+      "total_probability": 0.9999999999999994,
+      "accepted_probability": 0.4454999999999997,
+      "bell_fidelity": 0.9545454545454544,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.1619999999999999
+    },
+    {
+      "hidden_flip_probability": 0.2,
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.38399999999999973,
+      "bell_fidelity": 0.9166666666666664,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.25599999999999984
+    },
+    {
+      "hidden_flip_probability": 0.4,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.2519999999999999,
+      "bell_fidelity": 0.8571428571428569,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.2879999999999999
+    }
+  ],
+  "recovery_order": [
+    {
+      "wait_in_metastable_lifetimes": 0.0,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 0.0,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 0.25,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999994,
+      "accepted_probability": 0.33415674988342986,
+      "bell_fidelity": 0.9788172019742699,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.056626999533720315
+    },
+    {
+      "wait_in_metastable_lifetimes": 0.25,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 0.5,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.34518203777839124,
+      "bell_fidelity": 0.9635235397234684,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.10072815111356577
+    },
+    {
+      "wait_in_metastable_lifetimes": 0.5,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 1.0,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.36045571576502744,
+      "bell_fidelity": 0.943882543686171,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.16182286306011065
+    },
+    {
+      "wait_in_metastable_lifetimes": 1.0,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 2.0,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.37533854187285653,
+      "bell_fidelity": 0.9262818286702855,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.22135416749142697
+    },
+    {
+      "wait_in_metastable_lifetimes": 2.0,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 4.0,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999994,
+      "accepted_probability": 0.38282779911112075,
+      "bell_fidelity": 0.9179424805917968,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.2513111964444839
+    },
+    {
+      "wait_in_metastable_lifetimes": 4.0,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    },
+    {
+      "wait_in_metastable_lifetimes": 8.0,
+      "recovery_timing": "before",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.38397853039181395,
+      "bell_fidelity": 0.9166899639850563,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.2559141215672568
+    },
+    {
+      "wait_in_metastable_lifetimes": 8.0,
+      "recovery_timing": "after",
+      "total_probability": 0.9999999999999997,
+      "accepted_probability": 0.3199999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0,
+      "even_input_acceptance": 0.0
+    }
+  ],
+  "detector_recovery": [
+    {
+      "gap_in_detector_dead_times": 0.0,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.2499999999999999,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0
+    },
+    {
+      "gap_in_detector_dead_times": 0.25,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.2499999999999999,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0
+    },
+    {
+      "gap_in_detector_dead_times": 0.75,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.2499999999999999,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0
+    },
+    {
+      "gap_in_detector_dead_times": 1.0,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.4999999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0
+    },
+    {
+      "gap_in_detector_dead_times": 1.25,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.4999999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0
+    },
+    {
+      "gap_in_detector_dead_times": 2.0,
+      "total_probability": 0.9999999999999998,
+      "accepted_probability": 0.4999999999999998,
+      "bell_fidelity": 0.9999999999999998,
+      "logical_fraction": 1.0
+    }
+  ],
+  "combined_example": {
+    "node_a": {
+      "excitation": 0.9,
+      "radiative": 0.65,
+      "flip_return": 0.08,
+      "preserve_return": 0.07,
+      "shelving": 0.15,
+      "leakage": 0.05,
+      "collection": 0.25,
+      "recovery_rate": 1.0,
+      "return_dark": 0.7,
+      "return_bright": 0.25,
+      "return_leak": 0.05
+    },
+    "node_b": {
+      "excitation": 0.85,
+      "radiative": 0.6,
+      "flip_return": 0.1,
+      "preserve_return": 0.1,
+      "shelving": 0.15,
+      "leakage": 0.05,
+      "collection": 0.3,
+      "recovery_rate": 0.6,
+      "return_dark": 0.5,
+      "return_bright": 0.4,
+      "return_leak": 0.1
+    },
+    "parameters": {
+      "pre_wait": 0.4,
+      "post_wait": 0.3,
+      "final_wait": 0.2,
+      "phase1": 0.1,
+      "phase2": 0.4,
+      "overlap1": 0.9,
+      "overlap2": 0.85,
+      "detector_efficiency": [
+        0.8,
+        0.7
+      ],
+      "background_mean": [
+        0.001,
+        0.002
+      ],
+      "dead_time": [
+        0.6,
+        0.9
+      ],
+      "resolving": false
+    },
+    "result": {
+      "total_probability": 1.0000000000000002,
+      "accepted_probability": 0.005898063086861843,
+      "bell_fidelity": 0.7803013460367285,
+      "logical_fraction": 0.9879707810615723
+    },
+    "terminal_ledger": [
+      {
+        "record": [
+          [
+            0,
+            0
+          ],
+          null
+        ],
+        "accepted": false,
+        "probability": 0.8878615004943096,
+        "elapsed_time": 0.2,
+        "dead_remaining": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "record": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "accepted": false,
+        "probability": 0.047781022255744106,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.0,
+          1.1102230246251565e-16
+        ]
+      },
+      {
+        "record": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "accepted": true,
+        "probability": 0.0,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.0,
+          0.7000000000000002
+        ]
+      },
+      {
+        "record": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "accepted": true,
+        "probability": 0.0019082679324286937,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.3999999999999999,
+          1.1102230246251565e-16
+        ]
+      },
+      {
+        "record": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "accepted": false,
+        "probability": 0.0,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.3999999999999999,
+          0.7000000000000002
+        ]
+      },
+      {
+        "record": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "accepted": false,
+        "probability": 0.05798328554659152,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "record": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "accepted": true,
+        "probability": 0.0018944981721450095,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.0,
+          0.7000000000000002
+        ]
+      },
+      {
+        "record": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "accepted": true,
+        "probability": 0.0020952969822881384,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.3999999999999999,
+          0.0
+        ]
+      },
+      {
+        "record": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "accepted": false,
+        "probability": 6.505523029535419e-06,
+        "elapsed_time": 0.8999999999999999,
+        "dead_remaining": [
+          0.3999999999999999,
+          0.7000000000000002
+        ]
+      },
+      {
+        "record": [
+          [
+            1,
+            1
+          ],
+          null
+        ],
+        "accepted": false,
+        "probability": 0.0004696230934635518,
+        "elapsed_time": 0.2,
+        "dead_remaining": [
+          0.39999999999999997,
+          0.7
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Effective instantaneous optical windows and one photon per node per round.",
+    "Single exponential metastable state; leakage is absorbing.",
+    "Coherent under-excitation only; no off-resonant dark excitation or re-excitation.",
+    "Mode overlap and phase ensemble are not resolved photon timestamps or microscopic spectral diffusion.",
+    "Detector dead time is a discrete nonparalyzable window rule; no in-window recovery/jitter/afterpulsing.",
+    "No free reset, renewal rate, nuclear spectator channel or fault-tolerance claim."
+  ]
+}

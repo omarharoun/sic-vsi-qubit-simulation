@@ -1,0 +1,4 @@
+axial Si sites (dz in A, host-layer type): [(-10.053, 'k'), (-5.027, 'k'), (5.027, 'k'), (10.053, 'k')]
+axial C sites (dz in A): [(-8.168, 'k'), (-3.142, 'k'), (1.885, 'k'), (6.911, 'k'), (11.938, 'k')]
+axial Si sites at |dz| = c/2: 2 (symmetry-inequivalent under C3v)
+source-measured acceptable axial readout sites: 1 (K25 Si1); second site not characterised

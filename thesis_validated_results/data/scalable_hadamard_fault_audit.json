@@ -1,0 +1,90 @@
+{
+  "scope": "Explicit-swap H fault observability with a perfect final syndrome.\nSingle physical Pauli/report event; ideal encoded Choi input.\n",
+  "rows": [
+    {
+      "distance": 3,
+      "ambiguous_syndromes": 12,
+      "examples": [
+        {
+          "syndrome": [
+            1,
+            4
+          ],
+          "logical_labels": [
+            [],
+            [
+              1
+            ]
+          ]
+        },
+        {
+          "syndrome": [
+            1,
+            4,
+            5
+          ],
+          "logical_labels": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "syndrome": [
+            2,
+            3
+          ],
+          "logical_labels": [
+            [],
+            [
+              1
+            ]
+          ]
+        },
+        {
+          "syndrome": [
+            2,
+            3,
+            6
+          ],
+          "logical_labels": [
+            [],
+            [
+              1
+            ]
+          ]
+        },
+        {
+          "syndrome": [
+            3
+          ],
+          "logical_labels": [
+            [],
+            [
+              1
+            ]
+          ]
+        }
+      ],
+      "syndrome_measurement": "Perfect evaluator syndrome; no extraction faults included"
+    },
+    {
+      "distance": 5,
+      "ambiguous_syndromes": 0,
+      "examples": [],
+      "syndrome_measurement": "Perfect evaluator syndrome; no extraction faults included"
+    },
+    {
+      "distance": 7,
+      "ambiguous_syndromes": 0,
+      "examples": [],
+      "syndrome_measurement": "Perfect evaluator syndrome; no extraction faults included"
+    }
+  ],
+  "interpretation": "An ambiguity is a necessary-correctability failure for this unflagged implementation with syndrome-only recovery, even with perfect final syndrome. Absence is only a selected single-event condition.",
+  "limitations": "No intermediate syndrome/flags, no memory or noisy preparation. Does not rule out other logical-H protocols or orientation tracking."
+}

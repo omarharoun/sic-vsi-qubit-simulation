@@ -1,0 +1,4535 @@
+{
+  "status": "PASS",
+  "scope": "Bounded optical-link invocation and remote CNOT on nuclear data.\n\nAll Choi matrices are normalized (trace equals outcome probability), in the\ndataC,dataT,refC,refT basis. Optical and nuclear errors retain correlations.\nLocal CNOTs, analysis and preparation are ideal benchmark operations. Declared\nreadout bit errors are classical report errors, not a full readout instrument.\nshortcut: instantaneous local controls; replace with calibrated timed joint\ninstruments before this model supplies a physical logical-error prediction.\n",
+  "normalized_Choi": true,
+  "maximum_errors": {
+    "ideal_remote_CNOT": 1.1102230246251565e-16,
+    "ideal_two_attempt_success": 1.3877787807814457e-16,
+    "classical_report_flip_overlap": 0.0
+  },
+  "examples": {
+    "ideal_one_attempt": {
+      "flags": {
+        "gate_success": {
+          "probability": 0.49999999999999956,
+          "minimum_eigenvalue": -4.80740671595891e-17,
+          "input_independence_error": 0.0,
+          "conditional_CNOT_Choi_overlap": 1.0
+        },
+        "attempt_cap": {
+          "probability": 0.5,
+          "minimum_eigenvalue": -2.775557561562892e-17,
+          "input_independence_error": 0.0
+        },
+        "reset_unavailable": {
+          "probability": 0.0,
+          "minimum_eigenvalue": 0.0,
+          "input_independence_error": 0.0
+        },
+        "readout_unavailable": {
+          "probability": 0.0,
+          "minimum_eigenvalue": 0.0,
+          "input_independence_error": 0.0
+        }
+      },
+      "total_probability": 0.9999999999999996,
+      "trace_preservation_error": 1.1102230246251565e-16,
+      "choi_mean_effective_elapsed_time": 0.0,
+      "time_warning": "Choi-input-weighted effective time only; excludes preparation and local controls and is not a physical throughput.",
+      "ledger": [
+        {
+          "flag": "attempt_cap",
+          "probability": 0.25,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.12499999999999997,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.12499999999999997,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "ideal_two_attempts": {
+      "flags": {
+        "gate_success": {
+          "probability": 0.7499999999999994,
+          "minimum_eigenvalue": -2.7755575615628914e-17,
+          "input_independence_error": 0.0,
+          "conditional_CNOT_Choi_overlap": 1.0
+        },
+        "attempt_cap": {
+          "probability": 0.24999999999999983,
+          "minimum_eigenvalue": -3.3112414703625796e-17,
+          "input_independence_error": 0.0
+        },
+        "reset_unavailable": {
+          "probability": 0.0,
+          "minimum_eigenvalue": 0.0,
+          "input_independence_error": 0.0
+        },
+        "readout_unavailable": {
+          "probability": 0.0,
+          "minimum_eigenvalue": 0.0,
+          "input_independence_error": 0.0
+        }
+      },
+      "total_probability": 0.9999999999999993,
+      "trace_preservation_error": 1.6653345369377348e-16,
+      "choi_mean_effective_elapsed_time": 0.34999999999999964,
+      "time_warning": "Choi-input-weighted effective time only; excludes preparation and local controls and is not a physical throughput.",
+      "ledger": [
+        {
+          "flag": "attempt_cap",
+          "probability": 0.06249999999999997,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.03124999999999996,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.03124999999999996,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.03124999999999998,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.03124999999999996,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.03124999999999996,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.03124999999999998,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.03124999999999998,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.015624999999999986,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.015624999999999986,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.12499999999999989,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.03124999999999998,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.015624999999999986,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.015624999999999976,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.015624999999999986,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "classical_report_errors": {
+      "flags": {
+        "gate_success": {
+          "probability": 0.4999999999999996,
+          "minimum_eigenvalue": -6.013389952813787e-18,
+          "input_independence_error": 0.0,
+          "conditional_CNOT_Choi_overlap": 0.72
+        },
+        "attempt_cap": {
+          "probability": 0.5,
+          "minimum_eigenvalue": -2.775557561562892e-17,
+          "input_independence_error": 0.0
+        },
+        "reset_unavailable": {
+          "probability": 0.0,
+          "minimum_eigenvalue": 0.0,
+          "input_independence_error": 0.0
+        },
+        "readout_unavailable": {
+          "probability": 0.0,
+          "minimum_eigenvalue": 0.0,
+          "input_independence_error": 0.0
+        }
+      },
+      "total_probability": 0.9999999999999996,
+      "trace_preservation_error": 1.1102230246251565e-16,
+      "choi_mean_effective_elapsed_time": 0.0,
+      "time_warning": "Choi-input-weighted effective time only; excludes preparation and local controls and is not a physical throughput.",
+      "ledger": [
+        {
+          "flag": "attempt_cap",
+          "probability": 0.25,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.1249999999999999,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.1249999999999999,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.12499999999999997,
+          "history": [
+            [
+              [
+                0,
+                2
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.1249999999999999,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.1249999999999999,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.12499999999999997,
+          "history": [
+            [
+              [
+                2,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.0,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "synthetic_fitted_optics_with_joint_memory": {
+      "flags": {
+        "gate_success": {
+          "probability": 0.010211383994691091,
+          "minimum_eigenvalue": 3.691266785651288e-10,
+          "input_independence_error": 4.336812089742762e-19,
+          "conditional_CNOT_Choi_overlap": 0.567239363567643
+        },
+        "attempt_cap": {
+          "probability": 0.8392271887329749,
+          "minimum_eigenvalue": 7.409434291805029e-13,
+          "input_independence_error": 2.775574609226043e-17
+        },
+        "reset_unavailable": {
+          "probability": 0.14988885019844855,
+          "minimum_eigenvalue": 6.089582679255139e-14,
+          "input_independence_error": 2.168404344971009e-19
+        },
+        "readout_unavailable": {
+          "probability": 0.0006725770738856167,
+          "minimum_eigenvalue": 3.4089457399518274e-13,
+          "input_independence_error": 5.421012143054969e-20
+        }
+      },
+      "total_probability": 1.0,
+      "trace_preservation_error": 5.551125003387441e-17,
+      "choi_mean_effective_elapsed_time": 0.9929344291400864,
+      "time_warning": "Choi-input-weighted effective time only; excludes preparation and local controls and is not a physical throughput.",
+      "ledger": [
+        {
+          "flag": "attempt_cap",
+          "probability": 0.6516679361130614,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.8999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.03993102527906972,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.0,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.0020684267962287487,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.00013575678508639472,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.046625620842837084,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.002053820946749439,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.00013575678508639472,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0012794911309875838,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.8999999999999999,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.07017158032696555,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.05660876107378813,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.00533988141881453,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0395905732589439,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0024259167806308527,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.0,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00012566247020729483,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 8.24758845343762e-06,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0028326313992558033,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00012477512571514634,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 8.247588453437622e-06,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 7.773251459581462e-05,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.004531261944531505,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.003662509959469282,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0002905452941818513,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.0027805253622239685,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0001824938570293806,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.04699602118844583,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0028796864263181195,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.0,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00014916773429443414,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 9.790306373595443e-06,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.003362477334889539,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00014811441131571112,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 9.790306373595443e-06,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 9.227244271212476e-05,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.004889429288737836,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.003842222415222393,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.00029848016794548575,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.0027608911479563465,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0001824938570293806,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.001465804021227142,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.8999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.00013313135799354793,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.00011096959948950704,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 1.0077351308971184e-05,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ]
+        }
+      ]
+    },
+    "same_inputs_omitting_wait_Hamiltonians": {
+      "flags": {
+        "gate_success": {
+          "probability": 0.010211383994691087,
+          "minimum_eigenvalue": -3.9183591150596673e-19,
+          "input_independence_error": 4.336811744473323e-19,
+          "conditional_CNOT_Choi_overlap": 0.5686851551543611
+        },
+        "attempt_cap": {
+          "probability": 0.8392271887329751,
+          "minimum_eigenvalue": -1.6517885338193664e-18,
+          "input_independence_error": 8.673617379884035e-19
+        },
+        "reset_unavailable": {
+          "probability": 0.1498888501984486,
+          "minimum_eigenvalue": -1.3602573684935115e-17,
+          "input_independence_error": 1.0842021724855044e-19
+        },
+        "readout_unavailable": {
+          "probability": 0.0006725770738856167,
+          "minimum_eigenvalue": -6.178219989336382e-20,
+          "input_independence_error": 4.235164736271502e-22
+        }
+      },
+      "total_probability": 1.0000000000000004,
+      "trace_preservation_error": 1.1102235354141213e-16,
+      "choi_mean_effective_elapsed_time": 0.9929344291400867,
+      "time_warning": "Choi-input-weighted effective time only; excludes preparation and local controls and is not a physical throughput.",
+      "ledger": [
+        {
+          "flag": "attempt_cap",
+          "probability": 0.6516679361130615,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.8999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.039931025279069714,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.0,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.0020684267962287487,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.00013575678508639466,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.04662562084283707,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.002053820946749439,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.00013575678508639466,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0012794911309875838,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.8999999999999999,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.07017158032696555,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.05660876107378812,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0053398814188145285,
+          "history": [
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.03959057325894389,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.002425916780630852,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.0,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00012566247020729483,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 8.247588453437624e-06,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.002832631399255802,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00012477512571514634,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 8.247588453437624e-06,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 7.77325145958146e-05,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.004531261944531505,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.003662509959469283,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0002905452941818513,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.0027805253622239694,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0001824938570293806,
+          "history": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.046996021188445834,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0028796864263181204,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.0,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00014916773429443417,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 9.790306373595445e-06,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.20000000000000007
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0033624773348895384,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.00014811441131571112,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 9.790306373595445e-06,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 1.9,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 9.227244271212476e-05,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 1.4,
+          "dead_remaining": [
+            0.7000000000000001,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0048894292887378355,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.003842222415222394,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.0002984801679454857,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 1.2999999999999998,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "gate_success",
+          "probability": 0.0027608911479563465,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "readout_unavailable",
+          "probability": 0.0001824938570293806,
+          "history": [
+            [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "effective_elapsed_time": 0.6,
+          "dead_remaining": [
+            0.20000000000000007,
+            0.7000000000000001
+          ]
+        },
+        {
+          "flag": "attempt_cap",
+          "probability": 0.0014658040212271422,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "success"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              null
+            ]
+          ],
+          "effective_elapsed_time": 0.8999999999999999,
+          "dead_remaining": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.00013313135799354793,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "success",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 0.00011096959948950704,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "success"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ]
+        },
+        {
+          "flag": "reset_unavailable",
+          "probability": 1.007735130897118e-05,
+          "history": [
+            [
+              [
+                1,
+                1
+              ],
+              null
+            ],
+            [
+              "reset",
+              "failure",
+              "failure"
+            ]
+          ],
+          "effective_elapsed_time": 0.7999999999999999,
+          "dead_remaining": [
+            1.1102230246251565e-16,
+            1.1102230246251565e-16
+          ]
+        }
+      ]
+    }
+  },
+  "model_omission_bound": {
+    "half_diamond_upper_bound": 0.12685157557677978,
+    "difference": "Joint wait Hamiltonians versus zero wait Hamiltonians; reset kicks retained in both.",
+    "formula": "delta <= min(1, (d/2) sum_history_flags ||J_flag - J_approx_flag||_1), d=4; J normalized. Flags retain the entire detector/reset history, time and remaining holdoff.",
+    "interpretation": "Conservative upper bound, not an error estimate, lower bound or fault-tolerance threshold."
+  },
+  "logical_interface": {
+    "existing_successful_link_uses": {
+      "distance_3": 569,
+      "distance_5": 2841
+    },
+    "fixed_circuit_bound_status": "Not established: the calculated invocation bound uses one specified initial detector state. No uniform bound over incoming detector/controller histories has been proved, and this invocation has not been compiled into the existing logical schedule.",
+    "conditional_composition_rule": "If every invocation has half-diamond difference at most delta uniformly over admitted controller states, the same finite N-invocation circuit and failure policy differ in any event probability by at most min(1,N*delta). This is an approximation bound, not a physical noise threshold.",
+    "requirement": "One complete bounded invocation replaces one allocated link use, with the same explicit failure-handling controller. Retain outcome-conditioned data state, timing and detector state. Prove a uniform channel approximation bound over all admitted classical histories; unmodeled persistent environments invalidate independent channel replacement.",
+    "baseline": "Existing 500-shot reordered logical-CNOT runs do not establish distance suppression; their simultaneous d5-minus-d3 intervals include zero in both bases.",
+    "next": "Calibrate local controls and full readout/reset instruments, physical pulse timing, driven nuclear channels and detector histories; compile that complete schedule and test logical operations at increasing distances with predeclared uncertainty."
+  },
+  "limits": [
+    "Synthetic fitted optical values and explicitly synthetic H/reset parameters; no calibrated SiC gate prediction.",
+    "Instantaneous ideal local gates, plus optional classical report flips only; actual local gate/readout backaction and durations are not validated.",
+    "No conditioning on good data states. All cap, reset and unavailable-readout outcomes retain their Choi matrix and probability.",
+    "Output histories retain detector/reset reports and a coarse gate-status flag. Local electron-readout bits are summed after feedforward, and final electrons are discarded; a controller using those bits or reusing final electrons needs a richer instrument.",
+    "Each invocation starts with explicitly prepared electron |++>. Composition into a laboratory schedule must include the calibrated preparation/qualification channel and time; the output does not establish a free renewal.",
+    "Conditional Choi overlap summarizes the full two-qubit operation but does not by itself establish a CPTP conditional channel; inspect each branch reference marginal.",
+    "Two-attempt policy is bounded and nonrenewal. A lifetime resource estimate needs a calibrated extended controller, not geometric repetition.",
+    "No new distance-suppression or fault-tolerance claim."
+  ]
+}

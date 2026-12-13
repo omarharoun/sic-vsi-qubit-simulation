@@ -1,0 +1,15 @@
+{
+  "scope": "Continuous two-operation boundary check, without intermediate data cleanup.\n\nIdeal serial flagged extraction fixture, not the physical 38-cell noisy model.\nTrue residuals are simulator diagnostics, not information for a decoder.\n",
+  "cases": 155,
+  "single_data_paulis": 54,
+  "random_data_paulis": 100,
+  "passed": true,
+  "operational_records_per_second_operation": 96,
+  "finding": "Incoming syndrome is visible in first raw round and persists across all three raw rounds; later difference detectors vanish. Full output coset reproduces second-operation records in this ideal reset fixture.",
+  "limitations": [
+    "No decoder or adaptive correction tested",
+    "No physical remote gates, timing, optical noise or faulty resets",
+    "Compression requires reset and memory assumptions; it is not automatically valid for temporally correlated channels",
+    "No intermediate endpoint measurements or data preparation in the continuous path"
+  ]
+}

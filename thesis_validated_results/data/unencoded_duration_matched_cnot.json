@@ -1,0 +1,67 @@
+{
+  "scope": "Assigned two-nucleus remote CNOT benchmark with explicit matching idle.",
+  "rows": [
+    {
+      "distance_matched": 3,
+      "basis": "Z",
+      "total_duration_s": 1.1216108674658711,
+      "bare_operation_duration_s": 0.006653333333333333,
+      "extra_idle_s": 1.1149575341325377,
+      "exact_any_output_error": 0.002030566181057347,
+      "outcome_probabilities": [
+        0.9979694338189427,
+        0.0004462998724303955,
+        0.0011379664361965947,
+        0.00044629987243039544
+      ],
+      "circuit_validation_samples": 100000
+    },
+    {
+      "distance_matched": 3,
+      "basis": "X",
+      "total_duration_s": 1.1205008674658712,
+      "bare_operation_duration_s": 0.006653333333333333,
+      "extra_idle_s": 1.1138475341325378,
+      "exact_any_output_error": 0.10503146997834767,
+      "outcome_probabilities": [
+        0.8949685300216523,
+        0.051213287865612286,
+        0.0033910213965345,
+        0.05042716071620083
+      ],
+      "circuit_validation_samples": 100000
+    },
+    {
+      "distance_matched": 5,
+      "basis": "Z",
+      "total_duration_s": 3.6616117460318276,
+      "bare_operation_duration_s": 0.006653333333333333,
+      "extra_idle_s": 3.654958412698494,
+      "exact_any_output_error": 0.002030566181057347,
+      "outcome_probabilities": [
+        0.9979694338189427,
+        0.0004462998724303955,
+        0.0011379664361965947,
+        0.00044629987243039544
+      ],
+      "circuit_validation_samples": 100000
+    },
+    {
+      "distance_matched": 5,
+      "basis": "X",
+      "total_duration_s": 3.6605017460318274,
+      "bare_operation_duration_s": 0.006653333333333333,
+      "extra_idle_s": 3.653848412698494,
+      "exact_any_output_error": 0.28435934204986746,
+      "outcome_probabilities": [
+        0.7156406579501325,
+        0.130458890000083,
+        0.0240513543812918,
+        0.1298490976684926
+      ],
+      "circuit_validation_samples": 100000
+    }
+  ],
+  "placement": "Both memories prepared at start, extra idle before remote CNOT, then physical readout. Same assigned primitive/optical noise and T2 as coded case. Two isolated nuclei plus two communication electrons.",
+  "limitations": "Selected eigenstate input, assigned mean timing and pure-dephasing storage. Padding placement specified, not a unique hardware comparator; no T1/leakage/calibration. Bare gate at matched total wall time, not equal physical resource count. No encoded-versus-unencoded claim until coded study uncertainty is evaluated."
+}

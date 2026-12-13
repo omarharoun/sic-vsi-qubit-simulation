@@ -1,0 +1,20 @@
+{
+  "source": "https://www.nature.com/articles/s44310-026-00118-4",
+  "reported_evidence": {
+    "platform": "Electron-irradiated a-plane SiC, V2 in triangular suspended waveguide with broadband reflector and tapered-fiber interface.",
+    "fabrication": "Electron-beam patterning, nickel mask, SF6 reactive-ion etching, Faraday-cage angled release.",
+    "measured_PLE_saturation_kcps": 103.8,
+    "CRC_conditioned_counts_kcps_approx": 125,
+    "readout_fidelity_above_98pct": "Theoretical prediction, not demonstrated electron single-shot readout.",
+    "detected_channel": "Phonon-sideband photons during resonant PLE.",
+    "stability": "High-power/repump spectral jumps exceed2GHz; reduced drive improves stability."
+  },
+  "architecture_decision": "Relevant V2 fabrication branch. Do not import PL6 process metrics, interpret fluorescence counts as ZPL link photons, or treat projected readout as a calibrated channel.",
+  "required_reconciliation": [
+    "Separate spectral branches and collection/filter/detector reference planes in efficiency accounting.",
+    "Record CRC acceptance and duty cycle alongside conditional counts.",
+    "Measure indistinguishability and herald rate at the same drive/repump settings used for collection.",
+    "Qualify data/readout nuclear register after photonic fabrication."
+  ],
+  "limits": "A fabricated emitter-photon interface is not a repeatable full operating cell or foundry-scale yield demonstration. No assigned300Hz link or1e-4 readout error is replaced."
+}

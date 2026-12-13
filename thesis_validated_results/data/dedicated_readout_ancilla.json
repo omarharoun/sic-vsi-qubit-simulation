@@ -1,0 +1,40 @@
+{
+  "scope": "Ideal electron measurement through dedicated nuclear ancilla; no optical model.",
+  "rows": [
+    {
+      "distance": 3,
+      "cells": 50,
+      "data_or_syndrome_nuclei": 50,
+      "dedicated_readout_nuclei": 50,
+      "electrons": 50,
+      "total_physical_qubits": 150,
+      "previous_total": 100,
+      "choi_samples": 512,
+      "missing_copy_negative_control": true
+    },
+    {
+      "distance": 5,
+      "cells": 146,
+      "data_or_syndrome_nuclei": 146,
+      "dedicated_readout_nuclei": 146,
+      "electrons": 146,
+      "total_physical_qubits": 438,
+      "previous_total": 292,
+      "choi_samples": 512,
+      "missing_copy_negative_control": true
+    },
+    {
+      "distance": 7,
+      "cells": 290,
+      "data_or_syndrome_nuclei": 290,
+      "dedicated_readout_nuclei": 290,
+      "electrons": 290,
+      "total_physical_qubits": 870,
+      "previous_total": 580,
+      "choi_samples": 512,
+      "missing_copy_negative_control": true
+    }
+  ],
+  "interpretation": "Mapping and destructive electron reset reproduce ideal measurement outcomes and remote-CNOT Choi channel; arbitrary input including reference entanglement is covered in the ideal circuit.",
+  "limits": "Ancilla reset and measurement remain ideal placeholders. No physical repetitive-readout expansion, latency, nuclear spectator disturbance, correlated optical noise, joint register yield or FT proof. Counts assume one dedicated readout nucleus in every existing isolated cell, not an optimized allocation."
+}

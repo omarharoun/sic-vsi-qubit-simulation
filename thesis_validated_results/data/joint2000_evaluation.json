@@ -1,0 +1,42 @@
+{
+  "scope": "Paired evaluation of complete-operation random-timing decoder predictions.",
+  "study": "study2000",
+  "shots": 2000,
+  "summary": {
+    "conditioned": {
+      "known_failures": 128,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.051076025850345826,
+        0.07892892436712987
+      ],
+      "unknown_mass_interval": [
+        0,
+        0.0025343699556337933
+      ]
+    },
+    "mean_model": {
+      "known_failures": 130,
+      "unknown": 0,
+      "optimal": 2000,
+      "known_failure_interval": [
+        0.051974862244414374,
+        0.08002515353234194
+      ],
+      "unknown_mass_interval": [
+        0,
+        0.0025343699556337933
+      ]
+    }
+  },
+  "improved": 3,
+  "worsened": 1,
+  "paired_two_sided_exact_p": 0.625,
+  "empirical_conditioned_minus_mean_failure_bounds": [
+    -0.001,
+    -0.001
+  ],
+  "interval_scope": "Four Bonferroni exact binomial intervals jointly at least95%, including unresolved mass. Paired test withheld if either decoder has unresolved trials.",
+  "limitations": "20-shot integration is not a performance estimate. Larger study is still assigned-noise selected-input simulation. Timing-aware model requires accessible timestamp records. No physical latency, complete calibrated channels, universal operation or distance scaling qualification."
+}

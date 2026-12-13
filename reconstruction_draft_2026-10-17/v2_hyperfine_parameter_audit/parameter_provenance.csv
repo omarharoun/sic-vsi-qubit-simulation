@@ -1,0 +1,70 @@
+id,category,parameter,value,unit,provenance,source_key,source_location,note
+H1,hamiltonian,nuclear hyperfine A_zz on-axis 29Si Si1,-4.8,MHz,MEASURED,K25,"p.2-3, Table I",also A_par = -4811.8 kHz; site z ~ +5.04 A; unique for the k-site
+H2,hamiltonian,K25 register components with abs(A_par)>20 kHz,Si1 -4811.8; Si2 545.4; Si3 -162.9; Si4 -123.0; Si12 -66.7; Si5 25.9; Si9 -25.3; C1 -21.7; Si6 20.2,kHz,MEASURED,K25,Table I,"9 nuclei; stated values, not re-fit here"
+H3,hamiltonian,K25 localized nuclei count,25,count,MEASURED,K25,p.2,localization does not imply 25 interchangeable computational qubits
+H4,hamiltonian,strong-nucleus hyperfine A_zz (H24 SiII),8.660 +/- 0.003,MHz,FITTED / spectroscopically extracted and reported,H24v3 (current/latest arXiv version),"Table 1, Appendix B (arXiv HTML)","SiII 29Si; Azz = 8.660 +/- 0.003 MHz as reported; classify as extracted/fitted spectroscopic parameter, not as a two-qubit gate metric"
+H5,hamiltonian,strong-nucleus hyperfine (L24 in-plane NNN 29Si),~8,MHz,MEASURED,L24,"p.3, Fig.",approximate from text
+H6,hamiltonian,L24 readout nucleus species,NNN in-plane 29Si (not on-axis Si1),-,MEASURED,L24,p.3,
+H7,hamiltonian,DDRF addressable hyperfine bound,abs(A_par) > 20,kHz,MEASURED,K25,p.3-4,operating condition for DDRF addressing
+H8,hamiltonian,transverse hyperfine A_zx / A_perp,not used; neglected in DDRF,-,UNSPECIFIED,K25,SM p.13,U5; K25 calls an optimized gate further work; error unquantified
+H9,hamiltonian,conditional phase during finite selective MW pulse,not modelled,-,UNSPECIFIED,-,V2_GATE_IMPLEMENTATION_AUDIT.md sec.3 chk3,U6
+H10,hamiltonian,DFT-predicted hyperfine values backing register assignment,present in K25 ref [54],-,DFT-PREDICTED (unread),K25 ref [54],FABRICATION_ROUTE_AUDIT.md sec.3,reference not read locally; unverified
+H11,hamiltonian,nuclear electric quadrupole,not applicable (29Si and 13C are I=1/2),-,-,K25; L24; S24,-,no first-order quadrupole term used
+E1,hamiltonian,electron level structure,S=3/2 quartet; |0>=ms -3/2 |1>=ms -1/2,-,MEASURED,K25,"p.3, SM p.13",working pair; basis differs from v2_physical_link_audit ordering
+E2,hamiltonian,V2 zero-field splitting D E,not reported,-,MISSING,-,not in K25/H24/L24/S24 notes,
+E3,hamiltonian,electron g-tensor / g-factor,not reported,-,MISSING,-,not in K25/H24/L24/S24 notes,
+E4,hamiltonian,operating magnetic field,0.196 T||c (K25); 0.14 T (H24); 942 G (L24); 0.21 T sample B (S24),T / G,MEASURED,K25; H24; L24; S24,K25 p.2; H24 p.4; L24 p.2 Fig.2b; S24 SM,do not merge into one operating point
+E5,hamiltonian,local link-model field example,5,mT,ASSUMED,v2_physical_link_audit_20261008.json,operating_conditions,theoretical example; explicitly not the readout/register field
+P1,pulse,CNOT(E n) weak nuclei DDRF structure,(tau-pi-2tau-pi-tau)^(N/2); RF during 2tau; dphi=pi+(w0+w1-2w_rf)tau; theta_N=+-N Omega_eff tau,-,MEASURED,K25,"p.3, SM p.13, Fig.2a",theta_N=+-pi/2 gives CNOT up to nuclear global phase
+P1b,pulse,DDRF interpulse spacing 2tau,40,us,MEASURED,K25,p.3,matches silicon spin-bath Larmor frequency
+P2,pulse,DDRF N Omega_eff MW pi time t_pi,not given,-,UNSPECIFIED,K25,Fig.2e/f,U1; axes are RF amp (arb.u)
+P3,pulse,DDRF sign s and nuclear phase phi=N phi_acc,formulae only,-,UNSPECIFIED,K25,SM p.13,U2
+P4,pulse,native DDRF block duration,2 N tau + N t_pi,-,INFERRED,V2_GATE_IMPLEMENTATION_AUDIT.md,sec.4,N and t_pi unspecified; excludes Fig.2a electron pi/2 brackets
+P5,pulse,CVOT(n E) strong nuclei selective MW pi pulses,<= 1.5 us (L24 inferred bound),us,INFERRED / UNSPECIFIED,L24,"p.3, Fig.3a",H24 CnNOTe = two selective MW pi pulses; K25/H24 MW durations unspecified
+P6,pulse,CNOT(E n) strong nuclei electron-selective RF,not given,-,UNSPECIFIED,L24,Figs.2c 3a,L24 RF4 swap; K25 Fig.2d V2->Si1
+P7,pulse,strong-nucleus RF pi (H24 SiII),period 108.4 +/- 0.3 us => pi ~54,us,FITTED,H24,Fig.3a,digitised; +/-0.3 us is fit uncertainty only; not a CNOT duration
+P8,pulse,electron Hadamards in compiled bus,H = Ry(pi/2) Z; 4 per bus,-,UNSPECIFIED,V2_GATE_IMPLEMENTATION_AUDIT.md,sec.3,duration unspecified
+P9,pulse,complete CNOT either direction,not reported,-,UNSPECIFIED (MISSING),K25; H24; L24,-,U12/G12; no V2 e-n two-qubit gate fidelity exists in sources read
+P10,pulse,complete serial bus T_bus,t_pi/2 n(A start)+2 T_DDRF A+T_DDRF B+4 t_H E+t_pi/2 n(A end)+t_pi/2 n(B end)+sum g_k,-,UNSPECIFIED,V2_GATE_IMPLEMENTATION_AUDIT.md,sec.4,no value assigned; every term to be measured
+P11,pulse,pulse envelope / DRAG / shaping,none reported,-,MISSING,-,-,
+C1,calibration,DDRF RF amplitude calibration,arbitrary units,-,MEASURED,K25,Fig.2e/f,relative calibration only
+C2,calibration,bus circuit identity,CNOT(A E)CNOT(E B)CNOT(A E) with E=|0> = CNOT(A B),-,ASSUMED,V2_GATE_IMPLEMENTATION_AUDIT.md,sec.2,ideal decomposition via verify_bus_gate.py
+C3,calibration,electron reset (K25),optical pumping + selective MW; duration/fidelity unspecified,-,UNSPECIFIED,K25,p.3,after Si1 initialisation
+C4,calibration,electron reset (L24),"50 us, 99% (+3/2 or +1/2 via A1/A2 laser + MW1A and MW1B)",us / %,MEASURED,L24,p.2,different pair; estimator unstated
+C5,calibration,electron pump (L24),10 us A2 pump; >98.5% within 1.5 us,us / %,MEASURED,L24,"p.2, Fig.3b",
+C6,calibration,electron reset (H24),resets into +-1/2 manifold (population only),-,MEASURED,H24,p.2,pair sign unresolved
+C7,calibration,RF rotation axes + nuclear frame propagation,not measured,-,UNSPECIFIED,V2_GATE_IMPLEMENTATION_AUDIT.md,U13,needed for equatorial pi/2 bus form and zero-duration virtual Z
+C8,calibration,DDRF neglected A_zx error,further work,-,UNSPECIFIED,K25,SM p.13,U5
+C9,calibration,leakage out of S=3/2 working pair,not measured,-,MISSING,V2_GATE_IMPLEMENTATION_AUDIT.md,U11,
+N1,noise,V2 electron T1,22 +/- 3,s,MEASURED,K25,p.2,bulk
+N2,noise,V2 electron Hahn T2,192 +/- 2 (text) vs 197 +/- 2 (figure),us,MEASURED,K25,"p.2, Fig.1c",
+N3,noise,V2 electron DD XY-16 T2,2.5 +/- 0.1,ms,MEASURED,K25,p.2,not coherence during control
+N4,noise,V2 electron T2*,~0.8,us,MEASURED,L24,p.2,bulk+SIL
+N5,noise,V2 electron Hahn T2 (diode),0.4,ms,MEASURED,S24,p.5; SM Fig.S4,preserved under -30 V; SAME-SAMPLE SIL A sample B
+N6,noise,on-axis Si1 nuclear Hahn T2,348 +/- 19,ms,MEASURED,K25,"p.2, Fig.1c",light during measurement not stated
+N7,noise,nuclear Hahn T2 (diode),70 (main) vs 13C 63 +/- 4 (arXiv SM),ms,MEASURED (inconsistent),S24,p.5; SM,species and value unresolved
+N8,noise,nuclear Ramsey T2*,7.4 +/- 0.4 (H24); 9.9 +/- 1.2 (L24),ms,MEASURED,H24; L24,p.3; p.2,
+N9,noise,nuclear T1 without readout,no decay to 1 s (H24); >> 1 s (L24),s,MEASURED,H24; L24,SM III; p.2,
+N10,noise,nuclear X/Y coherence under repeated electron optical cycling,none,-,MISSING,-,NUCLEAR_READOUT_AUDIT.md sec.1.4,M6; operating-memory channel
+N11,noise,electron coherence during DDRF / over bus idle gaps,none,-,MISSING,V2_GATE_IMPLEMENTATION_AUDIT.md,U7,
+F1,noise,K25 bright/dark flips under readout,0.9 +/- 0.2 / 0.18 +/- 0.2 (main) vs 0.18/0.85 (SM eqs),Hz,MEASURED (inconsistent),K25,p.2; SM Fig.S2,direction unresolved
+F2,noise,H24 flip rates,gamma0=8 +/- 2; gamma1=100 +/- 10,Hz,MEASURED,H24,p.3,at 15 us 20 nW
+F3,noise,L24 flip rate,7.7e-4,per cycle,MEASURED,L24,-,
+R1,readout,K25 nuclear SSR readout,"99.99% (N=1500, ~7 ms)",%,MEASURED (value only),K25,"p.2, Fig.1b",estimator and acceptance unspecified; bulk 6 K 0.196 T
+R2,readout,H24 readout,92% at eta=100% (maximum-likelihood estimate); 99.5% achievable at eta=10% success (postselected/model-estimated); 99% dark-state preparation,readout fidelity / preparation fidelity,FITTED / MODEL-ESTIMATED readout performance; not gate fidelity,H24v3 (current/latest arXiv version),"Sec. II Results; bulk V2, <10 K, B approx. 0.14 T",99.5% refers to postselected readout with 10% success efficiency; not deterministic readout and not gate fidelity
+R3,readout,L24 readout,88.05 +/- 0.14 raw; 98.15 +/- 0.07 selected; 99.52/99.50 dual-step at 89.77/89.82% success,%,MEASURED (selected),L24,Figs.3d-4,1.13 ms readout; 1.24 ms incl init
+R4,readout,S24 diode SSR/CRC,>99% (mu+3sigma) at >=50% events; CRC 60.4% (-30 V) vs 35% (0 V),%,MEASURED,S24,"p.6, Fig.4",threshold confidence not a confusion matrix
+X1,proxy,weakly coupled electron-nuclear gate fidelity,97 +/- 1 (at k=6),%,MEASURED,B20,"NUCLEAR_READOUT_AUDIT.md sec.1.5, G8",divacancy not V2; isotopically purified SiC; SI not read
+X2,proxy,C(+-1)NOT_n gate duration,12.7,us,MEASURED,B20,p.3,divacancy not V2
+X3,proxy,electron single-qubit randomized benchmarking,99.984 +/- 0.001,%,MEASURED,B20,p.6,divacancy not V2
+X4,proxy,single selective MW pi pulse fidelity,96.7 +/- 0.4,%,MEASURED,L24,p.2,V2; a single pulse not a CNOT; limited by T2* ~0.8 us
+X5,proxy,nuclear initialisation by swap,~93 +/- 0.5,%,MEASURED,L24,p.2,V2; ODMR peak disappearance
+X6,proxy,spin-photon entanglement fidelity,75.7 +/- 1.5 (est max 90),%,MEASURED,F23,p.4,V1 not V2; not a local gate
+X7,proxy,signed electron initialisation,99 in 50 us,%,MEASURED,L24,p.2,V2
+A1,assigned,nuclear and buffer T2 and link rate,nuclear_T2=10 s; buffer_T2=1 s; link=300 Hz,s / Hz,ASSUMED,explicit_cnot_timed_branch_validation.json; scalable_complete_timed.json,-,not jointly qualified
+A2,assigned,optical error and gate/readout timing,1e-4; 100 us CZ; 1 ms readout,- / us / ms,ASSUMED,DRAFT_reconstruction_survey_and_proposals.md,sec.7,assigned baseline
+A3,assigned,electron readout 1 ms and report flip 1e-4,0.001 s; 1e-4,-,ASSUMED,readout_assumption_provenance.json,-,assigned pair not validated together on a same-device instrument
+A4,assigned,spectator phase budget,0.01 at 95% attempt quantile,-,ASSUMED,two_cell_requirements_20261008.json,-,illustrative design budget not fault tolerance
+A5,assigned,H24 switching rates as an instrument,"dark {8,2}; bright {100,10} Hz; acceptance [[0.92,1.0],[0.995,0.1]]",Hz,ASSUMED,readout_instrument_compatibility.json,-,source-specific not a V2 gate
+A6,assigned,bus 100 us primitive duration,100,us,ASSUMED,V2_GATE_IMPLEMENTATION_AUDIT.md,sec.4,sensitivity assumption
+A7,assigned,Pauli/Markovian layer-lumped gate noise; no leakage or coherent error,-,-,ASSUMED,scalable_* / *_timed* JSON scopes,-,

@@ -1,0 +1,32 @@
+{
+  "scope": "All four fixed branches passed ideal-sequence, record-map and 4096 ideal-sample checks. Does not establish noisy performance.",
+  "branches": [
+    {
+      "basis": "Z",
+      "followup": 0,
+      "total_duration_s": 1.5257865608465615,
+      "source": "logical_zero_cnot_f0_timed_mean.json"
+    },
+    {
+      "basis": "Z",
+      "followup": 1,
+      "total_duration_s": 1.8623665608465618,
+      "source": "logical_zero_cnot_f1_timed_mean.json"
+    },
+    {
+      "basis": "X",
+      "followup": 0,
+      "total_duration_s": 1.5268965608465617,
+      "source": "logical_plus_cnot_f0_timed_mean.json"
+    },
+    {
+      "basis": "X",
+      "followup": 1,
+      "total_duration_s": 1.863476560846562,
+      "source": "logical_plus_cnot_f1_timed_mean.json"
+    }
+  ],
+  "assigned_nuclear_T2_s": 10,
+  "assigned_buffer_T2_s": 1,
+  "assigned_link_rate_Hz": 300
+}

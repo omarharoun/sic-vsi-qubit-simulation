@@ -1,0 +1,31 @@
+{
+  "scope": "Ideal ancilla preparation before Bell generation, replacing direct nuclear reset by electron reset plus three-CX SWAP and electron reset.",
+  "rows": [
+    {
+      "distance": 3,
+      "initial_ancilla_states_checked": 3,
+      "samples_per_state": 512,
+      "ancilla_direct_resets": 0,
+      "extra_CX_per_remote_CNOT": 8,
+      "extra_electron_resets_per_remote_CNOT": 4
+    },
+    {
+      "distance": 5,
+      "initial_ancilla_states_checked": 3,
+      "samples_per_state": 512,
+      "ancilla_direct_resets": 0,
+      "extra_CX_per_remote_CNOT": 8,
+      "extra_electron_resets_per_remote_CNOT": 4
+    },
+    {
+      "distance": 7,
+      "initial_ancilla_states_checked": 3,
+      "samples_per_state": 512,
+      "ancilla_direct_resets": 0,
+      "extra_CX_per_remote_CNOT": 8,
+      "extra_electron_resets_per_remote_CNOT": 4
+    }
+  ],
+  "interpretation": "Works for initially dirty or entangled ancillas without resetting occupied data. Each of two endpoints adds three preparation CX plus one measurement-copy CX. Counts relative to direct electron measurement include one extra preparation reset and one post-copy reset per endpoint.",
+  "limits": "Ancilla M remains an ideal repetitive-readout placeholder. Extra gate directions require calibrated controls; no timing/noise/yield assertion. Electron resets and optical readout may disturb both nuclei. Prepared ancilla must survive Bell attempts, a new operating-memory requirement."
+}

@@ -1,0 +1,526 @@
+{
+  "status": "PASS",
+  "scope": "Identifiability and synthetic calibration for the effective optical Node.\n\nAll numbers are synthetic; state classification, preparation, phase and control\nare ideal/calibrated assumptions. A known incident-photon detector reference and\nindependent total-radiative branching reference are prerequisites, not claimed\navailable experiments. Time uses an arbitrary common unit. No hardware fit.\n",
+  "seed": 20261009,
+  "prior_artifact": "measurement_identifiability.json concerns three-nucleus tomography and is preserved separately",
+  "time_unit": "arbitrary common synthetic unit; laboratory delay records must specify physical units",
+  "outcome_order": {
+    "postpulse": [
+      "dark",
+      "bright",
+      "M",
+      "L"
+    ],
+    "fringe": [
+      "X+",
+      "X-",
+      "M",
+      "L"
+    ],
+    "photon": [
+      "no_click",
+      "click"
+    ],
+    "background": [
+      "no_click",
+      "click"
+    ],
+    "detector_reference": [
+      "no_click",
+      "click"
+    ],
+    "radiative_reference": [
+      "other",
+      "radiative"
+    ],
+    "delay_0.4": [
+      "dark",
+      "bright",
+      "M",
+      "L"
+    ],
+    "delay_1.5": [
+      "dark",
+      "bright",
+      "M",
+      "L"
+    ]
+  },
+  "training_shots": {
+    "postpulse": 14000,
+    "fringe": 18000,
+    "photon": 24000,
+    "background": 40000,
+    "detector_reference": 22000,
+    "radiative_reference": 16000,
+    "delay_0.4": 25000,
+    "delay_1.5": 25000
+  },
+  "parameter_order": [
+    "excitation",
+    "flip_return",
+    "shelving",
+    "leakage",
+    "radiative",
+    "collection",
+    "recovery_rate",
+    "return_dark",
+    "return_bright",
+    "detector_efficiency",
+    "background_mean"
+  ],
+  "identifiability": {
+    "rank_without_radiative_reference": 10,
+    "rank_with_reference": 11,
+    "local_jacobian_singular_values": [
+      [
+        2.8377311411703294,
+        2.0288910615063958,
+        1.493581917704549,
+        1.3055316825762169,
+        1.0611491769766603,
+        0.8254971912326028,
+        0.43553893142305067,
+        0.11053330273979445,
+        0.06098812052799897,
+        0.03045477638516244,
+        1.0886177469609281e-12
+      ],
+      [
+        2.8377316392511975,
+        2.032983901288426,
+        1.4935826259186955,
+        1.4208385534609664,
+        1.3006071195593458,
+        1.0611458127492077,
+        0.8250306596686781,
+        0.40974831061858014,
+        0.11053330273908805,
+        0.060988120527869644,
+        0.03045477638516205
+      ]
+    ],
+    "null_direction": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      -0.3529411764705882,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "exact_equivalent_parameters": [
+      0.82,
+      0.08,
+      0.12,
+      0.03,
+      0.7200000000000001,
+      0.22666666666666666,
+      1.4,
+      0.55,
+      0.35,
+      0.73,
+      0.015
+    ],
+    "coarse_collected_photon_and_spin_channel_equivalence_error": 1.1102230246251565e-16,
+    "explanation": "dr=1, dc=-c/r, dpreserve=-1; q*r*c and all measured populations/coherences stay fixed without independent r calibration",
+    "boundary_caveat": "Interior rank proof only; q=0, m=0, zero detector efficiency or absent delayed return can destroy identifiability"
+  },
+  "exact_reconstruction_max_error": 3.885780586188048e-16,
+  "optimizer": {
+    "success": true,
+    "iterations": 39,
+    "mean_negative_log_likelihood": 0.4754346931611707
+  },
+  "second_start_max_parameter_difference": 1.286044500226069e-06,
+  "synthetic_fit": [
+    {
+      "parameter": "excitation",
+      "truth": 0.82,
+      "estimate": 0.81171307754232,
+      "conservative_interval": [
+        0.7918703001790088,
+        0.8300893959874683
+      ]
+    },
+    {
+      "parameter": "flip_return",
+      "truth": 0.08,
+      "estimate": 0.08037145188963116,
+      "conservative_interval": [
+        0.07219545720246633,
+        0.0932282521641032
+      ]
+    },
+    {
+      "parameter": "shelving",
+      "truth": 0.12,
+      "estimate": 0.12287618950970433,
+      "conservative_interval": [
+        0.11547678335891466,
+        0.1425186578194397
+      ]
+    },
+    {
+      "parameter": "leakage",
+      "truth": 0.03,
+      "estimate": 0.028689119445466264,
+      "conservative_interval": [
+        0.022262429162347403,
+        0.0337837847836283
+      ]
+    },
+    {
+      "parameter": "radiative",
+      "truth": 0.68,
+      "estimate": 0.6771875489468849,
+      "conservative_interval": [
+        0.6649546518522655,
+        0.6892536312107842
+      ]
+    },
+    {
+      "parameter": "collection",
+      "truth": 0.24,
+      "estimate": 0.24544239246760788,
+      "conservative_interval": [
+        0.21247764832442226,
+        0.2824948236046214
+      ]
+    },
+    {
+      "parameter": "recovery_rate",
+      "truth": 1.4,
+      "estimate": 1.4538509484130167,
+      "conservative_interval": [
+        1.2787844974087834,
+        1.644443137117989
+      ]
+    },
+    {
+      "parameter": "return_dark",
+      "truth": 0.55,
+      "estimate": 0.5431660972534975,
+      "conservative_interval": [
+        0.33366709271516015,
+        0.7534874733557029
+      ]
+    },
+    {
+      "parameter": "return_bright",
+      "truth": 0.35,
+      "estimate": 0.3652733748849796,
+      "conservative_interval": [
+        0.16513568856773764,
+        0.6622234618194596
+      ]
+    },
+    {
+      "parameter": "detector_efficiency",
+      "truth": 0.73,
+      "estimate": 0.7398576605283772,
+      "conservative_interval": [
+        0.7293798053847061,
+        0.7500757793718018
+      ]
+    },
+    {
+      "parameter": "background_mean",
+      "truth": 0.015,
+      "estimate": 0.014986730186403119,
+      "conservative_interval": [
+        0.013053443354262041,
+        0.017110475790652047
+      ]
+    }
+  ],
+  "derived": {
+    "preserve_return_truth": 0.08999999999999997,
+    "preserve_return_estimate": 0.09087569020831332,
+    "preserve_return_bounds": [
+      0.041215674022044624,
+      0.12511067842400603
+    ],
+    "return_leak_bounds": [
+      0.008591127241296013,
+      0.20059455913924812
+    ]
+  },
+  "training_counts": {
+    "postpulse": [
+      933,
+      11296,
+      1458,
+      313
+    ],
+    "fringe": [
+      12365,
+      4546,
+      872,
+      217
+    ],
+    "photon": [
+      21283,
+      2717
+    ],
+    "background": [
+      39405,
+      595
+    ],
+    "detector_reference": [
+      5638,
+      16362
+    ],
+    "radiative_reference": [
+      5165,
+      10835
+    ],
+    "delay_0.4": [
+      2170,
+      20789,
+      1346,
+      695
+    ],
+    "delay_1.5": [
+      2870,
+      21060,
+      292,
+      778
+    ]
+  },
+  "training_exact_probability_intervals": {
+    "postpulse": [
+      [
+        0.05992868346223439,
+        0.07382468402635273
+      ],
+      [
+        0.7957179122413437,
+        0.8176660970116887
+      ],
+      [
+        0.0958560533489772,
+        0.11285629234858917
+      ],
+      [
+        0.018479806376586756,
+        0.026752375797794773
+      ]
+    ],
+    "fringe": [
+      [
+        0.6755063049760713,
+        0.6982262551354539
+      ],
+      [
+        0.24201391442009018,
+        0.2633041652284329
+      ],
+      [
+        0.043357812899539105,
+        0.053910165293433183
+      ],
+      [
+        0.009562963300666215,
+        0.014960574119423864
+      ]
+    ],
+    "photon": [
+      [
+        0.8799432684109987,
+        0.8933972466216835
+      ],
+      [
+        0.1066027533783165,
+        0.12005673158900132
+      ]
+    ],
+    "background": [
+      [
+        0.9830350770583894,
+        0.9870313833427992
+      ],
+      [
+        0.012968616657200897,
+        0.016964922941610568
+      ]
+    ],
+    "detector_reference": [
+      [
+        0.24668304921752146,
+        0.2660291438672019
+      ],
+      [
+        0.7339708561327982,
+        0.7533169507824786
+      ]
+    ],
+    "radiative_reference": [
+      [
+        0.310746368789216,
+        0.3350453481477345
+      ],
+      [
+        0.6649546518522655,
+        0.6892536312107842
+      ]
+    ],
+    "delay_0.4": [
+      [
+        0.08106582844196482,
+        0.09278330412938557
+      ],
+      [
+        0.8236792653041275,
+        0.8392410617477695
+      ],
+      [
+        0.04927349427132655,
+        0.05867582594126804
+      ],
+      [
+        0.024512266659376995,
+        0.03137339232017035
+      ]
+    ],
+    "delay_1.5": [
+      [
+        0.10828530989046868,
+        0.12154681144678446
+      ],
+      [
+        0.8347210577938234,
+        0.84987272100417
+      ],
+      [
+        0.009577825228267601,
+        0.014078810642963875
+      ],
+      [
+        0.027639654250111462,
+        0.034883876324822795
+      ]
+    ]
+  },
+  "heldout": {
+    "heldout_delay_0.9": {
+      "counts": [
+        1282,
+        10010,
+        330,
+        378
+      ],
+      "synthetic_truth": [
+        0.10436864408583241,
+        0.8360709553273479,
+        0.027911556207577404,
+        0.03164884437924225
+      ],
+      "fitted_prediction": [
+        0.10477397970867261,
+        0.8383210447601581,
+        0.026953227566187832,
+        0.029951747964981446
+      ],
+      "empirical": [
+        0.10683333333333334,
+        0.8341666666666666,
+        0.0275,
+        0.0315
+      ],
+      "conservative_prediction_intervals": [
+        [
+          0.07802855540435659,
+          0.14623613556219672
+        ],
+        [
+          0.7865888457333496,
+          0.8942682627064086
+        ],
+        [
+          0.020815814566117547,
+          0.03742522706744993
+        ],
+        [
+          0.018166028690658868,
+          0.046372472485356184
+        ]
+      ],
+      "exact_observation_intervals": [
+        [
+          0.09890391106427357,
+          0.11514589852923603
+        ],
+        [
+          0.824235242008117,
+          0.8437728343562755
+        ],
+        [
+          0.023410005587503863,
+          0.032053299993817286
+        ],
+        [
+          0.02711707423943354,
+          0.03634193042568914
+        ]
+      ],
+      "all_intervals_overlap": true
+    },
+    "heldout_second_pulse_0.75": {
+      "counts": [
+        10805,
+        1195
+      ],
+      "synthetic_truth": [
+        0.9048706010006297,
+        0.09512939899937031
+      ],
+      "fitted_prediction": [
+        0.9029260542351847,
+        0.09707394576481529
+      ],
+      "empirical": [
+        0.9004166666666666,
+        0.09958333333333333
+      ],
+      "conservative_prediction_intervals": [
+        [
+          0.8770543945591742,
+          0.9237561500198143
+        ],
+        [
+          0.07624384998018571,
+          0.12294560544082575
+        ]
+      ],
+      "exact_observation_intervals": [
+        [
+          0.8923477654707141,
+          0.9080952728783303
+        ],
+        [
+          0.09190472712166971,
+          0.10765223452928582
+        ]
+      ],
+      "all_intervals_overlap": true
+    }
+  },
+  "uncertainty": "Bonferroni Clopper-Pearson marginal intervals use alpha=.025 for all training cells and alpha=.025 for all held-out cells. Monotone/worst-case interval propagation gives conservative parameter/prediction boxes, not Hessian or asymptotic ML confidence bars. Under independent fixed-shot multinomial experiments and the exact calibrated model, union coverage is at least95%; this synthetic realization is not a coverage study or hardware validation.",
+  "assumptions": [
+    "All values and counts are synthetic; shot budgets are examples, not laboratory power recommendations.",
+    "Fringe outcomes include M/L: C=P(X+)\u2212P(X\u2212)=sqrt(1\u2212q), with known phase and calibrated preparation/readout. Unknown SPAM contrast introduces another q degeneracy.",
+    "Detector reference supplies known incident single photons; unknown source brightness remains confounded with detector efficiency.",
+    "Threshold click frequencies alone cannot validate the assumed Poisson background or its independence; full count/time controls remain necessary.",
+    "Independent total-radiative reference directly estimates r conditional on excitation. Its experimental feasibility and systematics remain to be established.",
+    "All four state outcomes are classified with a calibrated confusion model, idealized here; M is one exponential reservoir, L absorbing.",
+    "Collection includes useful spectral fraction and arm transmission; detector efficiency and observed background are separate.",
+    "Training and held-out counts are disjoint but generated by the same synthetic model; agreement tests software consistency, not model validity on V2.",
+    "Two distinct optimizer starts agree; this is a numerical reproducibility check, not a general global-optimization certificate.",
+    "No pulse-phase, spectral-overlap, dead-time, nuclear-memory or two-node entanglement parameters are estimated by this single-node fit."
+  ]
+}

@@ -1,0 +1,699 @@
+{
+ "inputs_sha256": {
+  "outputs/transversal_distributed_extraction.stim": "61b2f14232926ba9a8049bdfe3a63ff0ad20d7516bba1636190b72e6d0d360e6",
+  "outputs/transversal_conditional_followup_distributed_local_followup.stim": "05eb15d2bfa119870b11fb4b576d361acc973fda42bf3314c457eab119091299",
+  "outputs/two_operation_distributed_f00.stim": "570fc3f1df17a857ed2b39f9c0070cf9c3f49786f38498865799ce82f2fc0b8a",
+  "outputs/two_operation_distributed_f01.stim": "2677ff76e53745c86198e8abcb45b9c18c635e2b3536842d7107969fd9fa7562",
+  "outputs/two_operation_distributed_f10.stim": "0d5a3cb56785038de1e2b2148ebd3484ff4949f9764f0dff1c148d9f60164e7d",
+  "outputs/two_operation_distributed_f11.stim": "4d8d0029d3acc760f9cb123147614e31960fb137bf16b746fc098376701388a8",
+  "outputs/distributed_boundary_records.json": "5ab706a622bb7324beefa134b7b51485a7eda019a7e28a4f3cd58c9d4c4169ec",
+  "outputs/cross_operation_detectors.json": "90c1217a35913311d64732d1f22638feeacd517d78e8b4e7671ee06196016ae3",
+  "outputs/residual_frame_transfer.json": "9cebf57804256e3b9c0b77e8e35d88e8a04097909bcba165f51680ec993e1ae8",
+  "outputs/two_operation_physical_f00.stim": "9451ec383dcfe23899b4fc9fa8102d6d169c50f71aba1e2725fce646221b82cf",
+  "outputs/two_operation_physical_f01.stim": "822eac31604eba5eeb9bcf398bf91af9403e41beb2cc99124fab48baec045b59",
+  "outputs/two_operation_physical_f10.stim": "be8d40f915c4131b3c80741d079069ff4a1056c07b0077ecc54d536810b8dd09",
+  "outputs/two_operation_physical_f11.stim": "ff2669ba9233fd90b8bb865dd8e3f3f5cf8d2e1d18f7d7cb4088eaa81c1ed884"
+ },
+ "checks": [
+  {
+   "check": 0,
+   "type": "X",
+   "support": [
+    0,
+    1
+   ]
+  },
+  {
+   "check": 1,
+   "type": "Z",
+   "support": [
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "check": 2,
+   "type": "X",
+   "support": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "check": 3,
+   "type": "Z",
+   "support": [
+    2,
+    5
+   ]
+  },
+  {
+   "check": 4,
+   "type": "Z",
+   "support": [
+    3,
+    6
+   ]
+  },
+  {
+   "check": 5,
+   "type": "X",
+   "support": [
+    3,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "check": 6,
+   "type": "Z",
+   "support": [
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "check": 7,
+   "type": "X",
+   "support": [
+    7,
+    8
+   ]
+  },
+  {
+   "check": 8,
+   "type": "X",
+   "support": [
+    9,
+    10
+   ]
+  },
+  {
+   "check": 9,
+   "type": "Z",
+   "support": [
+    9,
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "check": 10,
+   "type": "X",
+   "support": [
+    10,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "check": 11,
+   "type": "Z",
+   "support": [
+    11,
+    14
+   ]
+  },
+  {
+   "check": 12,
+   "type": "Z",
+   "support": [
+    12,
+    15
+   ]
+  },
+  {
+   "check": 13,
+   "type": "X",
+   "support": [
+    12,
+    13,
+    15,
+    16
+   ]
+  },
+  {
+   "check": 14,
+   "type": "Z",
+   "support": [
+    13,
+    14,
+    16,
+    17
+   ]
+  },
+  {
+   "check": 15,
+   "type": "X",
+   "support": [
+    16,
+    17
+   ]
+  }
+ ],
+ "B_rows": {
+  "0": [
+   0,
+   8
+  ],
+  "1": [
+   1
+  ],
+  "2": [
+   2,
+   10
+  ],
+  "3": [
+   3
+  ],
+  "4": [
+   4
+  ],
+  "5": [
+   5,
+   13
+  ],
+  "6": [
+   6
+  ],
+  "7": [
+   7,
+   15
+  ],
+  "8": [
+   8
+  ],
+  "9": [
+   1,
+   9
+  ],
+  "10": [
+   10
+  ],
+  "11": [
+   3,
+   11
+  ],
+  "12": [
+   4,
+   12
+  ],
+  "13": [
+   13
+  ],
+  "14": [
+   6,
+   14
+  ],
+  "15": [
+   15
+  ]
+ },
+ "layout": {
+  "f00": {
+   "records": 212,
+   "detectors": 212,
+   "segments": {
+    "base1": [
+     0,
+     96
+    ],
+    "base2": [
+     96,
+     192
+    ],
+    "end": [
+     192,
+     212
+    ]
+   },
+   "last_executed_extraction_op1": [
+    "base1",
+    3
+   ],
+   "boundary_detectors": [
+    96,
+    112,
+    104,
+    113,
+    120,
+    97,
+    121,
+    105,
+    98,
+    114,
+    106,
+    115,
+    122,
+    99,
+    123,
+    107
+   ],
+   "follow2_detectors_absolute": false
+  },
+  "f01": {
+   "records": 244,
+   "detectors": 244,
+   "segments": {
+    "base1": [
+     0,
+     96
+    ],
+    "base2": [
+     96,
+     192
+    ],
+    "follow2": [
+     192,
+     224
+    ],
+    "end": [
+     224,
+     244
+    ]
+   },
+   "last_executed_extraction_op1": [
+    "base1",
+    3
+   ],
+   "boundary_detectors": [
+    96,
+    112,
+    104,
+    113,
+    120,
+    97,
+    121,
+    105,
+    98,
+    114,
+    106,
+    115,
+    122,
+    99,
+    123,
+    107
+   ],
+   "follow2_detectors_absolute": true
+  },
+  "f10": {
+   "records": 244,
+   "detectors": 244,
+   "segments": {
+    "base1": [
+     0,
+     96
+    ],
+    "follow1": [
+     96,
+     128
+    ],
+    "base2": [
+     128,
+     224
+    ],
+    "end": [
+     224,
+     244
+    ]
+   },
+   "last_executed_extraction_op1": [
+    "follow1",
+    0
+   ],
+   "boundary_detectors": [
+    128,
+    144,
+    136,
+    145,
+    152,
+    129,
+    153,
+    137,
+    130,
+    146,
+    138,
+    147,
+    154,
+    131,
+    155,
+    139
+   ],
+   "follow2_detectors_absolute": false
+  },
+  "f11": {
+   "records": 276,
+   "detectors": 276,
+   "segments": {
+    "base1": [
+     0,
+     96
+    ],
+    "follow1": [
+     96,
+     128
+    ],
+    "base2": [
+     128,
+     224
+    ],
+    "follow2": [
+     224,
+     256
+    ],
+    "end": [
+     256,
+     276
+    ]
+   },
+   "last_executed_extraction_op1": [
+    "follow1",
+    0
+   ],
+   "boundary_detectors": [
+    128,
+    144,
+    136,
+    145,
+    152,
+    129,
+    153,
+    137,
+    130,
+    146,
+    138,
+    147,
+    154,
+    131,
+    155,
+    139
+   ],
+   "follow2_detectors_absolute": true
+  }
+ },
+ "determinism_abstract": {
+  "f00": [
+   212,
+   0
+  ],
+  "f01": [
+   244,
+   0
+  ],
+  "f10": [
+   244,
+   0
+  ],
+  "f11": [
+   276,
+   0
+  ]
+ },
+ "physical_expansion_side_check": {
+  "f00": {
+   "records": 1112,
+   "detectors": 212,
+   "deterministic": 324,
+   "random": 788,
+   "classically_controlled_ops": 900
+  },
+  "f01": {
+   "records": 1288,
+   "detectors": 244,
+   "deterministic": 372,
+   "random": 916,
+   "classically_controlled_ops": 1044
+  },
+  "f10": {
+   "records": 1288,
+   "detectors": 244,
+   "deterministic": 372,
+   "random": 916,
+   "classically_controlled_ops": 1044
+  },
+  "f11": {
+   "records": 1464,
+   "detectors": 276,
+   "deterministic": 420,
+   "random": 1044,
+   "classically_controlled_ops": 1188
+  }
+ },
+ "fault_supports": {
+  "f00": {
+   "faults": 176,
+   "mismatches": 0,
+   "first_mismatches": []
+  },
+  "f01": {
+   "faults": 176,
+   "mismatches": 0,
+   "first_mismatches": []
+  },
+  "f10": {
+   "faults": 228,
+   "mismatches": 0,
+   "first_mismatches": []
+  },
+  "f11": {
+   "faults": 228,
+   "mismatches": 0,
+   "first_mismatches": []
+  }
+ },
+ "negative_controls": {
+  "f00:no_previous_records": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 34,
+   "faults": 176
+  },
+  "f00:identity_instead_of_B": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 17,
+   "faults": 176
+  },
+  "f00:flag_records_instead_of_syndrome": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 50,
+   "faults": 176
+  },
+  "f01:no_previous_records": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 34,
+   "faults": 176
+  },
+  "f01:identity_instead_of_B": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 17,
+   "faults": 176
+  },
+  "f01:flag_records_instead_of_syndrome": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 50,
+   "faults": 176
+  },
+  "f10:no_previous_records": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 88,
+   "faults": 228
+  },
+  "f10:identity_instead_of_B": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 44,
+   "faults": 228
+  },
+  "f10:flag_records_instead_of_syndrome": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 104,
+   "faults": 228
+  },
+  "f10:stale_base1_round3_after_followup": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 86,
+   "faults": 228
+  },
+  "f11:no_previous_records": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 88,
+   "faults": 228
+  },
+  "f11:identity_instead_of_B": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 44,
+   "faults": 228
+  },
+  "f11:flag_records_instead_of_syndrome": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 104,
+   "faults": 228
+  },
+  "f11:stale_base1_round3_after_followup": {
+   "dem_builds": true,
+   "ideal_4096_zero_events": true,
+   "fault_mismatches": 86,
+   "faults": 228
+  }
+ },
+ "physical_correction_offsets": {
+  "f10": {
+   "cases": 36,
+   "offset_rule_exact": 36,
+   "t1_consistent": 36,
+   "raw_t2_fires": 36,
+   "runtime_t2_quiet": 36,
+   "physical_residual_cleared": 36,
+   "frame_rule_residual_zero": 36,
+   "double_count_residual_nonzero": 36,
+   "software_frame_residual_zero": 36,
+   "prefollow_offset_rule_exact": 36,
+   "prefollow_offset_hits_follow1_only": 36,
+   "mid_round_tableau_equals_dem": 36
+  },
+  "f11": {
+   "cases": 36,
+   "offset_rule_exact": 36,
+   "t1_consistent": 36,
+   "raw_t2_fires": 36,
+   "runtime_t2_quiet": 36,
+   "physical_residual_cleared": 36,
+   "frame_rule_residual_zero": 36,
+   "double_count_residual_nonzero": 36,
+   "software_frame_residual_zero": 36,
+   "prefollow_offset_rule_exact": 36,
+   "prefollow_offset_hits_follow1_only": 36,
+   "mid_round_tableau_equals_dem": 36
+  }
+ },
+ "stabilizer_logical_corrections": {
+  "f00": {
+   "stabilizer_corrections_zero_offset": true,
+   "logical_corrections_evaluation_only": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "f01": {
+   "stabilizer_corrections_zero_offset": true,
+   "logical_corrections_evaluation_only": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "f10": {
+   "stabilizer_corrections_zero_offset": true,
+   "logical_corrections_evaluation_only": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "f11": {
+   "stabilizer_corrections_zero_offset": true,
+   "logical_corrections_evaluation_only": [
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "absolute_follow2": {
+  "cases": 36,
+  "exact": 36,
+  "new_op2_fault": "X12 at base2 round 2"
+ },
+ "recurrence_ambiguity": {
+  "check": 1,
+  "e1": [
+   "X0"
+  ],
+  "logical": [
+   "X0",
+   "X3",
+   "X6"
+  ],
+  "runtime_pattern_detectors": [
+   80,
+   112,
+   114
+  ],
+  "evaluation_rows_flipped_by_h3": [
+   17,
+   19
+  ]
+ },
+ "unpropagated_frame_wrong_cases": 18,
+ "CHECKS": {
+  "1a_16_checks_each_measured_identically_in_all_base_rounds": true,
+  "1b_followup_checks_equal_base_checks": true,
+  "1c_flags_deterministic_and_data_free_absent_faults": true,
+  "1d_checks_commute_independent_patch_local_4X4Z_per_patch": true,
+  "2a_B_independent_equals_baseline_transfer_columns": true,
+  "2b_baseline_serial_16_syndrome_16_flag_supports_match_independent_B": true,
+  "3a_f00_every_detector_matches_independent_map": true,
+  "3b_f00_endpoint_is_checks_plus_patch_local_L0_rows": true,
+  "3c_f00_baseline_json_boundary_records_match": true,
+  "3d_f00_sampler_slices_equal_base_segments": true,
+  "3a_f01_every_detector_matches_independent_map": true,
+  "3b_f01_endpoint_is_checks_plus_patch_local_L0_rows": true,
+  "3c_f01_baseline_json_boundary_records_match": true,
+  "3d_f01_sampler_slices_equal_base_segments": true,
+  "3a_f10_every_detector_matches_independent_map": true,
+  "3b_f10_endpoint_is_checks_plus_patch_local_L0_rows": true,
+  "3c_f10_baseline_json_boundary_records_match": true,
+  "3d_f10_sampler_slices_equal_base_segments": true,
+  "3a_f11_every_detector_matches_independent_map": true,
+  "3b_f11_endpoint_is_checks_plus_patch_local_L0_rows": true,
+  "3c_f11_baseline_json_boundary_records_match": true,
+  "3d_f11_sampler_slices_equal_base_segments": true,
+  "4a_all_records_deterministic_in_abstract_branches": true,
+  "4b_physical_counts_consistent": true,
+  "5a_f00_exact_fault_supports": true,
+  "5b_f00_flag_report_faults_local": true,
+  "5a_f01_exact_fault_supports": true,
+  "5b_f01_flag_report_faults_local": true,
+  "5a_f10_exact_fault_supports": true,
+  "5b_f10_flag_report_faults_local": true,
+  "5a_f11_exact_fault_supports": true,
+  "5b_f11_flag_report_faults_local": true,
+  "6a_every_wrong_map_passes_ideal_tests": true,
+  "6b_every_wrong_map_fails_fault_supports": true,
+  "7a_f10_offset_rule_and_triggers": true,
+  "7a_f11_offset_rule_and_triggers": true,
+  "7b_stabilizer_zero_offset_logical_offset_evaluation_only": true,
+  "7c_f11_absolute_follow2_needs_frame_subtraction_for_local_use": true,
+  "8a_recurring_pattern_three_hypotheses_runtime_identical": true,
+  "8b_hypotheses_differ_only_in_evaluation": true,
+  "9a_unpropagated_frame_wrong_for_18_spreading_paulis": true
+ },
+ "ALL_CHECKS_PASS": true,
+ "runtime_s": 2.8,
+ "scope": "Exact checks of the baseline code's distributed two-operation boundary record maps and of\nthe conditional-trigger / Pauli-frame / physical-correction-offset rules in\nDISTRIBUTED_BOUNDARY_TRIGGER_FRAME_AUDIT.md.\n\nScope: The baseline code's four FIXED follow-up branch circuits (ideal Stim circuits), with\ninjected Pauli faults, measurement flips and known Pauli corrections. Nothing\nhere samples noise or stochastic branch selection, so no noisy, adaptive or\nhardware validity is claimed. baseline code files are read as text only: no the baseline code\nmodule is imported and nothing is written to the baseline code folder.\nNeeds numpy and stim. Run: python distributed_boundary_trigger_frame_check.py\n"
+}

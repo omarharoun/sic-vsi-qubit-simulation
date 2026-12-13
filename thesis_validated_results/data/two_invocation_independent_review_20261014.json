@@ -1,0 +1,53 @@
+{
+  "status": "PASS_INDEPENDENT_REVIEW",
+  "date": "2026-10-14",
+  "reviewed_sources": [
+    "two_invocation_history_audit.py",
+    "history_composition_reference.py"
+  ],
+  "findings": [],
+  "conclusion": "No substantive correctness or scope issue found in the final bounded two-invocation implementation.",
+  "verified": [
+    "First-invocation failures terminate with first-qualified flags and unchanged subnormalized Choi blocks. Only first gate_success continues; all second terminal flags remain second-qualified.",
+    "Composition applies the supplied CPTP preparation and second conditional CP map to the output half of the first normalized Choi matrix. The factor d=4 in the direct contraction is correct; no branch normalization or probability-only multiplication occurs.",
+    "Each successful first history supplies its own detector residual reduced by the explicit preparation duration. Cached second ledgers depend on this exact residual pair, consistent with the declared time-homogeneous controller.",
+    "The preparation is explicitly a deterministic electron trace-and-prepare with a supplied CPTP data disturbance and duration. The data/reference state is retained; no physical data re-preparation is inferred from constructing a Choi representation.",
+    "Absolute stage clocks and cumulative finite-time guards are present. Positive-weight timing statements exclude retained zero-weight readout-unavailable branches.",
+    "The explicit Kraus-product comparison includes input-dependent branch probabilities, nonidentity amplitude-damping preparation and an entangled three-dimensional external reference. The algebraic Choi construction extends to arbitrary reference dimensions."
+  ],
+  "independent_execution": {
+    "action": "Imported and ran audit() once on final source without rewriting the source report.",
+    "runtime": "python",
+    "OPENBLAS_NUM_THREADS": 1,
+    "status": "PASS",
+    "largest_self_check_error": 1.1102230246251565e-16,
+    "retained_detector_two_success_probability": 0.12499999999999978,
+    "artificial_fresh_detector_two_success_probability": 0.24999999999999956,
+    "second_incoming_detector_states": [
+      [
+        0,
+        0.75
+      ],
+      [
+        0.75,
+        0
+      ]
+    ],
+    "synthetic_terminal_histories": 5,
+    "covered_checks": [
+      "Complete flagged trace preservation",
+      "History and flag sums",
+      "Input-dependent Kraus composition",
+      "External-reference marginal preservation",
+      "Stop without preparation after first failure",
+      "Invalid/non-TP preparation rejection",
+      "Cumulative-clock overflow rejection"
+    ]
+  },
+  "limits": [
+    "Preparation and the second-invocation callback are declared model inputs. A real fallible or electron/data-correlated reset requires its own joint instrument and qualification branches.",
+    "Caching by residual assumes all other second-invocation parameters are time-homogeneous and history-independent, as documented.",
+    "This finite synthetic composition does not establish laboratory timing, physical readout/local-pulse dynamics, unrestricted controller-history bounds, hardware qualification or fault tolerance.",
+    "No additional 49-case detector partition run was performed."
+  ]
+}

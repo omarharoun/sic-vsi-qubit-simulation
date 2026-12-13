@@ -1,0 +1,47 @@
+{
+  "scope": "analytical restricted noise; not hardware evidence",
+  "rows": [
+    {
+      "iid_component_error": 0.01,
+      "burst_probability": 0,
+      "single_state_marginal": 0.01,
+      "acceptance": 0.8600903336704239,
+      "output_error": 3.60876839653233e-05,
+      "iid_output_at_same_marginal": 3.60876839653233e-05
+    },
+    {
+      "iid_component_error": 0.01,
+      "burst_probability": 1e-06,
+      "single_state_marginal": 0.01000099,
+      "acceptance": 0.8600904735800902,
+      "output_error": 3.7250310390138495e-05,
+      "iid_output_at_same_marginal": 3.609851449337243e-05
+    },
+    {
+      "iid_component_error": 0.01,
+      "burst_probability": 0.0001,
+      "single_state_marginal": 0.010099,
+      "acceptance": 0.8601043246370568,
+      "output_error": 0.0001523484541617754,
+      "iid_output_at_same_marginal": 3.7181611062348984e-05
+    },
+    {
+      "iid_component_error": 0.01,
+      "burst_probability": 0.001,
+      "single_state_marginal": 0.01099,
+      "acceptance": 0.8602302433367535,
+      "output_error": 0.001198525205851635,
+      "iid_output_at_same_marginal": 4.805016925043888e-05
+    },
+    {
+      "iid_component_error": 0.01,
+      "burst_probability": 0.01,
+      "single_state_marginal": 0.0199,
+      "acceptance": 0.8614894303337196,
+      "output_error": 0.011643472256619611,
+      "iid_output_at_same_marginal": 0.0002934542077415557
+    }
+  ],
+  "injection_formula": "p+q/2-p*q",
+  "burst_only": "acceptance=1, output_error=burst_probability; no suppression"
+}

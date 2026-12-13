@@ -1,0 +1,71 @@
+{
+  "scope": "Reject unverified product-Y -> stabilizer-projection preparation as FT.",
+  "rows": [
+    {
+      "distance": 3,
+      "uniform_check_bits": 8,
+      "global_Y_equals_signed_logical_Y_times_checks": [
+        2,
+        4,
+        6,
+        7
+      ],
+      "relation_sign": 1,
+      "undetectable_initial_Z_locations": 9
+    },
+    {
+      "distance": 5,
+      "uniform_check_bits": 24,
+      "global_Y_equals_signed_logical_Y_times_checks": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        22,
+        23
+      ],
+      "relation_sign": 1,
+      "undetectable_initial_Z_locations": 25
+    },
+    {
+      "distance": 7,
+      "uniform_check_bits": 48,
+      "global_Y_equals_signed_logical_Y_times_checks": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        45,
+        46,
+        47
+      ],
+      "relation_sign": 1,
+      "undetectable_initial_Z_locations": 49
+    }
+  ],
+  "conclusion": "All stabilizer-check outcomes have the same uniform distribution for clean product-Y input and any single initial Z fault. Global Y is conserved by checks and distinguishes opposite logical-Y sectors after conditioning on the same reports. Any report-only Pauli correction that prepares +Y_L on clean input produces -Y_L for this fault. Repeating perfect stabilizer checks cannot expose that logical error.",
+  "limitations": "Rejects this specific unverified product-Y projection scheme, not all encoded-Y preparation. Assumes ideal projective stabilizer measurements and report-only Pauli correction; no hardware claim. Requires verified preparation/distillation or a different fault-tolerant resource construction."
+}

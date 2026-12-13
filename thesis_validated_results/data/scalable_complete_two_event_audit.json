@@ -1,0 +1,25 @@
+{
+  "scope": "Exhaustive up-to-two DEM mechanism ambiguity check at distance5.\nA conservative algebraic set; merged DEM mechanisms are not physical locations.\n",
+  "physical_preparation_included": true,
+  "rows": [
+    {
+      "distance": 5,
+      "basis": "Z",
+      "unique_mechanisms_including_identity": 2120,
+      "enumerated_pairs": 2248260,
+      "conflicting_adjacent_label_groups": 0,
+      "examples": [],
+      "witness_events": []
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "unique_mechanisms_including_identity": 2124,
+      "enumerated_pairs": 2256750,
+      "conflicting_adjacent_label_groups": 0,
+      "examples": [],
+      "witness_events": []
+    }
+  ],
+  "limitations": "No-fault, single and all two-mechanism XORs included. Conflicts require physical-location compatibility validation before claiming a realizable two-fault counterexample. No conflicts would only establish this selected signature criterion, not noisy preparation, higher-order d7 correction, hardware qualification or executable decoding."
+}

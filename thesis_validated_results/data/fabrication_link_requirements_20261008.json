@@ -1,0 +1,182 @@
+{
+  "date": "2026-10-08",
+  "scope": "Fabrication-to-link requirements reconciliation for a two-cell V2 experiment; a proposed qualification plan, not a fabrication recipe or fault-tolerant operating point.",
+  "decision": "Use a diode/SIL device as a local spin/readout reference and an a-plane waveguide/reflector as the candidate collection route. Retain the c-plane microdisk as a separate cavity-enhancement branch. Do not combine their best results into one measured cell. Laboratory capabilities and the physically verified optical protocol must settle the final fabrication choice.",
+  "source_records": [
+    {
+      "id": "S24",
+      "url": "https://arxiv.org/html/2410.09021v1",
+      "verified_today": "Main text and supplementary HTML, especially Fig. 2 and Fig. S4.",
+      "evidence": "Schottky/SIL work combines electrical, optical and spin functions. Coherence under bias is associated with sample B, SIL A; identity of all readout and charge-check panels is unresolved. Separate emitters establish line narrowing. Perpendicular V2 tuning is quadratic, 0.047 +/- 0.006 GHz/(MV/m)^2. Waveguide devices show shifts without demonstrated stabilization by the distant contact.",
+      "limits": "Same-sample evidence cannot automatically be promoted to all metrics on one emitter. Neither the full operating-memory channel nor a two-cell link is established by this source. Fixed recipe selection requires sample-specific provenance."
+    },
+    {
+      "id": "KR26",
+      "url": "https://www.nature.com/articles/s44310-026-00118-4",
+      "verified_today": "Fabrication, PLE and charge-resonance-check sections of the main text.",
+      "evidence": "A-plane waveguide/reflector fabrication uses electron-beam patterning, a nickel mask, reactive-ion etching and angled release. Resonant fluorescence is collected through a tapered-fiber interface; reported brightness is in the phonon sideband. Readout performance is modeled. Optical instability increases under stronger drive/repumping.",
+      "limits": "The collection device does not establish useful pulsed ZPL detection, complete cryogenic spin/register performance, optical-stepper transfer or array qualification yield. Its geometric reflector advantage also depends on emitter position in the interference field."
+    },
+    {
+      "id": "LU23",
+      "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.13.011005",
+      "verified_today": "Published article landing page and arXiv abstract; fabrication details reused from the existing local full-text audit.",
+      "evidence": "A SiC-on-insulator microdisk integrates optically coherent silicon vacancies, cavity enhancement and a pair of emitters coupled to one mode. The audited fabrication used electron-beam lithography and a bonded, thinned c-plane film.",
+      "limits": "Treat as cavity/optics evidence. The reviewed experiment does not supply the required operating nuclear register, gate/readout channels, per-device tuning stack or high-yield mature-lithography transfer."
+    },
+    {
+      "id": "LU20",
+      "url": "https://www.nature.com/articles/s41534-020-00310-0",
+      "verified_today": "Static Stark measurement and Fig. 3 caption.",
+      "evidence": "The 200 GHz static scan and 3.65 +/- 0.09 GHz/(MV/m) coefficient belong to h-site V1. The work also studies k-site V2 under modulation.",
+      "limits": "V2 modulation evidence does not make the V1 static tuning coefficient a measured V2 coefficient. It cannot validate the thesis's assumed symmetric V2 tuning range."
+    }
+  ],
+  "route_roles": [
+    {
+      "route": "Diode plus solid immersion lens",
+      "role": "Reference for local control, charge stabilization and readout qualification.",
+      "next_gate": "Identify one emitter and measure the entire allocated register and outcome-resolved readout under the proposed operating sequence.",
+      "caveat": "Serial FIB processing and a local-control reference do not establish a scalable photonic route."
+    },
+    {
+      "route": "A-plane waveguide with reflector and fiber interface",
+      "role": "Candidate cavity-free collection branch for the first two-cell comparison.",
+      "next_gate": "Measure useful-transition pulsed efficiency, pair interference and memory disturbance on the same processed emitters; separately qualify any added electrodes.",
+      "caveat": "Existing reference fabrication is EBL. A higher fluorescence count rate is not a measured entanglement rate."
+    },
+    {
+      "route": "C-plane SiC-on-insulator microdisk",
+      "role": "Alternative cavity enhancement branch when a joint emitter/cavity matching budget supports it.",
+      "next_gate": "Qualify spin/register survival after bonding, thinning and patterning; demonstrate usable emitter tuning and cavity registration together.",
+      "caveat": "Different orientation and processing require a separate material cohort; no causal comparison against the a-plane route without matched controls."
+    }
+  ],
+  "fabrication_to_measurement_map": [
+    {
+      "knob": "Irradiation/implantation route, dose and anneal ordering",
+      "link_effect": "Emitter count, charge traps, linewidth, control access and operating-memory disturbance.",
+      "measure": "Before/after defect census, charge history, pulsed photon statistics, frequency traces and spin/register channels on tracked sites.",
+      "control": "Matched unprocessed and thermal/process witnesses; retain failures and exact sample-specific recipes."
+    },
+    {
+      "knob": "Crystal orientation, emitter depth and position relative to the photonic mode",
+      "link_effect": "Dipole-mode overlap, useful emission probability, surface exposure and reflector/cavity field phase.",
+      "measure": "Registered coordinates/depth uncertainty, dimensional metrology and spatial coupling map at the operating wavelength.",
+      "control": "Use the actual vector mode and selected efficiency metric; do not apply a universal placement sigma."
+    },
+    {
+      "knob": "Etch profile, sidewalls, film thickness, bonding and release",
+      "link_effect": "Propagation/outcoupling loss, cavity resonance/Q, spectral drift and charge environment.",
+      "measure": "Thickness/roughness and yield distributions, calibrated optical transmission, lifetime and long frequency/charge time series.",
+      "control": "Bulk, bonded/thinned-unpatterned and patterned controls for disks; process-sham and adjacent bulk for waveguides."
+    },
+    {
+      "knob": "Electrode geometry, doping, bias and optional surface treatment",
+      "link_effect": "Tuning reach, drift, optical absorption, leakage/heating and memory/readout stability.",
+      "measure": "Local-field model, signed frequency shift, current, temperature, charge survival, optical loss and spin channels at each bias setting.",
+      "control": "Same-emitter interleaved zero/bias/zero sequences plus electrode-only/process controls; compare local fields, not voltage alone."
+    },
+    {
+      "knob": "Isotope composition and register screening",
+      "link_effect": "Probability of accessible data/readout nuclei, gate selectivity and nuclear-bath noise.",
+      "measure": "Joint register census and full qualification rate per processed device, with hyperfine assignments and gate/readout timing.",
+      "control": "Do not substitute one-site isotope occupancy for qualified yield, or multiply marginal optical and register yields without independence evidence."
+    },
+    {
+      "knob": "Fiber interface, filters, routing and mechanical/thermal stabilization",
+      "link_effect": "Useful photon survival, polarization/time-mode overlap and protocol-dependent differential phase.",
+      "measure": "Calibrated loss between named planes, spectral/polarization response, detector timing/dead time and simultaneous two-device interference.",
+      "control": "Count each loss once; retain phase and detection timestamps relevant to the chosen protocol, including any inter-round phase drift."
+    },
+    {
+      "knob": "Transfer from EBL to the available optical lithography process",
+      "link_effect": "Dimensional variation, coupling loss, device survival and reproducibility.",
+      "measure": "Matched-geometry EBL/stepper metrology and full optical/spin/register distributions after processing.",
+      "control": "Nominal printed feature size alone is not proof of compatible gaps, roughness, alignment or qualified production yield."
+    }
+  ],
+  "joint_measurement_contract": {
+    "identity": "One record links wafer/run/device/emitter IDs, isotope/orientation, geometry, processing, field, temperature, drive/repump, pulse sequence and detector configuration. Pair records preserve both endpoint IDs.",
+    "optics": "Measure desired pulsed transition emission and spectral branching, excitation selectivity, multiphoton probability, lifetime, temporal waveform, spectral diffusion and two-device mode overlap at the same operating point.",
+    "loss": "Reuse the existing named-plane efficiency ledger. Report true-herald rate, false-herald fraction and conditional entangled state separately; include charge checks, rejected attempts, repumps, resets, recovery and dead time in elapsed time.",
+    "memory_and_control": "Measure complementary nuclear inputs through actual successful/failed attempts, reset and readout; retain phase, population, leakage, branch probabilities and correlations. Include all native gates and basis rotations used. A passive Hahn T2 is insufficient.",
+    "readout": "Keep per-input confusion and rejection probabilities, full duration, raw photon/time records and the surviving data-nucleus state for every report/reject/charge-loss branch. Do not replace an electron instrument by a nuclear-state readout fidelity.",
+    "statistics": "Calibrate SPAM or propagate its uncertainty, retain all selection denominators, predeclare stopping and decision rules, test on held-out sequences and sessions, and assess drift and site/wafer correlations.",
+    "yield": "Track fabricated addresses, located V2 candidates, optically qualified candidates, register/control-qualified cells and working pairs separately. Report joint pass fractions and actual routing/selection constraints."
+  },
+  "thesis_claim_reconciliation": [
+    {
+      "old_claim": "Single-shot single-defect yield is capped near 37%.",
+      "replacement": "P(N=1)=lambda exp(-lambda) has maximum 1/e only for a Poisson creation model with an exactly-one acceptance rule. Feedback, correlated creation or selecting one useful emitter from several require their own yield models.",
+      "action": "Replace the categorical claim; retain its limited mathematical result."
+    },
+    {
+      "old_claim": "Monolithic CMOS co-processing is ruled out.",
+      "replacement": "Compatibility depends on the selected device stack, allowed thermal/contamination budgets and process order. A high-temperature repair step can exclude a particular post-CMOS sequence; it does not exclude all monolithic integration. Heterogeneous integration remains a candidate, not proof of scalability.",
+      "action": "Use a process-specific compatibility table; remove universal exclusion and universal compatibility claims."
+    },
+    {
+      "old_claim": "Approximately 20-25 nm, 60.5 nm or 90 nm placement establishes manufacturing feasibility.",
+      "replacement": "Placement requirements depend on the solved geometry, depth, dipole orientation and acceptance metric. The historical 60.5 and 90 nm values used an assumed radial width and different mean/percentile criteria. Optical overlap alone excludes creation, charge, register, tuning and routing yield.",
+      "action": "Keep historical assumptions visible; use the current physical mode calculation for any new design rather than reusing those numbers."
+    },
+    {
+      "old_claim": "Symmetric +/-24 GHz V2 Stark tuning is available from a 3.7 GHz/(MV/m) coefficient.",
+      "replacement": "The audited parallel static coefficient is measured for V1. V2 perpendicular-field evidence is quadratic and geometry dependent. Needed tuning and stable available tuning must be compared using the actual local field, allowed current and optical/spin response; cavity registration is a separate requirement.",
+      "action": "Withdraw the availability claim. Leave parallel V2 reach unqualified until source-specific evidence or calibration exists."
+    },
+    {
+      "old_claim": "Mature lithography can scale the node because a disk is printable.",
+      "replacement": "Transfer requires measured critical gaps, sidewalls, overlay and uniformity together with optical/spin qualification. A demonstrated EBL device supplies a reference geometry, not stepper production yield.",
+      "action": "Retain as a testable fabrication hypothesis."
+    },
+    {
+      "old_claim": "Model sampling rules out heavy implantation or all direct spin gates.",
+      "replacement": "A finite model study supports conclusions within its calibrated damage and placement assumptions. It cannot exclude every creation process, local register gate or alternative geometry. Photon links are the chosen inter-cell candidate, not a universal logical consequence.",
+      "action": "State model scope and distinguish electron-electron placement from local electron-nuclear control."
+    }
+  ],
+  "decision_gates": [
+    {
+      "id": "G0",
+      "deliverable": "Physical optical protocol plus explicit per-cell roles and readout allocation.",
+      "pass": "All operations have a source-backed mechanism or an explicit experimental qualification task; no silent replacement of V2 by another defect.",
+      "failure_action": "Revise the protocol before assigning fabrication targets."
+    },
+    {
+      "id": "G1",
+      "deliverable": "Calibrated single-cell optical, gate/readout and operating-memory instruments.",
+      "pass": "Complete outcome/timing data support the selected model within uncertainty on held-out sequences.",
+      "failure_action": "Change the process or channel model; do not retain unsupported scalar fidelities."
+    },
+    {
+      "id": "G2",
+      "deliverable": "Two-cell useful-photon interference, heralded state and elapsed-time rate.",
+      "pass": "The declared entanglement witness passes its preregistered uncertainty criterion; false heralds, rejection and memory disturbance are included. Resource-specific rate/fidelity limits come from the validated model before collecting qualification data.",
+      "failure_action": "Use measured loss/phase/charge/memory attribution to choose one justified improvement."
+    },
+    {
+      "id": "G3",
+      "deliverable": "Repeatable fabrication and selection/routing evidence across devices and runs.",
+      "pass": "Joint yield, spread, correlations, screening effort and route loss support the declared scale with uncertainty.",
+      "failure_action": "Revise process, allocation or target scale; two selected successes do not establish scalable yield."
+    },
+    {
+      "id": "G4",
+      "deliverable": "Complete noisy logical-operation scaling using qualified or explicitly bounded channels.",
+      "pass": "Predeclared multi-distance comparisons show logical-error suppression for the required operations and observables, with full resource/timing accounting.",
+      "failure_action": "Retain the architecture as conditional or reject it; no proxy threshold substitutes for this gate."
+    }
+  ],
+  "local_inputs": [
+    "THESIS_PLAN.md",
+    "sic_implant_anneal_sim/FABRICATION_ROUTE_AUDIT.md",
+    "sic_implant_anneal_sim/FABRICATION_EXPERIMENT_PLAN.md",
+    "sic_takeover/PROCESS_FLOW.md",
+    "sic_takeover/outputs/link_efficiency_reference_ledger.json",
+    "sic_takeover/outputs/readout_instrument_compatibility.json",
+    "sic_takeover/outputs/dedicated_ancilla_screening.json"
+  ],
+  "limits": "No original thesis files changed. No new numerical fabrication specification, experimental result or optimized process claimed. This targeted source recheck is not an exhaustive literature review; historical sample/emitter ambiguities remain unresolved."
+}

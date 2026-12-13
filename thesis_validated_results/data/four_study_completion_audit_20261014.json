@@ -1,0 +1,134 @@
+{
+  "date": "2026-10-14",
+  "status": "validated_theoretical_package",
+  "scope": "Four bounded theory/laboratory-preparation deliverables complete; physical fault-tolerance objective unproven.",
+  "provenance": {
+    "measured_device_parameters": [],
+    "literature_derived": "Physical motivation and prior source audits; no jointly calibrated numerical device point.",
+    "hypothetical": "All numerical optical counts, Hamiltonians, reset probabilities/kicks, waits, detector and gate controls in these new demonstrations."
+  },
+  "source_checks": {
+    "optical_detector.py": "AST matches after declared local-import/main removal and audit rename",
+    "noisy_optical_model.py": "AST matches after declared local-import/main removal and audit rename",
+    "optical_parameter_fit.py": "AST matches after declared local-import/main removal and audit rename",
+    "nuclear_spectator_channel.py": "AST matches after declared local-import/main removal and audit rename",
+    "joint_optical_attempt.py": "AST matches after declared local-import/main removal and audit rename",
+    "optical_to_gate_bridge.py": "AST matches after declared local-import/main removal and audit rename",
+    "optical_gate_independent_checks.py": "AST matches after declared local-import/main removal and audit rename"
+  },
+  "source_sha256": {
+    "optical_detector": "40d1e08164a69aedc249b28fe9b287741010b21e914798c109e7f41c98785f49",
+    "noisy_optical_model": "c11b1667a8ef82de97d0970a792529907ace476c39494a468b676f99d4d31904",
+    "optical_parameter_fit": "e32f177ce812f62d7c62d77fca790524636b56b6a36477cbbd1d60b9f800cb5d",
+    "nuclear_spectator_channel": "cc38493c9d00fdd0cfdf83a8ecf493484da27018aef2e00a044e8f13a405b9d8",
+    "joint_optical_attempt": "bd45e2f77dc253510aef733980af349ccf35eb1580ca80e9827137221a9485fd",
+    "optical_to_gate_bridge": "e604ad0a8c71b49e3b695dad07f45f2202d4589cb82730c8647603d1c314d3d3",
+    "optical_gate_independent_checks": "271b0cbae5ee0a6b835d1a042cd3d4525abf0d27865952f5cec42d7b0dd21d7e"
+  },
+  "notebook": {
+    "path": "sic_takeover/thesis_collection/notebooks/26_measurement_memory_and_gate_workflow.ipynb",
+    "executed_code_cells": 17,
+    "summary": {
+      "status": "PASS",
+      "provenance": "All numerical controls/counts synthetic; no measured device values",
+      "source_modules": 7,
+      "optical_fit_parameters": 11,
+      "heldout_experiments": 2,
+      "nuclear_numerical_error_checks": 18,
+      "joint_attempt_numerical_error_checks": 10,
+      "joint_threshold_terminal_branches": 10,
+      "joint_resolving_terminal_branches": 25,
+      "gate_exact_limit_checks": 3,
+      "gate_examples": 5,
+      "independent_readout_cases": 4,
+      "analytic_retry_cases": 4,
+      "failed_reset_control": "PASS",
+      "witness_control_states": 3,
+      "execution": "Sequential Python cells; Jupyter kernel execution not claimed"
+    },
+    "verification": "Sequential Python execution; no Jupyter kernel execution. Embedded source AST/hash matches current reviewed modules."
+  },
+  "report_validation": "Four rendered pages visually inspected; final page2 inspected after edit, other3images byte-identical to inspected earlier render.",
+  "figure_validation": "Final PNG visually inspected; matching PDF exported from same figure.",
+  "meaningful_results": {
+    "optical_rank_without_reference": 10,
+    "optical_rank_with_reference": 11,
+    "noiseless_fit_error": 3.885780586188048e-16,
+    "nuclear_max_error": 7.447602459741819e-16,
+    "nuclear_example": {
+      "not_empirical": true,
+      "Gamma": 1.0,
+      "duration": 1.0,
+      "H_M": "2 Z; H_0=H_1=H_L=0",
+      "populations_equal_with_or_without_H_M": true,
+      "remaining_M_probability": 0.36787944117144233,
+      "no_echo_coherence": [
+        -0.23300241857067494,
+        -0.029838525591635023
+      ],
+      "no_echo_coherence_magnitude": 0.23490522486583107,
+      "midpoint_echo_coherence": [
+        0.6646003061225718,
+        -0.4406331933618751
+      ],
+      "midpoint_echo_coherence_magnitude": 0.7974027702425542,
+      "interpretation": "Population-only observations cannot identify nuclear phase loss; the fixed X echo refocuses the tested static common Z Hamiltonian but not every unknown random switching time. A general static Hamiltonian with an X component need not be refocused."
+    },
+    "gate_examples": {
+      "ideal_one_attempt": {
+        "probability": 0.49999999999999956,
+        "minimum_eigenvalue": -4.80740671595891e-17,
+        "input_independence_error": 0.0,
+        "conditional_CNOT_Choi_overlap": 1.0
+      },
+      "ideal_two_attempts": {
+        "probability": 0.7499999999999994,
+        "minimum_eigenvalue": -2.7755575615628914e-17,
+        "input_independence_error": 0.0,
+        "conditional_CNOT_Choi_overlap": 1.0
+      },
+      "classical_report_errors": {
+        "probability": 0.4999999999999996,
+        "minimum_eigenvalue": -6.013389952813787e-18,
+        "input_independence_error": 0.0,
+        "conditional_CNOT_Choi_overlap": 0.72
+      },
+      "synthetic_fitted_optics_with_joint_memory": {
+        "probability": 0.010211383994691091,
+        "minimum_eigenvalue": 3.691266785651288e-10,
+        "input_independence_error": 4.336812089742762e-19,
+        "conditional_CNOT_Choi_overlap": 0.567239363567643
+      },
+      "same_inputs_omitting_wait_Hamiltonians": {
+        "probability": 0.010211383994691087,
+        "minimum_eigenvalue": -3.9183591150596673e-19,
+        "input_independence_error": 4.336811744473323e-19,
+        "conditional_CNOT_Choi_overlap": 0.5686851551543611
+      }
+    },
+    "independent_readout_max_error": 1.3905705089241786e-17,
+    "independent_retry_expected": [
+      0.75,
+      0.3125,
+      0.4375,
+      0.25
+    ]
+  },
+  "corrected_claims": [
+    "Common static Z echo refocusing does not imply arbitrary Hamiltonian refocusing.",
+    "No numeric whole-circuit bound from one initial detector state; uniform controller-history bound not established.",
+    "Current Bell target is psi+; leakage-aware witness retains Pcomp and all heralded verification records."
+  ],
+  "unfinished": [
+    "Actual same-device optical/radiative/detector calibration and SPAM bounds.",
+    "Measured joint operating memory, reset and readout channels with calibrated local pulse dynamics and full timing.",
+    "Compile the calibrated invocation/controller into the logical schedule and demonstrate uncertainty-supported distance suppression.",
+    "Laboratory apparatus adaptation, pilot-based sample plan, fabrication cohorts and measured joint qualified yield."
+  ],
+  "not_run": [
+    "Fabrication, hardware jobs, paid compute or outreach.",
+    "New large logical-error sweep.",
+    "Jupyter kernel execution."
+  ],
+  "repository_check": "Workspace is not a Git repository; no Git diff/commit available. Current notebook AST and source hashes checked; prior results retained."
+}

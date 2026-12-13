@@ -1,0 +1,115 @@
+{
+  "scope": "Physical basis preparation through CNOT and terminal readout.\nSelected Pauli/report faults span the entire instrument; no ideal input.\n",
+  "complete": true,
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "remote_CX": 249,
+      "electron_reports": 726,
+      "runtime_detectors": 96,
+      "physical_noise_locations": {
+        "post_R_Pauli": 726,
+        "two_qubit_Pauli": 975,
+        "readout_report_flip": 726,
+        "correction_target_Pauli": 624,
+        "post_H_Pauli": 537
+      },
+      "distinct_dem_mechanisms": 603,
+      "ambiguous_signatures": 0,
+      "silent_logical_effects": [],
+      "examples": []
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "remote_CX": 249,
+      "electron_reports": 726,
+      "runtime_detectors": 96,
+      "physical_noise_locations": {
+        "post_R_Pauli": 726,
+        "two_qubit_Pauli": 975,
+        "readout_report_flip": 726,
+        "correction_target_Pauli": 624,
+        "post_H_Pauli": 591
+      },
+      "distinct_dem_mechanisms": 607,
+      "ambiguous_signatures": 0,
+      "silent_logical_effects": [],
+      "examples": []
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "remote_CX": 793,
+      "electron_reports": 2262,
+      "runtime_detectors": 288,
+      "physical_noise_locations": {
+        "post_R_Pauli": 2262,
+        "two_qubit_Pauli": 3055,
+        "readout_report_flip": 2262,
+        "correction_target_Pauli": 1984,
+        "post_H_Pauli": 1705
+      },
+      "distinct_dem_mechanisms": 2119,
+      "ambiguous_signatures": 0,
+      "silent_logical_effects": [],
+      "examples": []
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "remote_CX": 793,
+      "electron_reports": 2262,
+      "runtime_detectors": 288,
+      "physical_noise_locations": {
+        "post_R_Pauli": 2262,
+        "two_qubit_Pauli": 3055,
+        "readout_report_flip": 2262,
+        "correction_target_Pauli": 1984,
+        "post_H_Pauli": 1855
+      },
+      "distinct_dem_mechanisms": 2123,
+      "ambiguous_signatures": 0,
+      "silent_logical_effects": [],
+      "examples": []
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "remote_CX": 1633,
+      "electron_reports": 4614,
+      "runtime_detectors": 576,
+      "physical_noise_locations": {
+        "post_R_Pauli": 4614,
+        "two_qubit_Pauli": 6247,
+        "readout_report_flip": 4614,
+        "correction_target_Pauli": 4108,
+        "post_H_Pauli": 3505
+      },
+      "distinct_dem_mechanisms": 4539,
+      "ambiguous_signatures": 0,
+      "silent_logical_effects": [],
+      "examples": []
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "remote_CX": 1633,
+      "electron_reports": 4614,
+      "runtime_detectors": 576,
+      "physical_noise_locations": {
+        "post_R_Pauli": 4614,
+        "two_qubit_Pauli": 6247,
+        "readout_report_flip": 4614,
+        "correction_target_Pauli": 4108,
+        "post_H_Pauli": 3799
+      },
+      "distinct_dem_mechanisms": 4543,
+      "ambiguous_signatures": 0,
+      "silent_logical_effects": [],
+      "examples": []
+    }
+  ],
+  "limitations": "Fixed one-round preparation, one verification round before CNOT and one after, then destructive readout. No adaptive recovery, timing/memory, optical disturbance, leakage or joint fabricated operating point. Single-event signature observability only; no multi-fault or logical-distance performance claim."
+}

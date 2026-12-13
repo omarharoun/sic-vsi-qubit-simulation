@@ -1,0 +1,17 @@
+{
+  "scope": "Two fixed-size X/++ selected-input simulator channel-removal studies after complete mean-timing pilot.",
+  "shots_each": 2000,
+  "variants": {
+    "nuclear": {
+      "seed": 932302,
+      "retained": "primitive, optical, nuclear mean-wait and local-service dephasing"
+    },
+    "buffer": {
+      "seed": 933302,
+      "retained": "primitive, optical, marginal buffer phase"
+    }
+  },
+  "decoder": "Unchanged runtime-only minimum-fault-weight decoder; same3s/15s policy. Unknowns retained.",
+  "interpretation": "Do not add/subtract rates as independent channel contributions. Branch trigger distributions change with noise. No matched trajectories, no realizable hardware improvement claim.",
+  "analysis": "Audit completed predictions and causal records; use simultaneous exact binomial intervals across the compared variants and unknown masses."
+}

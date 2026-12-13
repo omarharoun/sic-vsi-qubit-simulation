@@ -1,0 +1,189 @@
+{
+  "scope": "Audit fixed500/case timed comparison and simultaneous uncertainty bounds.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "Z",
+      "shots": 500,
+      "known_failures": 11,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.007725092915510709,
+        0.04802342433877588
+      ],
+      "unknown_interval": [
+        0.0,
+        0.012271653728978657
+      ],
+      "failure_probability_bounds": [
+        0.007725092915510709,
+        0.06029507806775453
+      ],
+      "solver_seconds": 7.324011743825395
+    },
+    {
+      "distance": 3,
+      "basis": "X",
+      "shots": 500,
+      "known_failures": 15,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.012614153792881394,
+        0.058857661279927094
+      ],
+      "unknown_interval": [
+        0.0,
+        0.012271653728978657
+      ],
+      "failure_probability_bounds": [
+        0.012614153792881394,
+        0.07112931500890575
+      ],
+      "solver_seconds": 6.399330030952115
+    },
+    {
+      "distance": 5,
+      "basis": "Z",
+      "shots": 500,
+      "known_failures": 6,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.002573751821034234,
+        0.03359853815266814
+      ],
+      "unknown_interval": [
+        0.0,
+        0.012271653728978657
+      ],
+      "failure_probability_bounds": [
+        0.002573751821034234,
+        0.045870191881646795
+      ],
+      "solver_seconds": 34.05692369729513
+    },
+    {
+      "distance": 5,
+      "basis": "X",
+      "shots": 500,
+      "known_failures": 25,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.02638007257894014,
+        0.08449255769104935
+      ],
+      "unknown_interval": [
+        0.0,
+        0.012271653728978657
+      ],
+      "failure_probability_bounds": [
+        0.02638007257894014,
+        0.09676421142002802
+      ],
+      "solver_seconds": 43.24736463004956
+    },
+    {
+      "distance": 7,
+      "basis": "Z",
+      "shots": 500,
+      "known_failures": 3,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.0004943704931107942,
+        0.024026509736189895
+      ],
+      "unknown_interval": [
+        0.0,
+        0.012271653728978657
+      ],
+      "failure_probability_bounds": [
+        0.0004943704931107942,
+        0.03629816346516855
+      ],
+      "solver_seconds": 242.1984641268209
+    },
+    {
+      "distance": 7,
+      "basis": "X",
+      "shots": 500,
+      "known_failures": 37,
+      "unknown": 0,
+      "known_failure_interval": [
+        0.04453448196269903,
+        0.11369049592692666
+      ],
+      "unknown_interval": [
+        0.0,
+        0.012271653728978657
+      ],
+      "failure_probability_bounds": [
+        0.04453448196269903,
+        0.12596214965590533
+      ],
+      "solver_seconds": 275.87444274887093
+    }
+  ],
+  "comparisons": [
+    {
+      "basis": "Z",
+      "from_distance": 3,
+      "to_distance": 5,
+      "difference_bounds": [
+        -0.0577213262467203,
+        0.03814509896613608
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    },
+    {
+      "basis": "Z",
+      "from_distance": 5,
+      "to_distance": 7,
+      "difference_bounds": [
+        -0.045375821388536,
+        0.03372441164413432
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    },
+    {
+      "basis": "Z",
+      "from_distance": 3,
+      "to_distance": 7,
+      "difference_bounds": [
+        -0.05980070757464374,
+        0.028573070549657843
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    },
+    {
+      "basis": "X",
+      "from_distance": 3,
+      "to_distance": 5,
+      "difference_bounds": [
+        -0.04474924242996561,
+        0.08415005762714663
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    },
+    {
+      "basis": "X",
+      "from_distance": 5,
+      "to_distance": 7,
+      "difference_bounds": [
+        -0.05222972945732898,
+        0.09958207707696519
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    },
+    {
+      "basis": "X",
+      "from_distance": 3,
+      "to_distance": 7,
+      "difference_bounds": [
+        -0.026594833046206717,
+        0.11334799586302394
+      ],
+      "interpretation": "Conservative difference bounds from the same simultaneous family; no additional fitted threshold."
+    }
+  ],
+  "family_coverage": "At least95% across twelve exact binomial intervals under independent trials and a fixed sampling/solver policy.",
+  "limitations": "Selected eigenstate inputs, fixed extraction rounds and mean assigned timing. Unknown solver outcomes bounded, not treated as successes. Fixed-round distance trends do not demonstrate a fault-tolerant architecture or hardware operating point."
+}

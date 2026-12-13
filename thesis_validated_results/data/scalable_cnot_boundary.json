@@ -1,0 +1,27 @@
+{
+  "scope": "CNOT boundary record propagation at distances3,5,7.\nIdeal encoded input and abstract gates; no noisy-performance or FT claim.\n",
+  "rows": [
+    {
+      "distance": 3,
+      "report_fault_checks": 32,
+      "data_fault_checks": 36,
+      "ideal_samples": 256,
+      "detectors": 64
+    },
+    {
+      "distance": 5,
+      "report_fault_checks": 96,
+      "data_fault_checks": 100,
+      "ideal_samples": 256,
+      "detectors": 192
+    },
+    {
+      "distance": 7,
+      "report_fault_checks": 192,
+      "data_fault_checks": 196,
+      "ideal_samples": 256,
+      "detectors": 384
+    }
+  ],
+  "limitations": "Checks syndrome transport and report references only. No physical expansion, noisy preparation/readout, adaptive recovery, realistic timing or higher-order fault-tolerance validation."
+}

@@ -1,0 +1,98 @@
+{
+  "scope": "Conditional independent-site screening bound, excluding all other losses.",
+  "rows": [
+    {
+      "hypothetical_site_isotope_fraction": 0.005,
+      "distance": 3,
+      "required_cells": 50,
+      "minimum_screened_centers_for_95pct": 12428,
+      "expected_ancilla_occupied_centers": 62.14,
+      "local_candidates_per_role": 1374,
+      "total_local_candidates": 68700,
+      "local_all_roles_success": 0.9502189873497369
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.005,
+      "distance": 5,
+      "required_cells": 146,
+      "minimum_screened_centers_for_95pct": 33275,
+      "expected_ancilla_occupied_centers": 166.375,
+      "local_candidates_per_role": 1587,
+      "total_local_candidates": 231702,
+      "local_all_roles_success": 0.9500451276802222
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.005,
+      "distance": 7,
+      "required_cells": 290,
+      "minimum_screened_centers_for_95pct": 63699,
+      "expected_ancilla_occupied_centers": 318.495,
+      "local_candidates_per_role": 1724,
+      "total_local_candidates": 499960,
+      "local_all_roles_success": 0.9500709789873693
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.05,
+      "distance": 3,
+      "required_cells": 50,
+      "minimum_screened_centers_for_95pct": 1237,
+      "expected_ancilla_occupied_centers": 61.85,
+      "local_candidates_per_role": 135,
+      "total_local_candidates": 6750,
+      "local_all_roles_success": 0.9520009328562795
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.05,
+      "distance": 5,
+      "required_cells": 146,
+      "minimum_screened_centers_for_95pct": 3318,
+      "expected_ancilla_occupied_centers": 165.9,
+      "local_candidates_per_role": 156,
+      "total_local_candidates": 22776,
+      "local_all_roles_success": 0.9522764438190054
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.05,
+      "distance": 7,
+      "required_cells": 290,
+      "minimum_screened_centers_for_95pct": 6357,
+      "expected_ancilla_occupied_centers": 317.85,
+      "local_candidates_per_role": 169,
+      "total_local_candidates": 49010,
+      "local_all_roles_success": 0.9513656259777328
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.5,
+      "distance": 3,
+      "required_cells": 50,
+      "minimum_screened_centers_for_95pct": 117,
+      "expected_ancilla_occupied_centers": 58.5,
+      "local_candidates_per_role": 10,
+      "total_local_candidates": 500,
+      "local_all_roles_success": 0.9523220797036269
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.5,
+      "distance": 5,
+      "required_cells": 146,
+      "minimum_screened_centers_for_95pct": 321,
+      "expected_ancilla_occupied_centers": 160.5,
+      "local_candidates_per_role": 12,
+      "total_local_candidates": 1752,
+      "local_all_roles_success": 0.964979054463975
+    },
+    {
+      "hypothetical_site_isotope_fraction": 0.5,
+      "distance": 7,
+      "required_cells": 290,
+      "minimum_screened_centers_for_95pct": 620,
+      "expected_ancilla_occupied_centers": 310.0,
+      "local_candidates_per_role": 13,
+      "total_local_candidates": 3770,
+      "local_all_roles_success": 0.9652167886051247
+    }
+  ],
+  "assumptions": "One specific acceptable site per center, independently occupied at hypothetical fractions; all occupied centers otherwise perfect, freely selectable and connectable. Required counts are the existing two-patch isolated-cell architecture, not a universal computer.",
+  "interpretation": "Optimistic candidate-count lower bound under these assumptions. Extra data-register, fabrication, photonic, charge, gate and operating-channel requirements can only reduce qualification at a fixed occupancy distribution.",
+  "limits": "Fractions are sensitivity cases, not measured sample composition or enrichment recommendations. Independence, unrestricted routing and uniform site probability need verification. Local comparison assigns each required role a disjoint equal-size candidate bank and permits selection only within its bank; assumes any selection has valid connectivity and imposes no switch loss. It is a stylized restriction, not a physical layout. Counts do not imply area, cost, yield after processing or a scalable logical operating point."
+}

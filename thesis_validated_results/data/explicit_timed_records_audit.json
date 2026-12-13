@@ -1,0 +1,27 @@
+{
+  "scope": "Audit saved operational records without changing or rerunning decoders.",
+  "rows": [
+    {
+      "basis": "Z",
+      "shots": 2000,
+      "followups": 1585,
+      "terminal_check_events_without_followup": 5,
+      "trigger_and_padding_valid": true,
+      "sha256": "51052184608bd58101265291d33c2981f36e24aafa6bbb40b7723775aee6e049",
+      "followup_fraction": 0.7925,
+      "sample_average_assigned_duration_s": 1.7925262108465618
+    },
+    {
+      "basis": "X",
+      "shots": 2000,
+      "followups": 1604,
+      "terminal_check_events_without_followup": 64,
+      "trigger_and_padding_valid": true,
+      "sha256": "a5f8fc77c19f502e82a0e414a5758398165d6bbbcd37e199413c087bdbe35ded",
+      "followup_fraction": 0.802,
+      "sample_average_assigned_duration_s": 1.796833720846562
+    }
+  ],
+  "limitation": "Checks record integrity and causal trigger selection only. Does not validate channel calibration, solver optimality or fault tolerance.",
+  "duration_caveat": "Mean-time circuit branches weighted by the fixed saved sample; not a distribution of actual random waiting times, decoder latency, or measured hardware throughput."
+}

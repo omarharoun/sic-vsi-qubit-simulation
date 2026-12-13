@@ -1,0 +1,25 @@
+# DRAFT / SYNTHETIC ONLY -- NOT A LABORATORY ANALYSIS; NO HARDWARE CLAIMS.
+# Toy additive i.i.d. Gaussian noise; no experimental data.
+# oracle holds A,f at truth (optimistic ceiling, not achievable inference).
+# alias_control: A and f are NOT identifiable; fitted values are meaningless.
+case,cadence_us,sigma,alias_control,model,parameter,n,mean,bias,std,relative_std,pct2_5,pct97_5,boundary_hit_fraction,diagnostic
+alias_safe_sigma0.02,0.2,0.02,False,joint,T2,40,79.97,-0.03,0.1950673782,0.002438342228,79.4,80.205,0,diagnostic_consistent
+alias_safe_sigma0.02,0.2,0.02,False,joint,A,40,0.3,0,0,0,0.3,0.3,0,diagnostic_consistent
+alias_safe_sigma0.02,0.2,0.02,False,joint,f,40,0.5,0,0,0,0.5,0.5,0,diagnostic_consistent
+alias_safe_sigma0.02,0.2,0.02,False,envelope_only,T2,40,66.805,-13.195,0.1600480697,0.002000600871,66.4,67.005,0,diagnostic_check
+alias_safe_sigma0.02,0.2,0.02,False,oracle,T2,40,79.97,-0.03,0.1950673782,0.002438342228,79.4,80.205,0,diagnostic_consistent
+alias_safe_sigma0.10,0.2,0.1,False,joint,T2,40,80.08,0.08,1.262313708,0.01577892135,77.395,82.22,0,diagnostic_consistent
+alias_safe_sigma0.10,0.2,0.1,False,joint,A,40,0.3015,0.0015,0.01311683201,0.04372277338,0.28,0.32,0,diagnostic_consistent
+alias_safe_sigma0.10,0.2,0.1,False,joint,f,40,0.5,0,0.0002264554068,0.0004529108137,0.499975,0.500025,0,diagnostic_consistent
+alias_safe_sigma0.10,0.2,0.1,False,envelope_only,T2,40,66.83,-13.17,0.7706806848,0.00963350856,65.595,68.405,0,diagnostic_check
+alias_safe_sigma0.10,0.2,0.1,False,oracle,T2,40,80.01,0.01,0.9984089908,0.01248011238,78.195,82.005,0,diagnostic_consistent
+alias_control_sigma0.02,2,0.02,True,joint,T2,40,80.645,0.645,0.7558150635,0.009447688294,79.2,81.805,0,diagnostic_consistent
+alias_control_sigma0.02,2,0.02,True,joint,A,40,0.0155,-0.2845,0.008458041235,0.02819347078,0,0.02,0.225,diagnostic_check
+alias_control_sigma0.02,2,0.02,True,joint,f,40,0.334175,-0.165825,0.03286248543,0.06572497086,0.3,0.4,0.275,diagnostic_check
+alias_control_sigma0.02,2,0.02,True,envelope_only,T2,40,79.95,-0.05,0.5795665932,0.007244582414,79,80.805,0,diagnostic_consistent
+alias_control_sigma0.02,2,0.02,True,oracle,T2,40,79.95,-0.05,0.5795665932,0.007244582414,79,80.805,0,diagnostic_consistent
+alias_control_sigma0.10,2,0.1,True,joint,T2,40,83.435,3.435,3.250526585,0.04063158231,78.16,89.855,0,diagnostic_check
+alias_control_sigma0.10,2,0.1,True,joint,A,40,0.077,-0.223,0.04653093815,0.1551031272,0,0.2,0.05,diagnostic_check
+alias_control_sigma0.10,2,0.1,True,joint,f,40,0.44445,-0.05555,0.109081468,0.2181629361,0.3,0.68215,0.05,diagnostic_check
+alias_control_sigma0.10,2,0.1,True,envelope_only,T2,40,79.9,-0.1,2.812426637,0.03515533297,73.99,84.425,0,diagnostic_consistent
+alias_control_sigma0.10,2,0.1,True,oracle,T2,40,79.9,-0.1,2.812426637,0.03515533297,73.99,84.425,0,diagnostic_consistent
