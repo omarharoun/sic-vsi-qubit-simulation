@@ -25,7 +25,8 @@ scaling.py and run_scaling_analysis.py compare B against C.
 
 Coherence constants (all single-centre, low temperature, measured):
   T2 Hahn = 0.49(2) ms, T2 DD = 3.6(3) ms  laser-written V2, Feije et al. 2026
-  T2 Hahn = 0.85 +/- 0.12 ms                  single V_Si, Nagy et al. 2019,
+  T2 Hahn = 0.85 +/- 0.12 ms                  single V1 (h-site V_Si, NOT V2),
+                                              Nagy et al. 2019,
                                               Nat. Commun. 10, 1954,
                                               DOI 10.1038/s41467-019-09873-9
   T2 Hahn = 0.84 +/- 0.03 ms                  V2 in bulk, Babin et al. 2022,
@@ -45,6 +46,11 @@ MU0_OVER_4PI = 1e-7                 # T m / A
 BOHR_MAGNETON = 9.2740100783e-24    # J / T
 PLANCK = 6.62607015e-34             # J s
 G_FACTOR = 2.0023
+# Free-electron magnitude, used only for the dipolar prefactor, where a V2
+# g-factor near 2 changes nothing material. The measured V2 g-factor and its
+# sign convention are published (see v2_hyperfine_parameter_audit, row E3) but
+# have not been entered here; take them from the source before reusing this
+# constant for a Zeeman term.
 
 DIPOLAR_CONSTANT_HZ_NM3 = MU0_OVER_4PI * (G_FACTOR * BOHR_MAGNETON) ** 2 / PLANCK * 1e27
 # = 52.1 MHz nm^3 for two g ~ 2 electron spins. The effective ZZ coupling for
@@ -56,7 +62,7 @@ DIPOLAR_CONSTANT_HZ_NM3 = MU0_OVER_4PI * (G_FACTOR * BOHR_MAGNETON) ** 2 / PLANC
 # ---------------------------------------------------------------------------
 T2_HAHN_LASER_WRITTEN_S = 0.49e-3
 T2_DD_LASER_WRITTEN_S = 3.6e-3
-T2_HAHN_NAGY_S = 0.85e-3
+T2_HAHN_NAGY_S = 0.85e-3   # V1, not V2: keep out of V2-only estimates
 T2_HAHN_BABIN_S = 0.84e-3
 
 # ---------------------------------------------------------------------------
@@ -83,7 +89,16 @@ SLAB_EVANESCENT_NM = 61.0
 # A. Direct dipolar gates
 # ---------------------------------------------------------------------------
 def dipolar_coupling_hz(r_nm, cos_theta):
-    """Secular dipolar coupling J = D0 (1 - 3 cos^2 theta) / r^3, theta from the c-axis."""
+    """Secular dipolar coupling J = D0 (1 - 3 cos^2 theta) / r^3, theta from the c-axis.
+
+    LIMITATION: this keeps only the ZZ (secular) part. For two V2 centres on
+    the same transition, the flip-flop term -1/4 (S+S- + h.c.) is also
+    resonant, enhanced by |<m+1|S+|m>|^2 (3 for -3/2<->-1/2, 4 for
+    -1/2<->+1/2). At 3-6 nm it is comparable to 1/T2*. The CZ error estimates
+    below therefore assume the two centres are detuned (e.g. by strain or
+    different transitions) well beyond the coupling; without that, the
+    flip-flop term must be included.
+    """
     r = np.asarray(r_nm, float)
     return DIPOLAR_CONSTANT_HZ_NM3 * (1.0 - 3.0 * np.asarray(cos_theta) ** 2) / r ** 3
 

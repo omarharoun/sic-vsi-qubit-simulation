@@ -100,10 +100,15 @@ DEFAULT_STAGES = [
 # entirely and was happy to recommend 1600-1700 C, which is the right regime for
 # *dopant activation* but not necessarily for defect-qubit survival.
 #
-# V_Si: Kasper et al. (Phys. Rev. Applied 13, 044054, 2020) cap their annealing
-# study at 500 C precisely because the silicon vacancy is destroyed above that;
-# within their 100-500 C range, higher anneal temperature monotonically
-# increased both emitter density and coherence.
+# V_Si: Kasper et al. (Phys. Rev. Applied 13, 044054, 2020) limit their annealing
+# study to 500 C and note that V_Si can be eliminated at higher temperatures;
+# they do not measure where. Within their 100-500 C range, higher anneal
+# temperature monotonically increased both emitter density and coherence. V2 is
+# known to survive 600 C / 30 min (Babin et al. 2022; see sources.md and
+# lithographic_placement.py), so 500 C is a conservative LOWER BOUND on the V_Si
+# ceiling, not a measured destruction temperature. The value is kept at 500 C
+# so results stay conservative; the window-non-overlap conclusion holds for any
+# ceiling well below the ~1500 C repair regime.
 #
 # The divacancy needs BOTH bounds, and an earlier version of this file got the
 # kind of number wrong: it recorded 900 C as a "ceiling" when the literature
@@ -118,7 +123,7 @@ DEFAULT_STAGES = [
 # conservative LOWER BOUND on the divacancy ceiling, not a guess at its value.
 # The true ceiling is above it and remains unsourced.
 DEFECT_ANNEAL_CEILING_C = {
-    "VSi": 500.0,       # sourced: Kasper et al. 2020 - V_Si eliminated above this
+    "VSi": 500.0,       # LOWER BOUND: Kasper et al. 2020 stop at 500 C; V2 survives 600 C / 30 min (Babin 2022)
     "divacancy": 900.0, # LOWER BOUND, sourced: divacancies survive 900 C / 30 min
 }
 DEFECT_ANNEAL_FLOOR_C = {
@@ -126,8 +131,9 @@ DEFECT_ANNEAL_FLOOR_C = {
     "divacancy": 750.0, # sourced: Falk et al. 2013 formation anneal
 }
 # Note what these two tables together imply: the divacancy's formation floor
-# (750 C) is above V_Si's destruction ceiling (500 C). The two defects cannot
-# coexist through one process flow - making divacancies destroys any V_Si.
+# (750 C) is above the conservative V_Si ceiling (500 C; 600 C demonstrated).
+# Whether V_Si survives a 750-900 C divacancy anneal is not sourced here, so the
+# two defects are unlikely to, but not proven unable to, share a process flow.
 
 
 def survives_anneal(defect: str, temperature_C: float) -> bool:

@@ -108,13 +108,21 @@ guarantee live database access or perfect transcription accuracy.
      - Their fitted κ values: 0.8e-11 s⁻¹cm³ for electron irradiation,
        3.8e-11 and 25.2e-11 s⁻¹cm³ for neutron irradiation.
      - Two proton-irradiation points (2e11 cm⁻² → N_V = 3e13 cm⁻³,
-       T2 = 42 ± 20 µs; 1e14 cm⁻² → N_V = 3e14 cm⁻³, T2 = 22 ± 5 µs), from
-       which `calibrate_coherence.py` fits κ_ion = 9.06e-11 s⁻¹cm³. The two
-       points independently give 9.9e-11 and 8.2e-11, agreeing to 19%, which
-       is the main reason to trust the fit.
+       T2 = 22 ± 5 µs), from which `calibrate_coherence.py` fits
+       κ_ion = 9.06e-11 s⁻¹cm³. The two central values give 9.9e-11 and
+       8.2e-11, agreeing to 19%, but within its error bar the 42 ± 20 µs point
+       allows κ from about −1.6e-10 to 8.2e-10 and so carries little
+       information. κ rests mainly on the 22 ± 5 µs point (roughly −35% to +55%). The
+       1e14 cm⁻² point comes from a different study cited by Kasper et al.
+       (their ref. [50]), and both points are protons, not Al.
+     - Measurement conditions: room temperature, 15 mT. Room-temperature T2
+       of V_Si varies several-fold with field (Carter et al. 2015), so the
+       pristine T2 and κ belong to that field.
    The same paper is also the source for the V_Si thermal ceiling in
-   `annealing.py`: their annealing study stops at 500 °C because the silicon
-   vacancy is destroyed above that temperature.
+   `annealing.py`: their annealing study is limited to 500 °C, and they note
+   that V_Si can be eliminated at higher temperatures without measuring where.
+   500 °C is therefore a lower bound on the ceiling, not a destruction
+   temperature; V2 survives 600 °C / 30 min (Babin 2022, item below).
 
 8. **Emitter-yield scaling — the second fit from source #7**
    The same Kasper et al. paper supplies the dose→emitter-density side of the
@@ -184,8 +192,9 @@ guarantee live database access or perfect transcription accuracy.
        destroyed at heavy damage, so both yield models here are invalid above
        roughly that density.
    The headline number, electron irradiation being 11.3x less damaging per
-   created emitter than ion implantation, is a ratio of two measured
-   coefficients and carries no model uncertainty.
+   created emitter than ion implantation, divides a measured electron
+   coefficient by the ion coefficient fitted in this project from proton
+   data, so it inherits that fit's uncertainty (roughly −35% to +55%).
    The paper also explicitly licenses the ion extension used in this project:
    "Eq. 1 can still be used for ion irradiation though the parameter kappa
    should depend on the ion type and energy as well as on the depth from the

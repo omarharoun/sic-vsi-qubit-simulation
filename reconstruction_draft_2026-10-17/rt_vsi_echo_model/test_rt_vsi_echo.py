@@ -176,5 +176,117 @@ class TestWidmannSeparation(unittest.TestCase):
         self.assertTrue(np.array_equal(baseline, changed))
 
 
+class TestDampedModulationLimit(unittest.TestCase):
+    def test_undamped_matches_sin_squared_form(self):
+        tau = np.linspace(0.0, 50.0, 501)
+        mod = model.NuclearSpinModulation(amplitude=0.4, frequency_mhz=0.3)
+        np.testing.assert_allclose(
+            mod.values(tau), 1.0 - 0.4 * np.sin(np.pi * 0.3 * tau) ** 2, atol=1e-12
+        )
+
+    def test_damped_modulation_relaxes_to_mean_not_to_one(self):
+        mod = model.NuclearSpinModulation(amplitude=0.4, frequency_mhz=0.3, damping_us=5.0)
+        late = mod.values(np.linspace(200.0, 210.0, 101))
+        np.testing.assert_allclose(late, 1.0 - 0.4 / 2.0, atol=1e-12)
+        self.assertAlmostEqual(float(mod.values(0.0)), 1.0, places=15)
+
+
+class TestLarmorTracking(unittest.TestCase):
+    def test_zero_field_gives_no_modulation(self):
+        mod = model.NuclearSpinModulation.larmor_tracking(0.0, "29Si", amplitude=0.5)
+        self.assertEqual(mod.frequency_mhz, 0.0)
+        np.testing.assert_allclose(mod.values(np.linspace(0, 100, 201)), 1.0, atol=0)
+
+    def test_frequency_scales_with_field(self):
+        f68 = model.NuclearSpinModulation.larmor_tracking(68.0, "29Si").frequency_mhz
+        f34 = model.NuclearSpinModulation.larmor_tracking(34.0, "29Si").frequency_mhz
+        self.assertAlmostEqual(f68, 8.465 * 0.068, places=12)
+        self.assertAlmostEqual(f68, 2.0 * f34, places=12)
+        self.assertAlmostEqual(
+            model.NuclearSpinModulation.larmor_tracking(68.0, "13C").frequency_mhz,
+            10.7084 * 0.068,
+            places=12,
+        )
+
+    def test_tau_convention_revivals_at_k_over_larmor(self):
+        # tau is the inter-pulse delay, so a Larmor-frequency modulation
+        # revives at tau = k / nu_L (it would be 2k / nu_L if tau were 2 tau).
+        mod = model.NuclearSpinModulation.larmor_tracking(68.0, "29Si", amplitude=0.6)
+        nu = mod.frequency_mhz
+        revivals = np.arange(1, 6) / nu
+        np.testing.assert_allclose(mod.values(revivals), 1.0, atol=1e-12)
+        self.assertAlmostEqual(float(mod.values(0.5 / nu)), 1.0 - 0.6, places=12)
+
+
+class TestSimulateShapes(unittest.TestCase):
+    def test_mismatched_lengths_raise_clear_error(self):
+        with self.assertRaises(ValueError):
+            model.simulate(np.linspace(0, 10, 11), np.array([0.0, 68.0]))
+
+    def test_grid_mode_returns_field_by_tau(self):
+        tau = np.linspace(0, 10, 11)
+        fields = np.array([0.0, 34.0, 68.0])
+        res = model.simulate(tau, fields, grid=True)
+        self.assertEqual(res["echo"].shape, (3, 11))
+        np.testing.assert_allclose(res["t2_us"], [8.0, 44.0, 80.0])
+        single = model.simulate(tau, 34.0)["echo"]
+        np.testing.assert_allclose(res["echo"][1], single, atol=0)
+
+    def test_paired_mode_still_works(self):
+        tau = np.array([1.0, 2.0])
+        res = model.simulate(tau, np.array([0.0, 68.0]))
+        np.testing.assert_allclose(res["envelope"], np.exp(-tau / np.array([8.0, 80.0])))
+
+
+def _exact_two_level_echo(nu_i, a, a_prime, tau, ja=0.5, jb=1.5):
+    sx = np.array([[0, 1], [1, 0]]) / 2.0
+    sz = np.array([[1, 0], [0, -1]]) / 2.0
+
+    def prop(h, t):
+        w, v = np.linalg.eigh(h)
+        return v @ np.diag(np.exp(-1j * w * t)) @ v.conj().T
+
+    two_pi = 2.0 * np.pi
+    ha = two_pi * (nu_i * sz + ja * (a * sz + a_prime * sx))
+    hb = two_pi * (nu_i * sz + jb * (a * sz + a_prime * sx))
+    ua, ub = prop(ha, tau), prop(hb, tau)
+    return 0.5 * np.trace(ub @ ua @ ub.conj().T @ ua.conj().T).real
+
+
+class TestCarterEseem(unittest.TestCase):
+    def test_matches_exact_propagator(self):
+        rng = np.random.default_rng(7)
+        for _ in range(20):
+            a, a_prime = rng.normal(scale=0.5, size=2)
+            field = float(rng.uniform(1.0, 100.0))
+            tau = float(rng.uniform(0.0, 20.0))
+            site = model.CarterSite("29Si", a, a_prime)
+            got = model.carter_eseem(np.array([tau]), field, [site], abundance_weighted=False)[0]
+            nu_i = float(model.larmor_frequency_mhz(field, "29Si"))
+            self.assertAlmostEqual(got, _exact_two_level_echo(nu_i, a, a_prime, tau), places=10)
+
+    def test_zero_field_and_zero_pseudosecular_give_no_modulation(self):
+        tau = np.linspace(0, 100, 401)
+        sites = [model.CarterSite("29Si", -4.8, 0.3), model.CarterSite("13C", 0.5, 0.2)]
+        np.testing.assert_allclose(model.carter_eseem(tau, 0.0, sites), 1.0, atol=0)
+        flat = [model.CarterSite("29Si", -4.8, 0.0)]
+        np.testing.assert_allclose(model.carter_eseem(tau, 68.0, flat), 1.0, atol=0)
+
+    def test_bounds_and_abundance_weighting(self):
+        tau = np.linspace(0, 100, 2001)
+        site = model.CarterSite("29Si", 0.05, 0.4)
+        full = model.carter_eseem(tau, 20.0, [site], abundance_weighted=False)
+        weighted = model.carter_eseem(tau, 20.0, [site])
+        self.assertTrue(np.all(full >= -1.0 - 1e-12) and np.all(full <= 1.0 + 1e-12))
+        p = model.NUCLEAR_NATURAL_ABUNDANCE["29Si"]
+        np.testing.assert_allclose(weighted, (1 - p) + p * full, atol=1e-14)
+
+    def test_weak_coupling_revives_near_k_over_larmor(self):
+        site = model.CarterSite("29Si", 0.001, 0.002)
+        nu = abs(float(model.larmor_frequency_mhz(68.0, "29Si")))
+        vals = model.carter_eseem(np.arange(1, 4) / nu, 68.0, [site], abundance_weighted=False)
+        np.testing.assert_allclose(vals, 1.0, atol=1e-4)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

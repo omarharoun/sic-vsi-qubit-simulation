@@ -298,9 +298,9 @@ to claim.
 | Claim | Verdict | Evidence |
 |---|---|---|
 | Design rule T2\* = T2_pristine·(1 − aβ) | **invariant** | spans 37.4-40.6 µs across the joint sweep, all of it from `a`; the other six parameters move it by exactly zero |
-| Electron route 11.3x less damaging per emitter | **invariant** | ratio of two measured coefficients; no swept parameter enters it |
-| Divacancy formation floor above V_Si ceiling | **invariant** | both sourced, neither swept |
-| Repair and survival windows do not overlap | **robust** | 0 of 4000 samples reach half-pristine T2 anywhere in the V_Si-safe box at 1e14 cm⁻²; 95th-percentile best case 1.1 µs against 24 µs needed |
+| Electron route 11.3x less damaging per emitter | **invariant to the sweep, not certain** | no swept parameter enters it, but it divides a measured electron κ by κ_ion fitted here from proton data (roughly −35% to +55%), so it carries that uncertainty |
+| Divacancy formation floor above V_Si ceiling | **invariant, against a lower bound** | floor sourced; the 500 C V_Si ceiling is a lower bound (V2 survives 600 C / 30 min), so the margin is not measured |
+| Repair and survival windows do not overlap | **robust in the model, extrapolated** | 0 of 4000 samples reach half-pristine T2 anywhere in the V_Si-safe box at 1e14 cm⁻²; 95th-percentile best case 1.1 µs against 24 µs needed. At 1e14 cm⁻² the defect density is about 1000x beyond the calibrated range, and the 500 C V_Si ceiling is a lower bound |
 | A dose ceiling far below device doses exists | **robust** | 95th percentile 2.3e12 cm⁻², still 43x below 1e14 |
 | The dose ceiling's value | **fragile** | spans 64x (3.6e10 to 2.3e12 cm⁻²) |
 | The optimal dose | **fragile** | spans 69x (7.9e9 to 5.5e11 cm⁻²) |

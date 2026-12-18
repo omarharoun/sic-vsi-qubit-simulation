@@ -50,6 +50,10 @@ SIC_ATOMIC_DENSITY_CM3 = 9.64e22
 # MEASURED constants (Kasper et al. 2020). These are read from the paper.
 # ---------------------------------------------------------------------------
 T2_PRISTINE_S = 48e-6
+T2_PRISTINE_FIELD_MT = 15.0
+# Kasper et al.'s T2 values are at room temperature and 15 mT. Room-temperature
+# V_Si T2 varies several-fold with field (Carter et al. 2015), so this pristine
+# value and the kappa below belong to that field.
 # Pristine-limit T2 used in the paper's Eq. (1) fits for V_Si in 4H-SiC at room
 # temperature. A second, cleaner wafer in the same study extrapolated to 100 us;
 # 48 us is the conservative value and the one their irradiation series is fit
@@ -67,8 +71,13 @@ KAPPA_ION_S1_CM3 = 9.06e-11
 # Decoherence rate per unit defect density, FOR ION IRRADIATION. Fitted here
 # from the paper's two proton-irradiation points (fluence 2e11 cm^-2 -> N_V =
 # 3e13 cm^-3, T2 = 42 +/- 20 us; fluence 1e14 cm^-2 -> N_V = 3e14 cm^-3,
-# T2 = 22 +/- 5 us), which independently give 9.9e-11 and 8.2e-11 - agreeing to
-# within 20%, which is the main reason to trust this number. For comparison the
+# T2 = 22 +/- 5 us), whose central values give 9.9e-11 and 8.2e-11 - agreeing to
+# within 20%. That agreement is weaker than it looks: within its error bar the
+# 42 +/- 20 us point allows kappa from about -1.6e-10 to 8.2e-10, so kappa rests
+# mainly on the 22 +/- 5 us point (roughly -35% to +55%). Both points are protons, and
+# the 1e14 point is from a different study (Kasper's ref. [50]); Al cascades
+# likely carry more non-emitting damage per emitter, so kappa for Al may be
+# larger than this. For comparison the
 # paper's own fitted values are 0.8e-11 for electron irradiation and 3.8e-11 to
 # 25.2e-11 for neutron irradiation. Ions landing between the electron and the
 # worst neutron case is the expected ordering: the heavier and more localized

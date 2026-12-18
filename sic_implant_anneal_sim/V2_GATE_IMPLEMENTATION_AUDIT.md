@@ -77,6 +77,14 @@ the S = 3/2 quartet: K25 uses |0> = ms -3/2 and |1> = ms -1/2 (p.3; SM p.13).
 
 All deviations are <= 8e-16 (`outputs/gate_synthesis_check.txt`).
 
+Scope of these checks: they verify circuit identities between ideal gates.
+U_DDRF is defined in the check as Rz(phi) times a conditional Rx, so undoing
+it with Rz(-phi) is partly true by construction. The checks do not simulate
+the physical DDRF propagator (different nuclear frequencies omega0 and omega1
+in the two electron states, A_zz tau phases, the neglected A_zx term), so
+they show the correction formulas are algebraically consistent, not that the
+physical pulse sequence realises them.
+
 1. **CX(E,n) from DDRF:**
    CX(E,n) = (S_E^(-s) x Rx(-s pi/2)_n) Rz(-phi)_n U_DDRF.
    - s = ±1 is the unreported sign convention.

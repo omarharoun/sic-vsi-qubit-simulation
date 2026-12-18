@@ -34,33 +34,51 @@ TAU_POINTS = 2001
 FIELDS_MT = [0.0, 17.0, 34.0, 51.0, 68.0]
 STRETCH = 1.0  # pure exponential limit
 
+# Each scenario maps a field (mT) to its modulation. The modulated scenarios
+# track the 29Si Larmor frequency (0 at zero field, 0.576 MHz at 68 mT).
+# Earlier versions used a fixed 0.5 MHz at every field, which is unphysical.
 SCENARIOS: List[Dict] = [
     {
         "name": "modulation_off",
         "description": "pure exponential envelope; modulation disabled (A = 0)",
-        "modulation": model.NuclearSpinModulation(amplitude=0.0, frequency_mhz=0.5),
+        "modulation_at": lambda field: model.NuclearSpinModulation(amplitude=0.0, frequency_mhz=0.0),
+        "amplitude": 0.0,
+        "damping_us": None,
     },
     {
         "name": "modulation_on",
-        "description": "illustrative undamped nuclear-spin modulation (A = 0.3, f = 0.5 MHz)",
-        "modulation": model.NuclearSpinModulation(amplitude=0.3, frequency_mhz=0.5),
+        "description": (
+            "illustrative undamped modulation at the 29Si Larmor frequency "
+            "(A = 0.3, f = |gamma_29Si| B)"
+        ),
+        "modulation_at": lambda field: model.NuclearSpinModulation.larmor_tracking(
+            field, "29Si", amplitude=0.3
+        ),
+        "amplitude": 0.3,
+        "damping_us": None,
     },
     {
         "name": "modulation_on_damped",
-        "description": "illustrative damped modulation (A = 0.3, f = 0.5 MHz, tau_mod = 100 us)",
-        "modulation": model.NuclearSpinModulation(
-            amplitude=0.3, frequency_mhz=0.5, damping_us=100.0
+        "description": (
+            "illustrative damped modulation at the 29Si Larmor frequency "
+            "(A = 0.3, f = |gamma_29Si| B, tau_mod = 100 us; relaxes to 1 - A/2)"
         ),
+        "modulation_at": lambda field: model.NuclearSpinModulation.larmor_tracking(
+            field, "29Si", amplitude=0.3, damping_us=100.0
+        ),
+        "amplitude": 0.3,
+        "damping_us": 100.0,
     },
 ]
 
 DISCLAIMER = [
     "DRAFT / ILLUSTRATIVE / UNFITTED SCENARIO -- NOT HARDWARE CALIBRATION.",
     "No fit, no digitized data, no confidence intervals, no calibrated modulation.",
-    "Ensemble V_Si anchor (Carter 2015): RT echo T2 < 10 us at low field, ~80 us at 68 mT.",
+    "tau is the inter-pulse delay (echo at 2 tau); T2 is defined against tau.",
+    "Ensemble V2 anchor (Carter 2015): RT echo T2 < 10 us at low field, ~80 us at 68 mT.",
     "Single V2 (Widmann 2015): T1 = 500 us; T2 inconclusive; ~160 us lower bound;",
     "~1 ms is an upper-limit estimate from T1 and is NOT a measured T2.",
-    "Widmann is NOT used as a V_Si fit point. Do not extrapolate beyond measured fields.",
+    "Widmann (single centres) is NOT used as an ensemble curve point. Do not extrapolate beyond measured fields.",
 ]
 
 
@@ -72,14 +90,15 @@ def _fmt(value: float) -> str:
 def _scenario_metadata() -> List[Dict]:
     out = []
     for sc in SCENARIOS:
-        m = sc["modulation"]
         out.append(
             {
                 "name": sc["name"],
                 "description": sc["description"],
-                "modulation_amplitude": m.amplitude,
-                "modulation_frequency_mhz": m.frequency_mhz,
-                "modulation_damping_us": m.damping_us,
+                "modulation_amplitude": sc["amplitude"],
+                "modulation_frequency_mhz_by_field": {
+                    _fmt(f): round(sc["modulation_at"](f).frequency_mhz, 9) for f in FIELDS_MT
+                },
+                "modulation_damping_us": sc["damping_us"],
             }
         )
     return out
@@ -93,7 +112,8 @@ def build_curves():
     for sc in SCENARIOS:
         for field in FIELDS_MT:
             res = model.simulate(
-                tau, field, scenario=scenario, modulation=sc["modulation"], stretch=STRETCH
+                tau, field, scenario=scenario, modulation=sc["modulation_at"](field),
+                stretch=STRETCH,
             )
             records.append(
                 {
@@ -157,9 +177,9 @@ def _write_summary_csv(path: str, records) -> None:
                 *[f"echo_at_{_fmt(t)}us" for t in probe_times],
             ]
         )
-        mod_by_name = {s["name"]: s["modulation"] for s in SCENARIOS}
+        mod_by_name = {s["name"]: s["modulation_at"] for s in SCENARIOS}
         for rec in records:
-            m = mod_by_name[rec["scenario"]]
+            m = mod_by_name[rec["scenario"]](rec["field_mT"])
             writer.writerow(
                 [
                     rec["scenario"],
@@ -180,6 +200,7 @@ def _metadata_dict() -> Dict:
         "generator": "export_scenarios.py",
         "numpy_version": np.__version__,
         "tau_grid_us": {"start": TAU_START_US, "stop": TAU_STOP_US, "points": TAU_POINTS},
+        "tau_convention": "inter-pulse delay; echo forms at 2 tau; T2 defined against tau",
         "fields_mT": FIELDS_MT,
         "stretch": STRETCH,
         "field_scenario": {
@@ -231,7 +252,7 @@ def _write_metadata_md(path: str) -> None:
     for sc in meta["scenarios"]:
         lines.append(
             f"- `{sc['name']}`: A={sc['modulation_amplitude']}, "
-            f"f={sc['modulation_frequency_mhz']} MHz, "
+            f"f by field (MHz)={sc['modulation_frequency_mhz_by_field']}, "
             f"tau_mod={sc['modulation_damping_us']} -- {sc['description']}"
         )
     lines.append("")

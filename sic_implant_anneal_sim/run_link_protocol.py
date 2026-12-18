@@ -42,7 +42,7 @@ PAIRS = {
 }
 # M: on-resonance single-scan linewidth minus lifetime limit (Lukin 2023: 54.3/63.4 MHz vs 37.9/45.5 MHz)
 EXCESS_HZ = (54.3e6 - 1 / (2 * math.pi * 4.2e-9), 63.4e6 - 1 / (2 * math.pi * 3.5e-9))
-T2_HAHN = (0.49e-3, 0.85e-3)   # M: V2 laser-written (Feije 2026) / V_Si (Nagy 2019)
+T2_HAHN = (0.49e-3, 0.85e-3)   # M: V2 laser-written (Feije 2026) / V1, not V2 (Nagy 2019)
 T2_DD = 3.6e-3                 # M: V2 dynamical decoupling (Feije 2026)
 
 # ---------------------------------------------------------------------------

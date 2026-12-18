@@ -26,26 +26,65 @@ The work has three parts.
 
 ## Main findings
 
-* **Implantation and annealing do not overlap.** Repairing heavy ion implant
-  damage needs annealing above roughly 1500 °C, while V_Si does not survive
-  much above 500 to 600 °C. In a 4000 sample Monte Carlo over every weakly
-  constrained parameter, no sample reached half the pristine T2. The problem
-  becomes a dose ceiling (near 2.3e11 cm⁻² for 180 keV Al) rather than an
-  anneal recipe.
-* **A design rule that survives the uncertainty.** With emitter yield included,
-  the optimum coherence is T2* = T2_pristine (1 − aβ), which moves by only
-  ±1.7 µs across the parameter sweep while the dose that reaches it moves 69×.
-* **Electron irradiation is 11.3× less damaging per emitter** than ion
-  implantation, a ratio of two measured coefficients.
+Every number below is a model output. The fabrication model is calibrated
+against one study (Kasper et al. 2020) and is reliable only inside that
+study's range, so each finding says how far it can be trusted.
+
+* **There is a dose ceiling for implanting V2 centres with heavy ions.** To
+  keep the ensemble T2 above half its pristine value, the model caps the
+  180 keV Al dose near 2.3e11 cm⁻². This is the number to rely on: the defect
+  density it implies (about 2e14 cm⁻³) lies inside the range the coherence
+  model was fitted to (up to 3e14 cm⁻³). Its value spans 64× across the parameter sweep,
+  and it inherits the transfer of a proton calibration to Al ions, so treat it
+  as the starting point for a dose series rather than a recipe.
+* **At device-style doses the anneal cannot repair the damage, though the
+  numbers there are extrapolations.** In the model, repairing heavy-ion damage
+  needs annealing near 1500 °C. V2 is known to survive 500 °C, and 600 °C for 30
+  minutes (Babin et al. 2022), so 500 °C is a lower bound on its ceiling, not
+  a proven limit; the gap to 1500 °C is large either way. At 1e14 cm⁻² the
+  model predicts T2 far below pristine, but that dose sits about 1000× beyond
+  the calibrated defect density, so the absolute T2 values there are not
+  predictions.
+* **A design rule for ensembles.** With emitter yield included, the optimum
+  coherence for an ensemble figure of merit is T2* = T2_pristine (1 − aβ),
+  which moves by only ±1.7 µs across the parameter sweep while the dose that
+  reaches it moves 69×. It applies to ensemble sensing, not to single-centre
+  network nodes.
+* **Electron irradiation looks about 11× less damaging per emitter** than ion
+  implantation (11.3× at the central values). The electron coefficient is
+  measured, but the ion coefficient is fitted here from proton data and is
+  uncertain by roughly −35% to +55%, so the ratio carries that uncertainty.
 * **Laser writing is deterministic in position, not in number.** Single pulse
   yields in SiC sit under the Poisson ceiling of about 37%, so scalable
   creation needs feedback.
 * **Mature node lithography can work** if the photonic layer is a whispering
   gallery microdisk rather than a photonic crystal cavity, given radial
-  placement of about 90 nm.
-* **Error correction results are reported honestly.** In a 500 trial study,
-  distance 3 and distance 5 failure rates overlap within their comparison
-  intervals, so these simulations do not yet show suppression with distance.
+  placement of about 90 nm. The model under-predicts its one measured
+  placement reference (54 nm measured against 28 nm modelled), so this
+  budget is optimistic.
+* **The error-correction simulations show no suppression with distance.** In
+  every 500-trial study, X-basis logical failures rise from distance 3 to
+  distance 5 or 7:
+  * `drounds500`: 41 → 95 of 500. The pre-registered interval for the
+    difference, +1.2 to +20.2 percentage points, excludes zero.
+  * `reordered500`: 35 → 69 of 500 (Fisher exact p ≈ 6e-4, a test added after
+    the study, not pre-registered).
+  * `timed_scaling500`: 15 → 25 → 37 of 500 for d = 3, 5, 7 (Fisher exact
+    p ≈ 2.5e-3 for d = 3 against 7, also added after the study).
+
+  Z-basis failures show no significant change in the first two studies and
+  fall in the third (11 → 6 → 3 of 500, not significant). Two features of the setup limit what these
+  runs can say:
+  * the fixed 16-link schedule makes each round longer as the code grows. At
+    300 Hz the full d-round schedule takes about 1.1 s at d = 3 and 3.7 s at d = 5,
+    so a round takes about twice as long at d = 5. Data qubits then dephase
+    more per round at larger distance, which works against any suppression;
+  * the noise settings are far better than published V2 values (for example
+    an assumed 1 s electron T2, where measured V2 values are 0.2 to 0.8 ms
+    with a Hahn echo and 2.5 to 3.6 ms with dynamical decoupling, and Bell-pair
+    infidelity 1e-4 where no two-node V2 entanglement has been reported).
+
+  A rerun with a fixed round time and literature noise is the next step.
 
 Each folder's own README and audit files give the full numbers, assumptions
 and limitations.
@@ -78,9 +117,19 @@ The notebooks in `thesis_validated_results/notebooks/` read their inputs from
   working code base (`sic_takeover`, called "the baseline code" in the audit notes) that is not part of this
   repository. Their JSON outputs are included, but those runs cannot be
   reproduced from this repository alone.
+* About 38 generating scripts for the architecture results, and the `.stim`
+  circuits and detector error models, are in that separate code base. Notebooks
+  02-04, 06-11 and 16-22 only display saved JSON.
+* `thesis_validated_results/` is "validated" in a narrow sense: Clifford
+  algebra, minimum-weight bounds, statistics and file hashes were checked. The
+  physics and noise parameters were not validated against experiment.
 * The implantation profile is an analytic approximation, not a SRIM/TRIM run,
-  and several annealing constants are order of magnitude estimates. The
-  limitations sections in `sic_implant_anneal_sim/README.md` spell these out.
+  and the He and H stopping is not reliable. The annealing constants fit one
+  rate at one temperature each, so extrapolating them in temperature is not
+  meaningful. The limitations sections in `sic_implant_anneal_sim/README.md`
+  spell these out.
+* The 500-trial error-correction studies cannot resolve logical error rates
+  below about 1e-2.
 
 ## License
 

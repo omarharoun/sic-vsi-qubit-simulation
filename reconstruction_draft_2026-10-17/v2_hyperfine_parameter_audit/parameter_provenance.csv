@@ -6,13 +6,14 @@ H4,hamiltonian,strong-nucleus hyperfine A_zz (H24 SiII),8.660 +/- 0.003,MHz,FITT
 H5,hamiltonian,strong-nucleus hyperfine (L24 in-plane NNN 29Si),~8,MHz,MEASURED,L24,"p.3, Fig.",approximate from text
 H6,hamiltonian,L24 readout nucleus species,NNN in-plane 29Si (not on-axis Si1),-,MEASURED,L24,p.3,
 H7,hamiltonian,DDRF addressable hyperfine bound,abs(A_par) > 20,kHz,MEASURED,K25,p.3-4,operating condition for DDRF addressing
-H8,hamiltonian,transverse hyperfine A_zx / A_perp,not used; neglected in DDRF,-,UNSPECIFIED,K25,SM p.13,U5; K25 calls an optimized gate further work; error unquantified
+H8a,hamiltonian,axial flip-flop hyperfine A_perp (SxIx + SyIy),not given for register nuclei,-,UNSPECIFIED,-,-,split from former row H8
+H8b,hamiltonian,pseudo-secular hyperfine A_zx Sz Ix (off-axis nuclei),not used; neglected in DDRF,-,UNSPECIFIED,K25,SM p.13,U5; K25 calls an optimized gate further work; error unquantified; split from former row H8
 H9,hamiltonian,conditional phase during finite selective MW pulse,not modelled,-,UNSPECIFIED,-,V2_GATE_IMPLEMENTATION_AUDIT.md sec.3 chk3,U6
 H10,hamiltonian,DFT-predicted hyperfine values backing register assignment,present in K25 ref [54],-,DFT-PREDICTED (unread),K25 ref [54],FABRICATION_ROUTE_AUDIT.md sec.3,reference not read locally; unverified
 H11,hamiltonian,nuclear electric quadrupole,not applicable (29Si and 13C are I=1/2),-,-,K25; L24; S24,-,no first-order quadrupole term used
 E1,hamiltonian,electron level structure,S=3/2 quartet; |0>=ms -3/2 |1>=ms -1/2,-,MEASURED,K25,"p.3, SM p.13",working pair; basis differs from v2_physical_link_audit ordering
-E2,hamiltonian,V2 zero-field splitting D E,not reported,-,MISSING,-,not in K25/H24/L24/S24 notes,
-E3,hamiltonian,electron g-tensor / g-factor,not reported,-,MISSING,-,not in K25/H24/L24/S24 notes,
+E2,hamiltonian,V2 zero-field splitting D E,2D ~ 70 (D ~ 35) with H = D(Sz^2 - 5/4); E ~ 0,MHz,MEASURED (published),Simin 2016 PRX 6 031014; Carter 2015 PRB 92 161202(R),-,previously marked MISSING in error
+E3,hamiltonian,electron g-tensor / g-factor,published (close to 2); value and sign convention not yet entered,-,PUBLISHED NOT YET RECORDED,Kuna arXiv:2512.20281; Simin 2016,-,qubit_performance.py uses +2.0023 for the dipolar prefactor only
 E4,hamiltonian,operating magnetic field,0.196 T||c (K25); 0.14 T (H24); 942 G (L24); 0.21 T sample B (S24),T / G,MEASURED,K25; H24; L24; S24,K25 p.2; H24 p.4; L24 p.2 Fig.2b; S24 SM,do not merge into one operating point
 E5,hamiltonian,local link-model field example,5,mT,ASSUMED,v2_physical_link_audit_20261008.json,operating_conditions,theoretical example; explicitly not the readout/register field
 P1,pulse,CNOT(E n) weak nuclei DDRF structure,(tau-pi-2tau-pi-tau)^(N/2); RF during 2tau; dphi=pi+(w0+w1-2w_rf)tau; theta_N=+-N Omega_eff tau,-,MEASURED,K25,"p.3, SM p.13, Fig.2a",theta_N=+-pi/2 gives CNOT up to nuclear global phase

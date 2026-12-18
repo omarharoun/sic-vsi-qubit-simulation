@@ -136,7 +136,7 @@ ax.clabel(cs, fmt=lambda v: f"{v:g} µs", fontsize=6, inline=True)
 ax.axhspan(CEILING_C, temps.max(), facecolor="none", edgecolor=C_UNSAFE,
            hatch="////", linewidth=0.0, alpha=0.55, zorder=3)
 ax.axhline(CEILING_C, color=C_UNSAFE, lw=1.4, zorder=4)
-ax.annotate(f"hatched: $V_{{Si}}$ destroyed above {CEILING_C:.0f} °C",
+ax.annotate(f"hatched: above conservative $V_{{Si}}$ ceiling ({CEILING_C:.0f} °C, lower bound)",
             xy=(1.25, CEILING_C + 55), ha="left", fontsize=7, color=C_UNSAFE, zorder=5)
 ax.annotate("accessible window", xy=(1.25, 340), fontsize=7, color="white", zorder=5)
 ax.set_xscale("log")

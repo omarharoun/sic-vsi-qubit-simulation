@@ -70,7 +70,8 @@ operating point.
 | H5 | strong-nucleus hyperfine (L24 in-plane NNN ²⁹Si) | ~8 MHz | **MEASURED** (approx., from text/Fig.) | L24 p. 3 |
 | H6 | L24 readout nucleus | in-plane NNN ²⁹Si (not the on-axis Si1 class) | **MEASURED** | L24 p. 3 |
 | H7 | DDRF addressing bound | works only for `abs(A_par) > 20 kHz` | **MEASURED** (operating condition) | K25 p. 3–4; `nuclear_evidence_ledger.csv` G3 |
-| H8 | off-diagonal / transverse hyperfine `A_zx`, `A_perp` | **neglected** in the K25 DDRF construction; "further work" | **UNSPECIFIED** (U5) | K25 SM p. 13; `V2_GATE_IMPLEMENTATION_AUDIT.md` U5 |
+| H8a | axial flip-flop hyperfine `A_perp (Sx Ix + Sy Iy)` | not given for the register nuclei | **UNSPECIFIED** | — |
+| H8b | pseudo-secular hyperfine `A_zx Sz Ix` of off-axis register nuclei | **neglected** in the K25 DDRF construction; "further work" | **UNSPECIFIED** (U5) | K25 SM p. 13; `V2_GATE_IMPLEMENTATION_AUDIT.md` U5 |
 | H9 | hyperfine conditional phase during a finite selective MW pulse | not modelled / not reported | **UNSPECIFIED** (U6) | `V2_GATE_IMPLEMENTATION_AUDIT.md` §3 check 3, U6 |
 | H10 | DFT-predicted hyperfine values backing the register assignment | K25 has a DFT reference **[54]**, but it was **not read** locally | **DFT-PREDICTED (unread / unverified here)** | `FABRICATION_ROUTE_AUDIT.md` §3 ("The DFT reference [54] was not read") |
 | H11 | nuclear electric quadrupole | **not applicable** to ²⁹Si and ¹³C (both `I = 1/2`); no first-order quadrupole term used | **MEASURED** (structural fact) | spin identity in K25/L24/S24 |
@@ -85,15 +86,15 @@ values are numerically available locally (H1–H5).
 | # | parameter | value | class | source / location |
 |---|---|---|---|---|
 | E1 | electron level structure | `S = 3/2` quartet; K25 working pair `\|0⟩ = m_s −3/2`, `\|1⟩ = m_s −1/2` | **MEASURED / SPECIFIED** | K25 p. 3, SM p. 13 |
-| E2 | V2 zero-field splitting `D`, `E` | **not reported** in the read audits | **MISSING / UNSPECIFIED** | not found in K25/H24/L24/S24 notes |
-| E3 | electron g-tensor / g-factor | **not reported** in the read audits | **MISSING / UNSPECIFIED** | not found |
+| E2 | V2 zero-field splitting `D`, `E` | `2D ≈ 70 MHz` (`D ≈ 35 MHz`) with `H = D(Sz² − 5/4)`; `E ≈ 0` (axial centre) | **MEASURED (published)** | Simin et al., PRX 6, 031014 (2016); Carter et al., PRB 92, 161202(R) (2015) also assign the 70 MHz splitting to 2D. Earlier versions of this table wrongly marked it MISSING. |
+| E3 | electron g-tensor / g-factor | published (g close to 2), value and sign convention **not yet entered here** | **PUBLISHED, NOT YET RECORDED** | check Kuna et al. arXiv:2512.20281 and Simin et al. 2016 before use; `qubit_performance.py` uses +2.0023 only for the dipolar prefactor |
 | E4 | operating B field | ≈0.196 T ∥ c (K25, 6 K); ≈0.14 T (H24, <10 K); 942 G near c-axis (L24, 4 K); 0.21 T (S24 sample B) | **MEASURED** | K25 p. 2; H24 p. 4; L24 p. 2 + Fig. 2b; S24 SM |
 | E5 | field used by the local link model | 5 mT theoretical example is **not** the readout/register field | **ASSUMED** (explicitly not to be merged) | `v2_physical_link_audit_20261008.json` `operating_conditions` |
 
-**Consequence for a two-qubit simulation:** the electron Hamiltonian cannot be
-reconstructed from local files — `D`, `E`, the g-tensor and the full hyperfine
-tensor are all absent. Only the nuclear `A_zz` scales (H1–H5) and the level
-labels (E1) are available.
+**Consequence for a two-qubit simulation:** `D` is published (E2), but the
+g-tensor value and sign convention (E3) still have to be entered, and the
+transverse hyperfine terms (H8a, H8b) are absent. Only the nuclear `A_zz`
+scales (H1–H5), the level labels (E1) and `D` are available.
 
 ---
 

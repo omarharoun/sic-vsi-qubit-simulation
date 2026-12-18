@@ -14,11 +14,14 @@ side by side:
 
     C. Kasper et al., Phys. Rev. Applied 13, 044054 (2020).
 
-All four numbers below are read directly from that paper. No cross-sections and
+The electron and neutron coefficients and the yield data are read from that
+paper; the ion coefficient is fitted in this project (coherence_link.py) from
+two proton points, so the electron/ion ratio inherits that fit's uncertainty
+(roughly -35% to +55%) and the proton-to-Al transfer. No cross-sections and
 no transport calculation are needed, because the paper reports emitter density
 against fluence for each route and a decoherence coefficient for each route.
 
-THE RESULT: per created emitter, electron irradiation is ~11x less damaging to
+THE RESULT: per created emitter, electron irradiation comes out ~11x less damaging to
 coherence than ion implantation. For a fixed coherence spec that translates
 directly into ~11x more usable emitters. The reason is visible in the yield
 exponents below - electron irradiation creates dilute, isolated Frenkel pairs
