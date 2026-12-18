@@ -1,0 +1,142 @@
+[
+ {
+  "notebook": 11,
+  "kind": "recomputed from frozen counts",
+  "check": "timed_scaling500_audited_results.json: 12 Bonferroni exact intervals, 6 difference bounds",
+  "reproduced": true
+ },
+ {
+  "notebook": 18,
+  "kind": "recomputed from frozen counts",
+  "check": "joint2000_evaluation.json: 4 Bonferroni intervals, exact paired p = 0.625, discordant counts consistent with totals",
+  "reproduced": true
+ },
+ {
+  "notebook": 19,
+  "kind": "recomputed from frozen counts",
+  "check": "scalable_drounds_latency_floor.json: duration = A/rate + B at 300 and 3000 Hz; matches the distance schedule; no finite link rate brings d=5 to the d=3 time",
+  "reproduced": true
+ },
+ {
+  "notebook": 20,
+  "kind": "recomputed from frozen counts",
+  "check": "drounds500_audited_results.json: 8 Bonferroni exact intervals, 2 difference bounds, 4 coded-minus-bare bounds",
+  "reproduced": true
+ },
+ {
+  "notebook": 21,
+  "kind": "recomputed from frozen counts",
+  "check": "reordered500_audited_results.json: 8 Bonferroni exact intervals, 2 difference bounds, 4 coded-minus-bare bounds",
+  "reproduced": true
+ },
+ {
+  "notebook": 21,
+  "kind": "recomputed from frozen counts",
+  "check": "scalable_record_order_audit.json: fractional schedule reductions",
+  "reproduced": true
+ },
+ {
+  "notebook": 21,
+  "kind": "recomputed from frozen counts",
+  "check": "README post-hoc Fisher p for X, d=3 vs d=5 in reordered500_audited_results.json (README quotes ~0.0006)",
+  "reproduced": true
+ },
+ {
+  "notebook": 11,
+  "kind": "recomputed from frozen counts",
+  "check": "README post-hoc Fisher p for X, d=3 vs d=7 in timed_scaling500_audited_results.json (README quotes ~0.0025)",
+  "reproduced": true
+ },
+ {
+  "notebook": 13,
+  "kind": "independent exact calculation",
+  "check": "15-to-1 weight counts, acceptance, output error and raw-state cost (12 rows)",
+  "reproduced": true
+ },
+ {
+  "notebook": 14,
+  "kind": "independent exact calculation",
+  "check": "burst-mixture rows (5), iid at equal marginal, injection formula p + q/2 - pq",
+  "reproduced": true
+ },
+ {
+  "notebook": 17,
+  "kind": "independent exact calculation",
+  "check": "7-to-1 weight counts 1,7,7,1 and the 4 perfect-support rows (acceptance, output error)",
+  "reproduced": true
+ },
+ {
+  "notebook": 12,
+  "kind": "logical-level reconstruction",
+  "check": "ideal H/CNOT algebra d=3,5,7 (all orientations, mixed-pairing control) and 1632 incoming-Pauli trajectories over 16 cases, all restored; wrong-orientation decoding detected",
+  "reproduced": true
+ },
+ {
+  "notebook": 15,
+  "kind": "logical-level reconstruction",
+  "check": "encoded S injection d=3,5,7: trials, corrected and uncorrected failures, readout syndromes, transversal CNOT count",
+  "reproduced": true
+ },
+ {
+  "notebook": 16,
+  "kind": "logical-level reconstruction",
+  "check": "product-Y projection audit d=3,5,7: uniform check bits, relation sign, undetectable Z locations, number of checks in the relation",
+  "reproduced": true
+ },
+ {
+  "notebook": 19,
+  "kind": "independent standard circuit (not the original)",
+  "check": "minimum undetected logical weight = 3 at d=3, both bases",
+  "reproduced": true,
+  "details": [
+   {
+    "distance": 3,
+    "basis": "Z",
+    "detectors": 112,
+    "two_qubit_gates": 345,
+    "mechanisms": 1415,
+    "weight_le2_excluded": true,
+    "undetected_weight_found": 3
+   },
+   {
+    "distance": 3,
+    "basis": "X",
+    "detectors": 112,
+    "two_qubit_gates": 345,
+    "mechanisms": 1411,
+    "weight_le2_excluded": true,
+    "undetected_weight_found": 3
+   }
+  ]
+ },
+ {
+  "notebook": 19,
+  "kind": "independent standard circuit (not the original)",
+  "check": "minimum undetected logical weight = 5 at d=5, both bases",
+  "reproduced": true,
+  "details": [
+   {
+    "distance": 5,
+    "basis": "Z",
+    "detectors": 528,
+    "two_qubit_gates": 1785,
+    "mechanisms": 8471,
+    "weight_le2_excluded": true,
+    "undetected_weight_found": 5,
+    "weight_le4_excluded": true,
+    "pairs_checked": 35874685
+   },
+   {
+    "distance": 5,
+    "basis": "X",
+    "detectors": 528,
+    "two_qubit_gates": 1785,
+    "mechanisms": 8467,
+    "weight_le2_excluded": true,
+    "undetected_weight_found": 5,
+    "weight_le4_excluded": true,
+    "pairs_checked": 35840811
+   }
+  ]
+ }
+]

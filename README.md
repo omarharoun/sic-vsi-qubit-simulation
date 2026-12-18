@@ -105,6 +105,11 @@ python -m pytest test_link_protocol.py
 # spin echo model
 cd ../reconstruction_draft_2026-10-17/rt_vsi_echo_model
 python -m pytest
+
+# reproducibility checks for notebooks 11-21
+cd ../../thesis_validated_results/reproducibility
+python run_all.py                   # add --full for the distance-5 search
+python -m pytest -q
 ```
 
 The notebooks in `thesis_validated_results/notebooks/` read their inputs from
@@ -119,7 +124,16 @@ The notebooks in `thesis_validated_results/notebooks/` read their inputs from
   reproduced from this repository alone.
 * About 38 generating scripts for the architecture results, and the `.stim`
   circuits and detector error models, are in that separate code base. Notebooks
-  02-04, 06-11 and 16-22 only display saved JSON.
+  02-04, 06-11 and 16-22 only display saved JSON, and notebook 15 cannot run.
+* For notebooks 11 to 21, `thesis_validated_results/reproducibility/` recomputes
+  every interval, difference bound and p-value from the saved counts, and all
+  match exactly. It also rebuilds the logical-level checks of notebooks 12 to 17,
+  which match the saved values, and confirms the minimum undetected weights 3 and
+  5 on an independent standard circuit. This is a reconstruction, not the
+  original code. The Monte Carlo failure counts (for example 41/500 and 95/500)
+  cannot be regenerated without the original compiler, scheduler and decoder.
+  `thesis_validated_results/REPRODUCIBILITY.md` lists what does and does not
+  reproduce for each notebook.
 * `thesis_validated_results/` is "validated" in a narrow sense: Clifford
   algebra, minimum-weight bounds, statistics and file hashes were checked. The
   physics and noise parameters were not validated against experiment.
