@@ -88,14 +88,14 @@ candidates = [
     (1600, 3600 * 4),
 ]
 
-print(f"\nAnneal conditions ({DEFECT} survives to {CEILING_C:.0f} C):")
+print(f"\nAnneal conditions ({DEFECT} known to survive {CEILING_C:.0f} C; a lower bound, V2 also survives 600 C/30 min):")
 fig, ax = plt.subplots(figsize=(3.6, 2.7))
 ax.plot(depth_nm, damage_as_implanted, color=C_IMPLANT, label="as-implanted")
 for T, t in candidates:
     frac = remaining_damage_fraction(T, t)
     safe = T <= CEILING_C
     print(f"  {T:5.0f} C, {t/60:5.0f} min -> {100*frac:5.1f}% damage remains"
-          f"   [{'qubit survives' if safe else 'QUBIT DESTROYED'}]")
+          f"   [{'qubit survives' if safe else 'above conservative ceiling'}]")
     if T in (500, 1600):
         prof = anneal_damage_profile(damage_as_implanted, T, t)
         shade = C_SAFE if safe else ("#e08a3c" if t < 3600 else C_UNSAFE)
@@ -136,7 +136,7 @@ ax.clabel(cs, fmt=lambda v: f"{v:g} µs", fontsize=6, inline=True)
 ax.axhspan(CEILING_C, temps.max(), facecolor="none", edgecolor=C_UNSAFE,
            hatch="////", linewidth=0.0, alpha=0.55, zorder=3)
 ax.axhline(CEILING_C, color=C_UNSAFE, lw=1.4, zorder=4)
-ax.annotate(f"hatched: above conservative $V_{{Si}}$ ceiling ({CEILING_C:.0f} °C, lower bound)",
+ax.annotate(f"hatched: above {CEILING_C:.0f} °C ($V_{{Si}}$ ceiling, lower bound)",
             xy=(1.25, CEILING_C + 55), ha="left", fontsize=7, color=C_UNSAFE, zorder=5)
 ax.annotate("accessible window", xy=(1.25, 340), fontsize=7, color="white", zorder=5)
 ax.set_xscale("log")
@@ -208,6 +208,7 @@ print(f"ceiling at least {dv_ceil:.0f} C (it survives that anneal; true ceiling 
 frac_dv = remaining_damage_fraction(dv_ceil, MAX_TIME_S)
 print(f"  {100*frac_dv:.1f}% damage remains after 4 h at {dv_ceil:.0f} C -> T2 = "
       f"{T2_seconds(dpa_target*frac_dv)*1e6:.3f} µs at full dose")
-print(f"  Note the floor ({dv_floor:.0f} C) sits ABOVE the V_Si ceiling ({CEILING_C:.0f} C): making")
-print(f"  divacancies destroys any V_Si, so the two defects cannot share a process flow.")
+print(f"  Note the floor ({dv_floor:.0f} C) sits ABOVE the conservative V_Si ceiling ({CEILING_C:.0f} C,")
+print(f"  a lower bound): the two defects are unlikely to share a process flow, but V_Si")
+print(f"  survival at 750-900 C is not sourced either way.")
 print(f"\nPlots written to: {OUT_DIR}")
