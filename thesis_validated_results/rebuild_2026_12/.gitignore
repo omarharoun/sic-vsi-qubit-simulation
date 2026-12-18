@@ -1,0 +1,5 @@
+results/chunks/
+results/*.log
+results/notebook15/
+__pycache__/
+.pytest_cache/

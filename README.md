@@ -84,6 +84,24 @@ study's range, so each finding says how far it can be trusted.
     with a Hahn echo and 2.5 to 3.6 ms with dynamical decoupling, and Bell-pair
     infidelity 1e-4 where no two-node V2 entanglement has been reported).
 
+  A December 2026 rebuild of the lost simulation code
+  (`thesis_validated_results/rebuild_2026_12/`, new code, not the original)
+  reran these studies. X-basis failures rise with distance in every rerun
+  (for example 44 → 107 of 500 for the d-round circuit), so the finding above
+  holds. Three side results change:
+  * Z-basis failures almost vanish in the rebuild (0 or 1 of 500), so the
+    Z-basis numbers above are not reproduced. The original model probably had
+    a bit-flip noise source that its saved files do not describe.
+  * In notebook 20, the coded d = 5 X-basis CNOT is no longer better than the
+    duration-matched bare CNOT (inconclusive on the rebuilt timing, worse on
+    the saved timing).
+  * The rebuilt schedule is about twice as fast as the original and gives the
+    same duration with or without reordering, so the speed-up from
+    reordering measurements in notebook 21 cannot be tested.
+
+  `thesis_validated_results/REPRODUCIBILITY.md` compares every rerun count
+  with the saved one.
+
   A rerun with a fixed round time and literature noise is the next step.
 
 Each folder's own README and audit files give the full numbers, assumptions
@@ -110,6 +128,11 @@ python -m pytest
 cd ../../thesis_validated_results/reproducibility
 python run_all.py                   # add --full for the distance-5 search
 python -m pytest -q
+
+# December 2026 rebuild (new code); the full rerun takes hours
+cd ../rebuild_2026_12
+python -m pytest -q test_rebuild.py
+python compare.py                   # tables from the saved rerun results
 ```
 
 The notebooks in `thesis_validated_results/notebooks/` read their inputs from
@@ -124,16 +147,20 @@ The notebooks in `thesis_validated_results/notebooks/` read their inputs from
   reproduced from this repository alone.
 * About 38 generating scripts for the architecture results, and the `.stim`
   circuits and detector error models, are in that separate code base. Notebooks
-  02-04, 06-11 and 16-22 only display saved JSON, and notebook 15 cannot run.
+  02-04, 06-11 and 16-22 only display saved JSON. Notebook 15 runs again on
+  small rebuilt stand-ins for its missing modules.
 * For notebooks 11 to 21, `thesis_validated_results/reproducibility/` recomputes
   every interval, difference bound and p-value from the saved counts, and all
   match exactly. It also rebuilds the logical-level checks of notebooks 12 to 17,
   which match the saved values, and confirms the minimum undetected weights 3 and
   5 on an independent standard circuit. This is a reconstruction, not the
-  original code. The Monte Carlo failure counts (for example 41/500 and 95/500)
-  cannot be regenerated without the original compiler, scheduler and decoder.
+  original code. The original Monte Carlo failure counts (for example 41/500
+  and 95/500) cannot be regenerated without the original compiler, scheduler
+  and decoder. `thesis_validated_results/rebuild_2026_12/` is a new compiler,
+  scheduler, sampler and decoder that reruns those studies; its counts are new
+  results, not the original ones.
   `thesis_validated_results/REPRODUCIBILITY.md` lists what does and does not
-  reproduce for each notebook.
+  reproduce for each notebook, with old and new results side by side.
 * `thesis_validated_results/` is "validated" in a narrow sense: Clifford
   algebra, minimum-weight bounds, statistics and file hashes were checked. The
   physics and noise parameters were not validated against experiment.

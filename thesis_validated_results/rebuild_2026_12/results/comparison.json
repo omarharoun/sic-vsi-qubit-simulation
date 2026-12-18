@@ -1,0 +1,1399 @@
+{
+ "blocks": [
+  {
+   "study": "timed_scaling500",
+   "notebook": 11,
+   "variant": "native",
+   "rows": [
+    {
+     "distance": 3,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 0.15526896214896213,
+     "schedule_duration_s": 0.15526896214896213,
+     "known_failure_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.024543307457957315
+     ],
+     "saved_known_failures": 11,
+     "saved_bounds": [
+      0.007725092915510709,
+      0.06029507806775453
+     ],
+     "fisher_p_vs_saved": 0.0009237616627684948,
+     "differs_from_saved": true
+    },
+    {
+     "distance": 5,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 0.4234900834350834,
+     "schedule_duration_s": 0.4234900834350834,
+     "known_failure_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.024543307457957315
+     ],
+     "saved_known_failures": 6,
+     "saved_bounds": [
+      0.002573751821034234,
+      0.045870191881646795
+     ],
+     "fisher_p_vs_saved": 0.030782192201122358,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 7,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 0.8630410017760018,
+     "schedule_duration_s": 0.8630410017760018,
+     "known_failure_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.024543307457957315
+     ],
+     "saved_known_failures": 3,
+     "saved_bounds": [
+      0.0004943704931107942,
+      0.03629816346516855
+     ],
+     "fisher_p_vs_saved": 0.24924924924924924,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 3,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 6,
+     "unknown": 0,
+     "duration_s": 0.15526896214896213,
+     "schedule_duration_s": 0.15526896214896213,
+     "known_failure_interval": [
+      0.002573751821034234,
+      0.03359853815266814
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.002573751821034234,
+      0.045870191881646795
+     ],
+     "saved_known_failures": 15,
+     "saved_bounds": [
+      0.012614153792881394,
+      0.07112931500890575
+     ],
+     "fisher_p_vs_saved": 0.07525075591128577,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 5,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 10,
+     "unknown": 0,
+     "duration_s": 0.4234900834350834,
+     "schedule_duration_s": 0.4234900834350834,
+     "known_failure_interval": [
+      0.006589697576251651,
+      0.0452344108660325
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.006589697576251651,
+      0.057506064595011154
+     ],
+     "saved_known_failures": 25,
+     "saved_bounds": [
+      0.02638007257894014,
+      0.09676421142002802
+     ],
+     "fisher_p_vs_saved": 0.014847705943345862,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 7,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 22,
+     "unknown": 0,
+     "duration_s": 0.8630410017760018,
+     "schedule_duration_s": 0.8630410017760018,
+     "known_failure_interval": [
+      0.022080158650447042,
+      0.0769636949401213
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.022080158650447042,
+      0.08923534866909996
+     ],
+     "saved_known_failures": 37,
+     "saved_bounds": [
+      0.04453448196269903,
+      0.12596214965590533
+     ],
+     "fisher_p_vs_saved": 0.059438194191877146,
+     "differs_from_saved": false
+    }
+   ],
+   "comparisons": [
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.024543307457957315,
+      0.024543307457957315
+     ],
+     "saved_difference_bounds": [
+      -0.0577213262467203,
+      0.03814509896613608
+     ]
+    },
+    {
+     "basis": "Z",
+     "from_distance": 5,
+     "to_distance": 7,
+     "difference_bounds": [
+      -0.024543307457957315,
+      0.024543307457957315
+     ],
+     "saved_difference_bounds": [
+      -0.045375821388536,
+      0.03372441164413432
+     ]
+    },
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 7,
+     "difference_bounds": [
+      -0.024543307457957315,
+      0.024543307457957315
+     ],
+     "saved_difference_bounds": [
+      -0.05980070757464374,
+      0.028573070549657843
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.039280494305395146,
+      0.05493231277397692
+     ],
+     "saved_difference_bounds": [
+      -0.04474924242996561,
+      0.08415005762714663
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 5,
+     "to_distance": 7,
+     "difference_bounds": [
+      -0.035425905944564115,
+      0.08264565109284831
+     ],
+     "saved_difference_bounds": [
+      -0.05222972945732898,
+      0.09958207707696519
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 7,
+     "difference_bounds": [
+      -0.023790033231199752,
+      0.08666159684806572
+     ],
+     "saved_difference_bounds": [
+      -0.026594833046206717,
+      0.11334799586302394
+     ]
+    }
+   ],
+   "case_alpha": 0.008333333333333333
+  },
+  {
+   "study": "timed_scaling500",
+   "notebook": 11,
+   "variant": "matched",
+   "rows": [
+    {
+     "distance": 3,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 0.4851409840159839,
+     "schedule_duration_s": 0.15526896214896213,
+     "known_failure_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.024543307457957315
+     ],
+     "saved_known_failures": 11,
+     "saved_bounds": [
+      0.007725092915510709,
+      0.06029507806775453
+     ],
+     "fisher_p_vs_saved": 0.0009237616627684948,
+     "differs_from_saved": true
+    },
+    {
+     "distance": 5,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 1.009973431753442,
+     "schedule_duration_s": 0.4234900834350834,
+     "known_failure_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.024543307457957315
+     ],
+     "saved_known_failures": 6,
+     "saved_bounds": [
+      0.002573751821034234,
+      0.045870191881646795
+     ],
+     "fisher_p_vs_saved": 0.030782192201122358,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 7,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 1.9846557877307787,
+     "schedule_duration_s": 0.8630410017760018,
+     "known_failure_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.024543307457957315
+     ],
+     "saved_known_failures": 3,
+     "saved_bounds": [
+      0.0004943704931107942,
+      0.03629816346516855
+     ],
+     "fisher_p_vs_saved": 0.24924924924924924,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 3,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 25,
+     "unknown": 0,
+     "duration_s": 0.4840309840159839,
+     "schedule_duration_s": 0.15526896214896213,
+     "known_failure_interval": [
+      0.02638007257894014,
+      0.08449255769104935
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.02638007257894014,
+      0.09676421142002802
+     ],
+     "saved_known_failures": 15,
+     "saved_bounds": [
+      0.012614153792881394,
+      0.07112931500890575
+     ],
+     "fisher_p_vs_saved": 0.14555083375518282,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 5,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 41,
+     "unknown": 0,
+     "duration_s": 1.008863431753442,
+     "schedule_duration_s": 0.4234900834350834,
+     "known_failure_interval": [
+      0.050840638745352384,
+      0.12317670130686648
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.050840638745352384,
+      0.13544835503584512
+     ],
+     "saved_known_failures": 25,
+     "saved_bounds": [
+      0.02638007257894014,
+      0.09676421142002802
+     ],
+     "fisher_p_vs_saved": 0.055347205770638584,
+     "differs_from_saved": false
+    },
+    {
+     "distance": 7,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 152,
+     "unknown": 0,
+     "duration_s": 1.9835457877307785,
+     "schedule_duration_s": 0.8630410017760018,
+     "known_failure_interval": [
+      0.24663276911254847,
+      0.3660000505059265
+     ],
+     "unknown_interval": [
+      0.0,
+      0.012271653728978657
+     ],
+     "failure_probability_bounds": [
+      0.24663276911254847,
+      0.37827170423490514
+     ],
+     "saved_known_failures": 37,
+     "saved_bounds": [
+      0.04453448196269903,
+      0.12596214965590533
+     ],
+     "fisher_p_vs_saved": 2.754531808650981e-21,
+     "differs_from_saved": true
+    }
+   ],
+   "comparisons": [
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.024543307457957315,
+      0.024543307457957315
+     ],
+     "saved_difference_bounds": [
+      -0.0577213262467203,
+      0.03814509896613608
+     ]
+    },
+    {
+     "basis": "Z",
+     "from_distance": 5,
+     "to_distance": 7,
+     "difference_bounds": [
+      -0.024543307457957315,
+      0.024543307457957315
+     ],
+     "saved_difference_bounds": [
+      -0.045375821388536,
+      0.03372441164413432
+     ]
+    },
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 7,
+     "difference_bounds": [
+      -0.024543307457957315,
+      0.024543307457957315
+     ],
+     "saved_difference_bounds": [
+      -0.05980070757464374,
+      0.028573070549657843
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.04592357267467563,
+      0.10906828245690499
+     ],
+     "saved_difference_bounds": [
+      -0.04474924242996561,
+      0.08415005762714663
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 5,
+     "to_distance": 7,
+     "difference_bounds": [
+      0.11118441407670335,
+      0.32743106548955275
+     ],
+     "saved_difference_bounds": [
+      -0.05222972945732898,
+      0.09958207707696519
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 7,
+     "difference_bounds": [
+      0.14986855769252044,
+      0.351891631655965
+     ],
+     "saved_difference_bounds": [
+      -0.026594833046206717,
+      0.11334799586302394
+     ]
+    }
+   ],
+   "case_alpha": 0.008333333333333333
+  },
+  {
+   "study": "drounds500",
+   "notebook": 20,
+   "variant": "native",
+   "rows": [
+    {
+     "distance": 3,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 1,
+     "unknown": 0,
+     "duration_s": 0.5191288772338774,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      6.259766425435707e-06,
+      0.015812079624110395
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      6.259766425435707e-06,
+      0.02728242973493826
+     ],
+     "saved_known_failures": 34,
+     "saved_bounds": [
+      0.0409321394178144,
+      0.11607043637833443
+     ],
+     "fisher_p_vs_saved": 1.2115740759254216e-09,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.001046347262304899,
+      0.026229822706207925
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.03890157323675705,
+      0.11403987019727709
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 2.226060000184997,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.02294070022165573
+     ],
+     "saved_known_failures": 49,
+     "saved_bounds": [
+      0.06507744743322148,
+      0.15121209269443905
+     ],
+     "fisher_p_vs_saved": 1.0317259984763763e-15,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.0010526070287303346,
+      0.021888093192925395
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.06304688125216414,
+      0.1491815265133817
+     ]
+    },
+    {
+     "distance": 3,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 44,
+     "unknown": 0,
+     "duration_s": 0.5191288772338774,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      0.05688728615237068,
+      0.12816575825229393
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.05688728615237068,
+      0.1396361083631218
+     ],
+     "saved_known_failures": 41,
+     "saved_bounds": [
+      0.05203600685268811,
+      0.1326292917285764
+     ],
+     "fisher_p_vs_saved": 0.820732862980123,
+     "differs_from_saved": false,
+     "bare_error": 0.05123822181133908,
+     "coded_minus_bare_bounds": [
+      0.005649064341031601,
+      0.08839788655178271
+     ],
+     "saved_bare_error": 0.10503146997834767,
+     "saved_coded_minus_bare_bounds": [
+      -0.05299546312565956,
+      0.027597821750228735
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 107,
+     "unknown": 0,
+     "duration_s": 2.226060000184997,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.1661275842334473,
+      0.2680894501464264
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.1661275842334473,
+      0.27955980025725424
+     ],
+     "saved_known_failures": 95,
+     "saved_bounds": [
+      0.14455119306052594,
+      0.2536654804393222
+     ],
+     "fisher_p_vs_saved": 0.3863068547759128,
+     "differs_from_saved": false,
+     "bare_error": 0.19063623392726314,
+     "coded_minus_bare_bounds": [
+      -0.02450864969381583,
+      0.0889235663299911
+     ],
+     "saved_bare_error": 0.28435934204986746,
+     "saved_coded_minus_bare_bounds": [
+      -0.13980814898934152,
+      -0.03069386161054527
+     ]
+    }
+   ],
+   "comparisons": [
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.02728242973493826,
+      0.022934440455230295
+     ],
+     "saved_difference_bounds": [
+      -0.05099298894511295,
+      0.11027995327662465
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      0.02649147587032552,
+      0.22267251410488356
+     ],
+     "saved_difference_bounds": [
+      0.011921901331949536,
+      0.20162947358663408
+     ]
+    }
+   ],
+   "case_alpha": 0.0125
+  },
+  {
+   "study": "drounds500",
+   "notebook": 20,
+   "variant": "matched",
+   "rows": [
+    {
+     "distance": 3,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 1,
+     "unknown": 0,
+     "duration_s": 1.121610867465867,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      6.259766425435707e-06,
+      0.015812079624110395
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      6.259766425435707e-06,
+      0.02728242973493826
+     ],
+     "saved_known_failures": 34,
+     "saved_bounds": [
+      0.0409321394178144,
+      0.11607043637833443
+     ],
+     "fisher_p_vs_saved": 1.2115740759254216e-09,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.001046347262304899,
+      0.026229822706207925
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.03890157323675705,
+      0.11403987019727709
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 3.661611746031761,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.02294070022165573
+     ],
+     "saved_known_failures": 49,
+     "saved_bounds": [
+      0.06507744743322148,
+      0.15121209269443905
+     ],
+     "fisher_p_vs_saved": 1.0317259984763763e-15,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.0010526070287303346,
+      0.021888093192925395
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.06304688125216414,
+      0.1491815265133817
+     ]
+    },
+    {
+     "distance": 3,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 78,
+     "unknown": 0,
+     "duration_s": 1.120500867465867,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      0.11449368928109704,
+      0.20500814566035072
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.11449368928109704,
+      0.2164784957711786
+     ],
+     "saved_known_failures": 41,
+     "saved_bounds": [
+      0.05203600685268811,
+      0.1326292917285764
+     ],
+     "fisher_p_vs_saved": 0.0004024820889819415,
+     "differs_from_saved": true,
+     "bare_error": 0.10437930921880056,
+     "coded_minus_bare_bounds": [
+      0.01011438006229648,
+      0.11209918655237802
+     ],
+     "saved_bare_error": 0.10503146997834767,
+     "saved_coded_minus_bare_bounds": [
+      -0.05299546312565956,
+      0.027597821750228735
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 200,
+     "unknown": 0,
+     "duration_s": 3.660501746031761,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.3404338188823198,
+      0.4617311092467335
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.3404338188823198,
+      0.47320145935756136
+     ],
+     "saved_known_failures": 95,
+     "saved_bounds": [
+      0.14455119306052594,
+      0.2536654804393222
+     ],
+     "fisher_p_vs_saved": 3.607752122813446e-13,
+     "differs_from_saved": true,
+     "bare_error": 0.28388850122804044,
+     "coded_minus_bare_bounds": [
+      0.05654531765427939,
+      0.18931295812952093
+     ],
+     "saved_bare_error": 0.28435934204986746,
+     "saved_coded_minus_bare_bounds": [
+      -0.13980814898934152,
+      -0.03069386161054527
+     ]
+    }
+   ],
+   "comparisons": [
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.02728242973493826,
+      0.022934440455230295
+     ],
+     "saved_difference_bounds": [
+      -0.05099298894511295,
+      0.11027995327662465
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      0.12395532311114124,
+      0.3587077700764643
+     ],
+     "saved_difference_bounds": [
+      0.011921901331949536,
+      0.20162947358663408
+     ]
+    }
+   ],
+   "case_alpha": 0.0125
+  },
+  {
+   "study": "reordered500",
+   "notebook": 21,
+   "variant": "native",
+   "rows": [
+    {
+     "distance": 3,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 1,
+     "unknown": 0,
+     "duration_s": 0.5191288772338774,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      6.259766425435707e-06,
+      0.015812079624110395
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      6.259766425435707e-06,
+      0.02728242973493826
+     ],
+     "saved_known_failures": 30,
+     "saved_bounds": [
+      0.03474849179035374,
+      0.10645203070380226
+     ],
+     "fisher_p_vs_saved": 1.958721965031016e-08,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.001046347262304899,
+      0.026229822706207925
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.03271792560929639,
+      0.10442146452274491
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 2.226060000184997,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.02294070022165573
+     ],
+     "saved_known_failures": 32,
+     "saved_bounds": [
+      0.03782380192985744,
+      0.11127717099026853
+     ],
+     "fisher_p_vs_saved": 2.790068082710467e-10,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.0010526070287303346,
+      0.021888093192925395
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.03579323574880009,
+      0.10924660480921118
+     ]
+    },
+    {
+     "distance": 3,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 36,
+     "unknown": 0,
+     "duration_s": 0.5191288772338774,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      0.04407083898463104,
+      0.10936399044974021
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.04407083898463104,
+      0.12083434056056808
+     ],
+     "saved_known_failures": 35,
+     "saved_bounds": [
+      0.042497845622103986,
+      0.11845591529423953
+     ],
+     "fisher_p_vs_saved": 1.0,
+     "differs_from_saved": false,
+     "bare_error": 0.05123822181133908,
+     "coded_minus_bare_bounds": [
+      -0.007167382826708042,
+      0.069596118749229
+     ],
+     "saved_bare_error": 0.09041835479143723,
+     "saved_coded_minus_bare_bounds": [
+      -0.04792050916933324,
+      0.028037560502802303
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 103,
+     "unknown": 0,
+     "duration_s": 2.226060000184997,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.15890562623540208,
+      0.25948754325321954
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.15890562623540208,
+      0.2709578933640474
+     ],
+     "saved_known_failures": 69,
+     "saved_bounds": [
+      0.09886820648340135,
+      0.1965078059845074
+     ],
+     "fisher_p_vs_saved": 0.005580081106031468,
+     "differs_from_saved": true,
+     "bare_error": 0.19063623392726314,
+     "coded_minus_bare_bounds": [
+      -0.03173060769186106,
+      0.08032165943678427
+     ],
+     "saved_bare_error": 0.2247350034714568,
+     "saved_coded_minus_bare_bounds": [
+      -0.12586679698805547,
+      -0.028227197486949407
+     ]
+    }
+   ],
+   "comparisons": [
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.02728242973493826,
+      0.022934440455230295
+     ],
+     "saved_difference_bounds": [
+      -0.06862822877394481,
+      0.0765286791999148
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      0.038071285674834004,
+      0.22688705437941636
+     ],
+     "saved_difference_bounds": [
+      -0.019587708810838184,
+      0.15400996036240341
+     ]
+    }
+   ],
+   "case_alpha": 0.0125
+  },
+  {
+   "study": "reordered500",
+   "notebook": 21,
+   "variant": "matched",
+   "rows": [
+    {
+     "distance": 3,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 1,
+     "unknown": 0,
+     "duration_s": 0.9495608674658691,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      6.259766425435707e-06,
+      0.015812079624110395
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      6.259766425435707e-06,
+      0.02728242973493826
+     ],
+     "saved_known_failures": 30,
+     "saved_bounds": [
+      0.03474849179035374,
+      0.10645203070380226
+     ],
+     "fisher_p_vs_saved": 1.958721965031016e-08,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.001046347262304899,
+      0.026229822706207925
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.03271792560929639,
+      0.10442146452274491
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "Z",
+     "shots": 500,
+     "known_failures": 0,
+     "unknown": 0,
+     "duration_s": 2.709231746031755,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.0,
+      0.02294070022165573
+     ],
+     "saved_known_failures": 32,
+     "saved_bounds": [
+      0.03782380192985744,
+      0.11127717099026853
+     ],
+     "fisher_p_vs_saved": 2.790068082710467e-10,
+     "differs_from_saved": true,
+     "bare_error": 0.0010526070287303346,
+     "coded_minus_bare_bounds": [
+      -0.0010526070287303346,
+      0.021888093192925395
+     ],
+     "saved_bare_error": 0.002030566181057347,
+     "saved_coded_minus_bare_bounds": [
+      0.03579323574880009,
+      0.10924660480921118
+     ]
+    },
+    {
+     "distance": 3,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 52,
+     "unknown": 0,
+     "duration_s": 0.9495608674658691,
+     "schedule_duration_s": 0.5191288772338774,
+     "known_failure_interval": [
+      0.07004803502169152,
+      0.1466321632696121
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.07004803502169152,
+      0.15810251338043996
+     ],
+     "saved_known_failures": 35,
+     "saved_bounds": [
+      0.042497845622103986,
+      0.11845591529423953
+     ],
+     "fisher_p_vs_saved": 0.07210461384050762,
+     "differs_from_saved": false,
+     "bare_error": 0.08975141873487413,
+     "coded_minus_bare_bounds": [
+      -0.019703383713182615,
+      0.06835109464556582
+     ],
+     "saved_bare_error": 0.09041835479143723,
+     "saved_coded_minus_bare_bounds": [
+      -0.04792050916933324,
+      0.028037560502802303
+     ]
+    },
+    {
+     "distance": 5,
+     "basis": "X",
+     "shots": 500,
+     "known_failures": 128,
+     "unknown": 0,
+     "duration_s": 2.709231746031755,
+     "schedule_duration_s": 2.226060000184997,
+     "known_failure_interval": [
+      0.20448136363533262,
+      0.3128147236594706
+     ],
+     "unknown_interval": [
+      0.0,
+      0.011470350110827865
+     ],
+     "failure_probability_bounds": [
+      0.20448136363533262,
+      0.32428507377029847
+     ],
+     "saved_known_failures": 69,
+     "saved_bounds": [
+      0.09886820648340135,
+      0.1965078059845074
+     ],
+     "fisher_p_vs_saved": 3.51528992542828e-06,
+     "differs_from_saved": true,
+     "bare_error": 0.22420387556896992,
+     "coded_minus_bare_bounds": [
+      -0.019722511933637304,
+      0.10008119820132855
+     ],
+     "saved_bare_error": 0.2247350034714568,
+     "saved_coded_minus_bare_bounds": [
+      -0.12586679698805547,
+      -0.028227197486949407
+     ]
+    }
+   ],
+   "comparisons": [
+    {
+     "basis": "Z",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      -0.02728242973493826,
+      0.022934440455230295
+     ],
+     "saved_difference_bounds": [
+      -0.06862822877394481,
+      0.0765286791999148
+     ]
+    },
+    {
+     "basis": "X",
+     "from_distance": 3,
+     "to_distance": 5,
+     "difference_bounds": [
+      0.04637885025489266,
+      0.2542370387486069
+     ],
+     "saved_difference_bounds": [
+      -0.019587708810838184,
+      0.15400996036240341
+     ]
+    }
+   ],
+   "case_alpha": 0.0125
+  }
+ ],
+ "structure": [
+  {
+   "distance": 3,
+   "basis": "Z",
+   "remote_CX": 569,
+   "detectors": 224,
+   "dem_mechanisms": 1563,
+   "signature_groups": 1563,
+   "ambiguous_groups": 0,
+   "silent_logical_effects": [],
+   "duration_legacy_s": 0.5191288772338774,
+   "duration_revised_s": 0.5191288772338774,
+   "link_coefficient": 136.75766317016317,
+   "local_service_s": 0.06327,
+   "layers": 57
+  },
+  {
+   "distance": 3,
+   "basis": "X",
+   "remote_CX": 569,
+   "detectors": 224,
+   "dem_mechanisms": 1567,
+   "signature_groups": 1567,
+   "ambiguous_groups": 0,
+   "silent_logical_effects": [],
+   "duration_legacy_s": 0.5191288772338774,
+   "duration_revised_s": 0.5191288772338774,
+   "link_coefficient": 136.75766317016317,
+   "local_service_s": 0.06327,
+   "layers": 57
+  },
+  {
+   "distance": 5,
+   "basis": "Z",
+   "remote_CX": 2841,
+   "detectors": 1056,
+   "dem_mechanisms": 8647,
+   "signature_groups": 8647,
+   "ambiguous_groups": 0,
+   "silent_logical_effects": [],
+   "duration_legacy_s": 2.226060000184997,
+   "duration_revised_s": 2.226060000184997,
+   "link_coefficient": 601.2180000555022,
+   "local_service_s": 0.222,
+   "layers": 200
+  },
+  {
+   "distance": 5,
+   "basis": "X",
+   "remote_CX": 2841,
+   "detectors": 1056,
+   "dem_mechanisms": 8651,
+   "signature_groups": 8651,
+   "ambiguous_groups": 0,
+   "silent_logical_effects": [],
+   "duration_legacy_s": 2.226060000184997,
+   "duration_revised_s": 2.226060000184997,
+   "link_coefficient": 601.2180000555022,
+   "local_service_s": 0.222,
+   "layers": 200
+  },
+  {
+   "distance": 7,
+   "basis": "Z",
+   "remote_CX": 7969,
+   "detectors": 2880,
+   "dem_mechanisms": 25275,
+   "signature_groups": 25275,
+   "ambiguous_groups": 0,
+   "silent_logical_effects": [],
+   "duration_legacy_s": 6.202533462093386,
+   "duration_revised_s": 6.202533462093386,
+   "link_coefficient": 1684.6030386280459,
+   "local_service_s": 0.5871900000000043,
+   "layers": 529
+  },
+  {
+   "distance": 7,
+   "basis": "X",
+   "remote_CX": 7969,
+   "detectors": 2880,
+   "dem_mechanisms": 25279,
+   "signature_groups": 25279,
+   "ambiguous_groups": 0,
+   "silent_logical_effects": [],
+   "duration_legacy_s": 6.202533462093386,
+   "duration_revised_s": 6.202533462093386,
+   "link_coefficient": 1684.6030386280459,
+   "local_service_s": 0.5871900000000043,
+   "layers": 529
+  }
+ ],
+ "joint_timing": {
+  "shots": 2000,
+  "conditioned_failures": 25,
+  "mean_failures": 27,
+  "unknown": 0,
+  "improved": 2,
+  "worsened": 0,
+  "paired_p": 0.5,
+  "intervals": [
+   {
+    "known_failure_interval": [
+     0.00714755403844919,
+     0.020154473982806835
+    ],
+    "unknown_interval": [
+     0.0,
+     0.0025343699556337933
+    ],
+    "failure_probability_bounds": [
+     0.00714755403844919,
+     0.022688843938440627
+    ]
+   },
+   {
+    "known_failure_interval": [
+     0.007905526784291218,
+     0.021387856966308978
+    ],
+    "unknown_interval": [
+     0.0,
+     0.0025343699556337933
+    ],
+    "failure_probability_bounds": [
+     0.007905526784291218,
+     0.02392222692194277
+    ]
+   }
+  ]
+ }
+}
